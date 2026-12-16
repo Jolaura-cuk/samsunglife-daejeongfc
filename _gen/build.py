@@ -100,7 +100,7 @@ page('index.html',f'{T} | 기업재무컨설턴트 모집','삼성생명 GFC 대
 
 <section class="sec sec-tint"><div class="wrap"><div class="grid grid-2">
 <div class="card typo t1" data-en="SUPPORT SYSTEM"><h3>삼성만의 지원 시스템</h3><p>초보부터 고능률까지 이어지는 체계적인 양성 과정. 관련 경력이 없는 분도 단계별 교육과 지원을 통해 금융전문가로 성장할 수 있도록 돕습니다.</p></div>
-<div class="card typo t3" data-en="TOTAL FINANCE"><h3>종합금융 컨설팅</h3><p>생명보험, 자동차보험, 화재보험, 펀드, 신용카드 등 다양한 금융상품을 바탕으로 고객 상황에 맞는 종합금융 컨설팅을 제공합니다. (해당 자격 보유자에 한합니다.)</p></div>
+<div class="card typo t3" data-en="TOTAL FINANCE"><h3>종합금융 컨설팅</h3><p>생명보험, 자동차보험, 화재보험, 펀드, 신용카드 등 다양한 금융상품을 바탕으로 고객 상황에 맞는 종합금융 컨설팅을 제공합니다.<br>(해당자격 보유자에 한함)</p></div>
 </div></div></section>
 
 <section class="sec region-sec"><div class="wrap">
