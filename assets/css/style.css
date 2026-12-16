@@ -290,3 +290,4 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 .edu-top{flex-direction:column;align-items:flex-start;gap:8px}.edu-pnote{padding-left:6px}
 .steps.comp .step:nth-child(1){background-image:url(../img/u1.jpg)}.steps.comp .step:nth-child(2){background-image:url(../img/u2.jpg)}.steps.comp .step:nth-child(3){background-image:url(../img/u3.jpg)}
 @media(min-width:1100px){.sec-head p.one{max-width:none;white-space:nowrap;font-size:16.5px}}
+@media(min-width:1100px){.phero.has-img .wrap>p.two{max-width:none;white-space:nowrap;font-size:17px;text-shadow:0 0 12px #F6FAFF,0 0 4px #F6FAFF}}

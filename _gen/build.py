@@ -30,8 +30,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=29">
-<script src="assets/js/config.js?v=29"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=30">
+<script src="assets/js/config.js?v=30"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -40,7 +40,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=29"></script>
+<script src="assets/js/layout.js?v=30"></script>
 </body>
 </html>
 '''
@@ -211,7 +211,7 @@ page('recruit.html',f'모집요강 | {T}','삼성생명 GFC 지원 자격, 위�
 # ---------------- business
 page('business.html',f'비즈니스 모델 | {T}','기업재무·퇴직연금·CEO·개인보장, GFC의 4대 컨설팅 영역을 소개합니다.','''
 <section class="phero has-img" style="background-image:url(assets/img/bizhero.jpg)"><div class="wrap"><span class="eyebrow">비즈니스 모델</span><h1>기업의 오늘을 이해하고,<br>내일을 함께 설계합니다</h1>
-<p>GFC는 기업과 CEO, 임직원의 상황을 함께 살피고 필요한 과제를 정리합니다. 기업재무, 퇴직연금,<br>CEO Plan, 개인보장 등 다양한 영역을 연결해 맞춤형 컨설팅을 설계합니다.</p></div></section>
+<p class="two">GFC는 기업과 CEO, 임직원의 상황을 함께 살피고 필요한 과제를 정리합니다.<br class="pc"> 기업재무, 퇴직연금, CEO Plan, 개인보장 등 다양한 영역을 연결해 맞춤형 컨설팅을 설계합니다.</p></div></section>
 
 <section class="sec"><div class="wrap"><div class="grid">
 <div class="card"><div class="ico">01</div><h3>기업의 상황을 함께 살핍니다</h3><p>기업·CEO·임직원의 현재 과제와 준비 방향을 확인합니다.</p></div>
@@ -303,7 +303,7 @@ def edu_html():
         r+=f'<div class="edu-row"><div class="edu-no">{i:02d}</div><div class="edu-what"><h3>{a}</h3>'+(f'<span class="edu-sub">{a2}</span>' if a2 else '')+f'</div><div class="edu-when"><strong>{d}</strong>'+(f'<span>{d2}</span>' if d2 else '')+'</div><ul class="edu-items">'+''.join(f'<li>{x}</li>' for x in items)+'</ul></div>'
     etc=''.join(f'<div class="edu-etc"><b>{k}</b><p>{v}</p></div>' for k,v in EDU['etc'])
     notes=''.join(f'<li>{x}</li>' for x in EDU['notes'])
-    return f'''<section class="phero has-img" style="background-image:url(assets/img/lobby.jpg)"><div class="wrap"><span class="eyebrow">교육일정</span><h1>{EDU['title'].replace("GFC","<br>GFC",1)}</h1>
+    return f'''<section class="phero has-img" style="background-image:url(assets/img/s3.jpg)"><div class="wrap"><span class="eyebrow">교육일정</span><h1>{EDU['title'].replace("GFC","<br>GFC",1)}</h1>
 <p>{EDU['org']}</p></div></section>
 <section class="sec"><div class="wrap">
 <div class="edu-top"><span class="edu-period">{EDU['period']}</span><span class="edu-pnote">※ 해당 월에 따라 시기가 조율될 수 있습니다.</span></div><div class="edu-list">{r}</div>
