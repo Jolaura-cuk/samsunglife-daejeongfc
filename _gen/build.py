@@ -34,8 +34,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=36">
-<script src="assets/js/config.js?v=36"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=39">
+<script src="assets/js/config.js?v=39"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -44,7 +44,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=36"></script>
+<script src="assets/js/layout.js?v=39"></script>
 </body>
 </html>
 '''
@@ -162,9 +162,9 @@ page('about.html',f'GFC 소개 | {T}','CEO와 기업을 이해하는 금융 컨�
 
 # ---------------- recruit
 page('recruit.html',f'모집요강 | {T}','삼성생명 GFC 지원 자격, 위촉 절차, GTC 교육 과정을 안내합니다.','''
-<section class="phero"><div class="wrap"><span class="eyebrow">모집요강</span><h1>기업과 CEO를 만나는 일,<br>시작 전에 알아보세요</h1>
-<p>삼성생명 GFC는 기업의 보장과 재무적 과제를 상담하는 기업재무컨설턴트입니다.<br>위촉 형태와 활동 내용, 교육 과정을 살펴보고 지원을 준비하세요.</p>
-<p class="notice">※ 본 모집은 삼성생명 임직원 채용이 아닌 GFC 위촉 컨설턴트 모집입니다. 세부 자격과 위촉 조건은 모집 담당자에게 확인해 주세요.</p></div></section>
+<section class="phero has-img" style="background-image:url(assets/img/rech.jpg)"><div class="wrap"><span class="eyebrow">모집요강</span><h1>기업과 CEO를 만나는 일,<br>시작 전에 알아보세요</h1>
+<p>삼성생명 GFC는 기업의 보장과 재무적 과제를 상담하는<br class="pc"> 기업재무컨설턴트입니다.<br class="pc"> 위촉 형태와 활동 내용, 교육 과정을 살펴보고<br class="pc"> 지원을 준비하세요.</p>
+<p class="notice">※ 본 모집은 삼성생명 임직원 채용이 아닌 GFC 위촉 컨설턴트 모집입니다.<br class="pc"> 세부 자격과 위촉 조건은 모집 담당자에게 확인해 주세요.</p></div></section>
 
 <section class="sec"><div class="wrap"><div class="sec-head"><h2>지원 대상과 <span class="c-blue">자격</span></h2><p>이전 경력과 지원 전 자격에 관계없이 새롭게 시작할 수 있습니다.</p></div>
 <div class="grid">
@@ -225,10 +225,10 @@ page('business.html',f'비즈니스 모델 | {T}','기업재무·퇴직연금·C
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>기업의 과제를 함께 풀어가는 <span class="c-blue">네 가지 컨설팅 영역</span></h2></div>
 <div class="grid grid-2">
-<div class="card bgimg al" style="--img:url(../img/b1.jpg)"><span class="lbl c-blue" style="font-weight:800">01</span><h3>기업재무 컨설팅</h3><p>기업 운영 과정에서 검토할 수 있는 보장과 재무 관련 과제를 살펴봅니다.</p><div class="chips"><span class="chip">산재사고 대비</span><span class="chip">민사소송 비용</span><span class="chip">유족 합의금 마련</span><span class="chip">경영진 리스크 검토</span></div></div>
-<div class="card bgimg al" style="--img:url(../img/b2.jpg)"><span class="lbl c-blue" style="font-weight:800">02</span><h3>퇴직연금 컨설팅</h3><p>퇴직연금과 임직원의 안정적인 직장생활을 위한 준비 방향을 함께 검토합니다.</p><div class="chips"><span class="chip">근퇴법 준수</span><span class="chip">회사의 책임</span><span class="chip">종업원 Loyalty</span><span class="chip">DB/DC/IRP 운용</span></div></div>
-<div class="card bgimg al" style="--img:url(../img/b3.jpg)"><span class="lbl c-blue" style="font-weight:800">03</span><h3>CEO 컨설팅</h3><p>CEO와 핵심 인력의 역할, 보상, 기업 운영의 연속성을 고려합니다.</p><div class="chips"><span class="chip">핵심인재 보호</span><span class="chip">임원 보상</span><span class="chip">경영권 방어</span><span class="chip">회사 리스크 대비</span></div></div>
-<div class="card bgimg al" style="--img:url(../img/b4.jpg)"><span class="lbl c-blue" style="font-weight:800">04</span><h3>개인보장 컨설팅</h3><p>CEO·임직원·가족의 보장과 재무 준비 과제를 함께 살펴봅니다.</p><div class="chips"><span class="chip">가족보장</span><span class="chip">상속·증여 재원</span><span class="chip">가업승계</span><span class="chip">종업원 보장</span></div></div>
+<div class="card bgimg al" style="--img:url(../img/b1.jpg)"><h3>기업재무 컨설팅</h3><p>기업 운영 과정에서 검토할 수 있는 보장과 재무 관련 과제를 살펴봅니다.</p><ul class="chk"><li>산재사고 대비</li><li>민사소송 비용</li><li>유족 합의금 마련</li><li>경영진 리스크 검토</li></ul></div>
+<div class="card bgimg al" style="--img:url(../img/b2.jpg)"><h3>퇴직연금 컨설팅</h3><p>퇴직연금과 임직원의 안정적인 직장생활을 위한 준비 방향을 함께 검토합니다.</p><ul class="chk"><li>근퇴법 준수</li><li>회사의 책임</li><li>종업원 Loyalty</li><li>DB/DC/IRP 운용</li></ul></div>
+<div class="card bgimg al" style="--img:url(../img/b3.jpg)"><h3>CEO 컨설팅</h3><p>CEO와 핵심 인력의 역할, 보상, 기업 운영의 연속성을 고려합니다.</p><ul class="chk"><li>핵심인재 보호</li><li>임원 보상</li><li>경영권 방어</li><li>회사 리스크 대비</li></ul></div>
+<div class="card bgimg al" style="--img:url(../img/b4.jpg)"><h3>개인보장 컨설팅</h3><p>CEO·임직원·가족의 보장과 재무 준비 과제를 함께 살펴봅니다.</p><ul class="chk"><li>가족보장</li><li>상속·증여 재원</li><li>가업승계</li><li>종업원 보장</li></ul></div>
 </div></div></section>
 
 <section class="sec"><div class="wrap"><div class="sec-head"><h2>기업의 상황을 이해하는 것에서 컨설팅은 시작됩니다</h2><p>기업의 과제는 하나가 아니라 서로 연결되어 있습니다. 기업의 운영 환경과 구성원의 변화에 따라 검토해야 할 주제도 달라지며, GFC는 개별 주제를 나열하기보다 현재 상황에 맞는 우선순위를 함께 정리합니다.</p></div>
@@ -267,8 +267,10 @@ page('compensation.html',f'보상 &amp; 비전 | {T}','삼성생명 GFC의 소�
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>신인 GFC <span class="c-blue">2년간 수수료 예시</span></h2></div>
 <div class="grid grid-2">
-<div class="card white"><span class="lbl">환산 30만원 시</span><strong class="big">월평균 282만원</strong><p>1차년도 월 257만원 · 2차년도 월 304만원</p></div>
-<div class="card white"><span class="lbl">환산 50만원 시</span><strong class="big c-blue">월평균 482만원</strong><p>1차년도 월 403만원 · 2차년도 월 550만원</p></div>
+<div class="fee a"><div class="fee-l"><span class="fee-tag">환산 30만원 시</span><strong class="fee-avg"><em>₩</em>월평균 282<small>만원</small></strong>
+<div class="bars"><div class="bar"><b style="height:43%"><i>257만원</i></b><span>1차년도</span></div><div class="bar"><b class="up" style="height:51%"><i>304만원</i></b><span>2차년도</span></div></div></div></div>
+<div class="fee b"><div class="fee-l"><span class="fee-tag">환산 50만원 시</span><strong class="fee-avg"><em>₩</em>월평균 482<small>만원</small></strong>
+<div class="bars"><div class="bar"><b style="height:67%"><i>403만원</i></b><span>1차년도</span></div><div class="bar"><b class="up" style="height:92%"><i>550만원</i></b><span>2차년도</span></div></div></div></div>
 </div><p class="note">※ 단순 참고 목적 예시로, 실제 소득과 상이할 수 있습니다. 수수료는 회사 사정에 따라 변경될 수 있습니다.</p></div></section>
 
 <section class="sec"><div class="wrap"><div class="sec-head"><h2>다양한 <span class="c-blue">활동지원제도</span></h2></div>

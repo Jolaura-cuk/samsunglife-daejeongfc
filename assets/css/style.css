@@ -212,8 +212,8 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 .bizcard{box-sizing:border-box;max-width:100%;min-width:0}.grid>*{min-width:0}
 /* STEP 카드 배경 이미지 */
 .steps .step{min-height:340px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;color:#fff;border:0;background:#1A4E9A center 15%/cover no-repeat;box-shadow:0 10px 26px rgba(27,28,42,.10)}
-.steps .step:nth-child(1){background-image:url(../img/s1.jpg?v=1797431281)}.steps .step:nth-child(2){background-image:url(../img/s2.jpg?v=1797431281)}
-.steps .step:nth-child(3){background-image:url(../img/s3.jpg?v=1797431281)}.steps .step:nth-child(4){background-image:url(../img/s4.jpg?v=1797431281)}
+.steps .step:nth-child(1){background-image:url(../img/s1.jpg?v=1797431807)}.steps .step:nth-child(2){background-image:url(../img/s2.jpg?v=1797431807)}
+.steps .step:nth-child(3){background-image:url(../img/s3.jpg?v=1797431807)}.steps .step:nth-child(4){background-image:url(../img/s4.jpg?v=1797431807)}
 .steps .step:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,60,130,0) 20%,rgba(20,60,130,.6) 50%,rgba(14,42,98,.94) 100%);z-index:0}
 .steps .step>*,.steps .step:before{position:relative;z-index:1}
 .steps .step:before{align-self:flex-start;background:#fff;color:var(--blue);padding:4px 10px;border-radius:8px}
@@ -284,8 +284,8 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 @media(min-width:901px){.grid.grid-2:has(>.form.paper){align-items:stretch!important}.form.paper{display:flex;flex-direction:column;gap:20px}.form.paper .paper-foot{margin-top:auto}}
 .edu-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-bottom:22px}.edu-top .edu-period{margin:0}.edu-pnote{font-size:13.5px;color:var(--muted)}
 @media(min-width:1024px){.hero-bg .hero-txt{max-width:720px}.hero-bg .btns{flex-wrap:nowrap;gap:10px}.hero-bg .btns .btn{padding:0 20px;font-size:15.5px;white-space:nowrap}}
-.steps.biz .step:nth-child(1){background-image:url(../img/t1.jpg?v=1797431281)}.steps.biz .step:nth-child(2){background-image:url(../img/t2.jpg?v=1797431281)}
-.steps.biz .step:nth-child(3){background-image:url(../img/t3.jpg?v=1797431281)}.steps.biz .step:nth-child(4){background-image:url(../img/t4.jpg?v=1797431281)}
+.steps.biz .step:nth-child(1){background-image:url(../img/t1.jpg?v=1797431807)}.steps.biz .step:nth-child(2){background-image:url(../img/t2.jpg?v=1797431807)}
+.steps.biz .step:nth-child(3){background-image:url(../img/t3.jpg?v=1797431807)}.steps.biz .step:nth-child(4){background-image:url(../img/t4.jpg?v=1797431807)}
 .steps .step h3{min-height:2.6em;display:flex;align-items:flex-end}.steps .step p{min-height:4.8em}
 .edu-top{flex-direction:column;align-items:flex-start;gap:8px}.edu-pnote{padding-left:6px}
 
@@ -320,3 +320,30 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 .card.bgimg.story:before{background:linear-gradient(180deg,rgba(14,42,98,0) 0%,rgba(14,42,98,.35) 25%,rgba(14,42,98,.88) 52%,rgba(10,32,78,.96) 100%)!important}.card.bgimg.story{background-position:center top}
 @media(min-width:769px){.card.bgimg.al{justify-content:flex-start;padding-top:170px}.card.bgimg.al p{min-height:0}.card.bgimg.al .chips{min-height:0}.grid.g5 .card.bgimg.al{padding-top:190px}}
 .card.bgimg.al:before{background:linear-gradient(180deg,rgba(20,60,130,0) 0%,rgba(20,60,130,.55) 35%,rgba(14,42,98,.93) 60%,rgba(14,42,98,.96) 100%)!important}
+@media(min-width:769px){.card.bgimg.al,.grid.g5 .card.bgimg.al{justify-content:flex-end!important;padding-top:24px!important}
+.card.bgimg.al p{min-height:4.9em!important}.card.bgimg.al .chips{min-height:72px!important;align-content:flex-start}
+.grid.g5 .card.bgimg.al p{min-height:6.4em!important}}
+.card.bgimg.al:before{background:linear-gradient(180deg,rgba(20,60,130,0) 25%,rgba(20,60,130,.6) 50%,rgba(14,42,98,.95) 72%,rgba(14,42,98,.97) 100%)!important}
+/* checklist instead of chips */
+.card.bgimg ul.chk{list-style:none;margin:14px 0 0;padding:14px 0 0;border-top:1px solid rgba(255,255,255,.35);display:grid;grid-template-columns:1fr;gap:7px}
+.card.bgimg ul.chk li{color:#fff;font-size:16px;font-weight:600;position:relative;padding-left:24px;line-height:1.4}
+.card.bgimg ul.chk li:before{content:"";position:absolute;left:2px;top:4px;width:12px;height:7px;border-left:2.5px solid #7CC0FF;border-bottom:2.5px solid #7CC0FF;transform:rotate(-45deg)}
+@media(min-width:769px){.card.bgimg.al .chips{min-height:0!important}.card.bgimg.al{min-height:460px}}
+/* fee visual */
+.fee{position:relative;overflow:hidden;border-radius:24px;padding:36px 40px;color:#fff;background:linear-gradient(135deg,#0E2A62 0%,#1d5fd1 100%)}
+.fee.b{background:linear-gradient(135deg,#1659c9 0%,#2388FF 60%,#7a5cff 100%)}
+.fee:after{content:"₩";position:absolute;right:-10px;top:-60px;font-size:300px;font-weight:900;color:rgba(255,255,255,.07);line-height:1}
+.fee-tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:6px 14px;border-radius:99px;font-size:15px;font-weight:600}
+.fee-avg{display:flex;align-items:center;gap:12px;font-size:40px;font-weight:800;margin:16px 0 26px;letter-spacing:-.02em}
+.fee-avg em{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:linear-gradient(145deg,#FFE08A,#E8A928);color:#6a4500;font-size:26px;font-weight:900;box-shadow:inset 0 -3px 0 rgba(0,0,0,.15),0 4px 10px rgba(0,0,0,.25)}
+.fee-avg small{font-size:22px;font-weight:700;margin-left:-6px}
+.bars{display:flex;gap:28px;align-items:flex-end;height:210px;border-bottom:1px solid rgba(255,255,255,.35);position:relative;z-index:1}
+.bar{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;position:relative}
+.bar b{display:block;width:100%;max-width:120px;border-radius:12px 12px 0 0;background:rgba(255,255,255,.35);position:relative}
+.bar b.up{background:linear-gradient(180deg,#FFE08A,#F2B93B)}
+.bar i{position:absolute;top:-34px;left:50%;transform:translateX(-50%);font-style:normal;font-weight:800;font-size:20px;white-space:nowrap}
+.bar span{position:absolute;bottom:-30px;font-size:15px;opacity:.85}
+.fee .bars{margin-bottom:34px}
+@media(max-width:768px){.fee{padding:28px 24px}.fee-avg{font-size:30px}.bars{height:170px}}
+@media(min-width:769px){.card.bgimg.al:has(ul.chk) p{min-height:6.7em!important}}
+.phero.has-img .notice{display:inline-block;max-width:640px;background:rgba(255,255,255,.85);line-height:1.6}
