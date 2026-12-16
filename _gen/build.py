@@ -168,16 +168,16 @@ page('recruit.html',f'모집요강 | {T}','삼성생명 GFC 지원 자격, 위�
 
 <section class="sec"><div class="wrap"><div class="sec-head"><h2>지원 대상과 <span class="c-blue">자격</span></h2><p>이전 경력과 지원 전 자격에 관계없이 새롭게 시작할 수 있습니다.</p></div>
 <div class="grid">
-<div class="card lite" data-en="NO LICENSE"><span class="lite-n">01</span><h3>자격 없이 지원 가능</h3><p>지원 전 단계에서는 보험 관련 필수 자격이나 활동 자격이 없어도 지원할 수 있습니다. 필요한 교육과 절차는 지원 후 안내받습니다.</p></div>
-<div class="card lite" data-en="ANY CAREER"><span class="lite-n">02</span><h3>이전 경력 무관</h3><p>이전에 어떤 일을 했는지와 관계없이 지원할 수 있습니다. 교육과 양성 프로그램을 통해 GFC 활동을 준비합니다.</p></div>
-<div class="card lite" data-en="WHO CAN APPLY"><span class="lite-n">03</span><h3>지원 자격</h3><p>고등학교 졸업 이상 학력의 남녀를 대상으로 모집합니다.</p></div>
+<div class="card lite" data-en="NO LICENSE"><h3>자격 없이 지원 가능</h3><p>지원 전 단계에서는 보험 관련 필수 자격이나 활동 자격이 없어도 지원할 수 있습니다. 필요한 교육과 절차는 지원 후 안내받습니다.</p></div>
+<div class="card lite" data-en="ANY CAREER"><h3>이전 경력 무관</h3><p>이전에 어떤 일을 했는지와 관계없이 지원할 수 있습니다. 교육과 양성 프로그램을 통해 GFC 활동을 준비합니다.</p></div>
+<div class="card lite" data-en="WHO CAN APPLY"><h3>지원 자격</h3><p>고등학교 졸업 이상 학력의 남녀를 대상으로 모집합니다.</p></div>
 </div></div></section>
 
 <section class="sec exp-sec" style="padding-top:0"><div class="wrap"><div class="sec-head"><h2>이런 경험이 <span class="c-blue">도움이 됩니다</span></h2><p>아래는 GFC 업무를 이해하기 위한 참고 경험이며, 필수 자격이나 우대조건을 뜻하지 않습니다.</p></div>
 <div class="grid">
-<div class="card lite" data-en="SALES &amp; B2B"><span class="lite-n">01</span><h3>영업 · B2B · 고객관리</h3><p>고객의 이야기를 듣고 관계를 이어온 경험</p></div>
-<div class="card lite" data-en="FINANCE"><span class="lite-n">02</span><h3>금융 · 재무 · 컨설팅</h3><p>재무 자료를 읽고 과제를 정리하거나 해결 방향을 설명해 본 경험</p></div>
-<div class="card lite" data-en="LICENSE &amp; SKILLS"><span class="lite-n">03</span><h3>자료 정리 · 설명 · 관련 자격</h3><p>문서 정리와 제안 경험, 금융·세무·회계 관련 자격</p></div>
+<div class="card lite" data-en="SALES &amp; B2B"><h3>영업 · B2B · 고객관리</h3><p>고객의 이야기를 듣고 관계를 이어온 경험</p></div>
+<div class="card lite" data-en="FINANCE"><h3>금융 · 재무 · 컨설팅</h3><p>재무 자료를 읽고 과제를 정리하거나 해결 방향을 설명해 본 경험</p></div>
+<div class="card lite" data-en="LICENSE &amp; SKILLS"><h3>자료 정리 · 설명 · 관련 자격</h3><p>문서 정리와 제안 경험, 금융·세무·회계 관련 자격</p></div>
 </div></div></section>
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>지원부터 위촉까지, <span class="c-blue">네 단계</span>로 진행됩니다</h2></div>
