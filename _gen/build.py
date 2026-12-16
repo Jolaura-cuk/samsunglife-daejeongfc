@@ -34,8 +34,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=57">
-<script src="assets/js/config.js?v=57"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=58">
+<script src="assets/js/config.js?v=58"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -44,7 +44,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=57"></script>
+<script src="assets/js/layout.js?v=58"></script>
 </body>
 </html>
 '''
@@ -144,7 +144,7 @@ page('about.html',f'GFC 소개 | {T}','CEO와 기업을 이해하는 금융 컨�
 </div></div></section>
 
 <section class="sec" style="padding-top:0"><div class="wrap"><div class="grid grid-2">
-<div class="card typo t1" data-en="YOUR CAREER CONTINUES"><h3>경험을 버리지 않고 이어가는 커리어</h3><p>GFC는 한 가지 경력만을 전제로 하는 직업이 아니라 기존의 경험과 관계, 전문성을 새로운 시장에서 활용할 수 있는 커리어입니다.</p><p>2026년 2월 말 위촉 컨설턴트 기준 주 활동 연령대는 40~60대이며, 최고 연령 78세, 최고 근속 43년으로 다양한 연령과 경력의 컨설턴트가 활동하고 있습니다. 주 활동 연령대는 현재 활동 컨설턴트에 대한 통계이며 지원 가능 연령을 의미하지 않습니다.</p><p>관련 자격을 갖춘 경우 생명보험뿐 아니라 자동차보험, 화재보험, 펀드, 신용카드 등으로 상담 영역을 넓힐 수 있습니다.</p></div>
+<div class="card typo t1" data-en="CAREER CONTINUES"><h3>경험을 버리지 않고 이어가는 커리어</h3><p>GFC는 한 가지 경력만을 전제로 하는 직업이 아니라 기존의 경험과 관계, 전문성을 새로운 시장에서 활용할 수 있는 커리어입니다.</p><p>2026년 2월 말 위촉 컨설턴트 기준 주 활동 연령대는 40~60대이며, 최고 연령 78세, 최고 근속 43년으로 다양한 연령과 경력의 컨설턴트가 활동하고 있습니다. 주 활동 연령대는 현재 활동 컨설턴트에 대한 통계이며 지원 가능 연령을 의미하지 않습니다.</p><p>관련 자격을 갖춘 경우 생명보험뿐 아니라 자동차보험, 화재보험, 펀드, 신용카드 등으로 상담 영역을 넓힐 수 있습니다.</p></div>
 <div class="card typo t2" data-en="NATIONWIDE NETWORK"><h3>전국 조직과 삼성생명의 지원을 기반으로</h3><p>GFC의 활동 뒤에는 전국 조직과 삼성생명의 교육·영업지원 시스템이 있습니다. 2025년 12월 기준 삼성생명 GFC사업부는 전국 12개 지역단, 91개 지점에서 약 6,000명의 컨설턴트가 활동하고 있습니다.</p>
 <div class="grid" style="margin-top:8px"><div><strong class="big c-blue">12</strong><span class="lbl"> 지역단</span></div><div><strong class="big c-blue">91</strong><span class="lbl"> 지점</span></div><div><strong class="big c-blue">6,000</strong><span class="lbl">명</span></div></div></div>
 </div></div></section>
@@ -169,7 +169,7 @@ page('recruit.html',f'모집요강 | {T}','삼성생명 GFC 지원 자격, 위�
 <section class="sec"><div class="wrap"><div class="sec-head"><h2>지원 대상과 <span class="c-blue">자격</span></h2><p>이전 경력과 지원 전 자격에 관계없이 새롭게 시작할 수 있습니다.</p></div>
 <div class="grid">
 <div class="card typo t1" data-en="NO LICENSE NEEDED"><h3>자격 없이 지원 가능</h3><p>지원 전 단계에서는 보험 관련 필수 자격이나 활동 자격이 없어도 지원할 수 있습니다. 필요한 교육과 절차는 지원 후 안내받습니다.</p></div>
-<div class="card typo t2" data-en="ANY CAREER WELCOME"><h3>이전 경력 무관</h3><p>이전에 어떤 일을 했는지와 관계없이 지원할 수 있습니다. 교육과 양성 프로그램을 통해 GFC 활동을 준비합니다.</p></div>
+<div class="card typo t2" data-en="ANY CAREER"><h3>이전 경력 무관</h3><p>이전에 어떤 일을 했는지와 관계없이 지원할 수 있습니다. 교육과 양성 프로그램을 통해 GFC 활동을 준비합니다.</p></div>
 <div class="card typo t3" data-en="WHO CAN APPLY"><h3>지원 자격</h3><p>고등학교 졸업 이상 학력의 남녀를 대상으로 모집합니다.</p></div>
 </div></div></section>
 

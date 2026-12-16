@@ -212,8 +212,8 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 .bizcard{box-sizing:border-box;max-width:100%;min-width:0}.grid>*{min-width:0}
 /* STEP 카드 배경 이미지 */
 .steps .step{min-height:340px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;color:#fff;border:0;background:#1A4E9A center 15%/cover no-repeat;box-shadow:0 10px 26px rgba(27,28,42,.10)}
-.steps .step:nth-child(1){background-image:url(../img/s1.jpg?v=1797458922)}.steps .step:nth-child(2){background-image:url(../img/s2.jpg?v=1797458922)}
-.steps .step:nth-child(3){background-image:url(../img/s3.jpg?v=1797458922)}.steps .step:nth-child(4){background-image:url(../img/s4.jpg?v=1797458922)}
+.steps .step:nth-child(1){background-image:url(../img/s1.jpg?v=1797458962)}.steps .step:nth-child(2){background-image:url(../img/s2.jpg?v=1797458962)}
+.steps .step:nth-child(3){background-image:url(../img/s3.jpg?v=1797458962)}.steps .step:nth-child(4){background-image:url(../img/s4.jpg?v=1797458962)}
 .steps .step:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,60,130,0) 20%,rgba(20,60,130,.6) 50%,rgba(14,42,98,.94) 100%);z-index:0}
 .steps .step>*,.steps .step:before{position:relative;z-index:1}
 .steps .step:before{align-self:flex-start;background:#fff;color:var(--blue);padding:4px 10px;border-radius:8px}
@@ -284,8 +284,8 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 @media(min-width:901px){.grid.grid-2:has(>.form.paper){align-items:stretch!important}.form.paper{display:flex;flex-direction:column;gap:20px}.form.paper .paper-foot{margin-top:auto}}
 .edu-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-bottom:22px}.edu-top .edu-period{margin:0}.edu-pnote{font-size:13.5px;color:var(--muted)}
 @media(min-width:1024px){.hero-bg .hero-txt{max-width:720px}.hero-bg .btns{flex-wrap:nowrap;gap:10px}.hero-bg .btns .btn{padding:0 20px;font-size:15.5px;white-space:nowrap}}
-.steps.biz .step:nth-child(1){background-image:url(../img/t1.jpg?v=1797458922)}.steps.biz .step:nth-child(2){background-image:url(../img/t2.jpg?v=1797458922)}
-.steps.biz .step:nth-child(3){background-image:url(../img/t3.jpg?v=1797458922)}.steps.biz .step:nth-child(4){background-image:url(../img/t4.jpg?v=1797458922)}
+.steps.biz .step:nth-child(1){background-image:url(../img/t1.jpg?v=1797458962)}.steps.biz .step:nth-child(2){background-image:url(../img/t2.jpg?v=1797458962)}
+.steps.biz .step:nth-child(3){background-image:url(../img/t3.jpg?v=1797458962)}.steps.biz .step:nth-child(4){background-image:url(../img/t4.jpg?v=1797458962)}
 .steps .step h3{min-height:2.6em;display:flex;align-items:flex-end}.steps .step p{min-height:4.8em}
 .edu-top{flex-direction:column;align-items:flex-start;gap:8px}.edu-pnote{padding-left:6px}
 
@@ -472,3 +472,11 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 .lite-n{position:absolute!important;right:26px;bottom:26px;font-size:46px!important;line-height:1;color:rgba(35,136,255,.18)!important;margin:0!important;letter-spacing:-1px!important}.card.lite:after{top:30px}
 .lite-n{bottom:auto!important;top:26px!important;font-size:30px!important;color:rgba(35,136,255,.35)!important}
 .card.lite{min-height:0!important;padding:56px 26px 24px!important;justify-content:flex-start}.card.lite:after{font-size:26px!important;top:18px!important;left:26px}.card.lite h3{min-height:0!important;font-size:21px!important;margin-bottom:6px!important}.card.lite p{min-height:0!important;font-size:16px!important}.lite-n{top:16px!important;font-size:24px!important}
+/* compact typo cards (standard card scale) */
+.card.typo{min-height:0!important;padding:70px 28px 28px!important;justify-content:flex-start!important}
+.card.typo:after{font-size:30px!important;top:22px!important;left:28px!important;opacity:.18}
+.card.typo h3{font-size:22px!important;min-height:0!important;margin-bottom:8px!important}
+.card.typo p{font-size:16px!important;min-height:0!important;line-height:1.65}
+.grid-2 .card.typo{padding-top:90px!important;min-height:0!important}
+.card.typo .eyebrow{margin-bottom:10px!important}
+.card.typo:after{white-space:nowrap;overflow:hidden}
