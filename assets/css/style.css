@@ -173,7 +173,7 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
   .card .big{font-size:28px}
   .sec .grid:not(.grid-2) .card{padding:22px}
 }
-.ft .ft-notice{font-size:14px;color:var(--ink);margin-top:14px;padding:10px 14px;background:var(--blue-50);border-radius:8px;display:inline-block}
+.ft .ft-notice{font-size:13px;color:var(--muted);margin-top:10px;padding:0;background:none}
 .phero .notice{max-width:none}@media (min-width:1025px){.phero .notice{white-space:nowrap}}
 .card.bgimg{position:relative;overflow:hidden;min-height:440px;justify-content:flex-end;color:#fff;background:#1A4E9A var(--img) center 10%/cover no-repeat;box-shadow:0 10px 26px rgba(27,28,42,.10)}
 .card.bgimg:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,60,130,0) 15%,rgba(20,60,130,.55) 45%,rgba(14,42,98,.92) 100%)}
