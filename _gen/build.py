@@ -328,7 +328,7 @@ page('briefing.html',f'직무설명회 | {T}','삼성생명 GFC 직무설명회 
 <section class="sec"><div class="wrap"><div class="grid grid-2" style="align-items:start">
 <div class="card"><span class="eyebrow">진행 예정 설명회</span><h3>삼성생명 GFC 잡페어 (대전)</h3>
 <p style="font-size:18px;color:var(--ink);font-weight:700;margin-bottom:0">지금까지 쌓아온 경험이 다음 꿈을 여는 힘이 됩니다.</p>
-<p style="margin-top:4px">편하게 식사하며 제2의 커리어가 나에게 맞는지 알아보세요.</p>
+<p style="margin-top:-8px">편하게 식사하며 제2의 커리어가 나에게 맞는지 알아보세요.</p>
 <table class="tbl" style="margin-top:8px"><tr><th>일시</th><td>2026. 12. 29.(화) 11:00~13:00</td></tr><tr><th>장소</th><td>베스타 뷔페 · 대전 서구 만년로 70</td></tr><tr><th>강의</th><td>GFC 수석강사 지점장</td></tr><tr><th>문의</th><td><a data-s="briefing-phone-link"></a></td></tr></table>
 <div class="mapbox"><iframe src="https://maps.google.com/maps?q=%EB%8C%80%EC%A0%84%20%EC%84%9C%EA%B5%AC%20%EB%A7%8C%EB%85%84%EB%A1%9C%2070&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="베스타 뷔페 위치"></iframe>
 <div class="map-btns"><a class="mbtn naver" href="https://map.naver.com/p/search/%EB%B2%A0%EC%8A%A4%ED%83%80%EB%B7%94%ED%8E%98%20%EB%8C%80%EC%A0%84%20%EB%A7%8C%EB%85%84%EB%A1%9C%2070" target="_blank" rel="noopener">네이버 지도로 보기</a><a class="mbtn kakao" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%84%9C%EA%B5%AC%20%EB%A7%8C%EB%85%84%EB%A1%9C%2070" target="_blank" rel="noopener">카카오맵으로 보기</a></div></div>
