@@ -34,8 +34,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=76">
-<script src="assets/js/config.js?v=76"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=77">
+<script src="assets/js/config.js?v=77"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -44,7 +44,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=76"></script>
+<script src="assets/js/layout.js?v=77"></script>
 </body>
 </html>
 '''
@@ -69,7 +69,7 @@ page('index.html',f'{T} | 기업재무컨설턴트 모집','삼성생명 GFC 대
 <div class="wrap hero-stats"><div class="grid">
 <div class="card"><span class="lbl">전체 월평균</span><strong class="big">508만원</strong></div>
 <div class="card"><span class="lbl">1년 이상 활동</span><strong class="big">716만원</strong></div>
-<div class="card"><span class="lbl">1년 이상 활동 상위 30%</span><strong class="big c-purple">1,565만원</strong></div>
+<div class="card"><span class="lbl">1년 이상 활동 상위 30%</span><strong class="big c-gold">1,565만원</strong></div>
 <div class="card"><span class="lbl">최고 근속</span><strong class="big c-blue">43년</strong></div>
 </div><p class="note">월 과세표준 기준 삼성생명 GFC사업부 2025년 평균, 근속은 2026년 2월 말 기준. 개인별 활동 결과에 따라 달라질 수 있습니다.</p></div>
 
