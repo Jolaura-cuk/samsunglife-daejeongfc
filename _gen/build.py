@@ -207,8 +207,8 @@ page('recruit.html',f'모집요강 | {T}','삼성생명 GFC 지원 자격, 위�
 <div class="grid grid-2">
 <div class="card bgimg al" style="--img:url(../img/c1.jpg)"><h3>모집 형태 · 계약</h3><p>삼성생명 임직원 채용이 아닌 위촉 컨설턴트 모집입니다.</p><ul class="chk"><li>위촉 컨설턴트 모집</li><li>임직원 채용 아님</li><li>위촉 계약 내용 확인</li><li>활동 조건 확인</li></ul></div>
 <div class="card bgimg al" style="--img:url(../img/c2.jpg)"><h3>자격 · 등록</h3><p>본인에게 적용되는 자격과 필요한 절차를 확인합니다.</p><ul class="chk"><li>지원 가능 여부 확인</li><li>시험·교육·등록 절차</li><li>제출서류 준비</li><li>자격 범위 내 상품별 활동</li></ul></div>
-<div class="card bgimg al" style="--img:url(../img/c3.jpg)"><h3>활동 지원 제도</h3><p>자격요건을 충족하면 다양한 지원을 받을 수 있습니다.</p><ul class="chk"><li>학자금 · 건강검진 · 경조</li><li>장기 활동 지원</li><li>지원금 환수 없음</li></ul></div>
-<div class="card bgimg al" style="--img:url(../img/c4.jpg)"><h3>활동 장소 · 방식</h3><p>가까운 곳에서 자율적으로 활동합니다.</p><ul class="chk"><li>거주지 인근 지역단 배정</li><li>자율 출퇴근</li></ul></div>
+<div class="card bgimg al" style="--img:url(../img/c3.jpg)"><h3>활동 지원 제도</h3><p>자격요건을 충족하면 다양한 지원을 받을 수 있습니다.</p><ul class="chk"><li>자격요건 충족 시 지원</li><li>학자금 · 건강검진 · 경조</li><li>장기 활동 지원</li><li>지원금 환수 없음</li></ul></div>
+<div class="card bgimg al" style="--img:url(../img/c4.jpg)"><h3>활동 장소 · 방식</h3><p>가까운 곳에서 자율적으로 활동합니다.</p><ul class="chk"><li>거주지 인근 지역단 배정</li><li>지역단 소속 활동</li><li>자율 출퇴근</li><li>활동 일정 자율 관리</li></ul></div>
 </div><p class="note">세부 모집·위촉 조건은 지원 시점의 안내를 확인해 주세요.</p></div></section>
 '''+CTA)
 
