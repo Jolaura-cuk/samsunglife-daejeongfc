@@ -34,8 +34,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=40">
-<script src="assets/js/config.js?v=40"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=41">
+<script src="assets/js/config.js?v=41"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -44,7 +44,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=40"></script>
+<script src="assets/js/layout.js?v=41"></script>
 </body>
 </html>
 '''
@@ -295,8 +295,8 @@ page('success.html',f'성공스토리 | {T}','다양한 경력에서 출발한 �
 
 <section class="sec"><div class="wrap"><div class="sec-head"><h2>GFC <span class="c-blue">커리어 패스</span></h2><p>삼성생명 GFC에게는 영업 성과를 바탕으로 고소득을 목표로 하는 길과, 일정 과정을 거쳐 관리자로 전환하는 길이 있습니다.</p></div>
 <div class="grid grid-2">
-<div class="card"><span class="eyebrow">Pro GFC</span><h3>고소득의 길 (영업 전문 경로)</h3><p>Club(30만 ~ 150만), 명인, 프레스티지, 명예임원으로 이어지는 영업 성과와 전문성 중심의 경로입니다.</p><div class="chips"><span class="chip">Club</span><span class="chip">명인</span><span class="chip">프레스티지</span><span class="chip">명예임원</span></div></div>
-<div class="card"><span class="eyebrow">Manager</span><h3>관리자의 길 (관리자 전환 경로)</h3><p>일반 GFC에서 CM, CA(컨설턴트)를 거쳐 지점장·지역단장으로 전환하는 경로이며, 삼성생명 계약직 직원 전환이 가능합니다.</p><div class="chips"><span class="chip">CM</span><span class="chip">CA</span><span class="chip">지점장</span><span class="chip">지역단장</span></div></div>
+<div class="card"><span class="eyebrow">Pro GFC</span><h3>고소득의 길 (영업 전문 경로)</h3><p>Club(30만 ~ 150만), 명인, 프레스티지, 명예임원으로 이어지는 영업 성과와 전문성 중심의 경로입니다.</p><div class="stairs"><svg class="st-arrow" viewBox="0 0 400 200" preserveAspectRatio="none" aria-hidden="true"><path d="M30 175 L130 130 L230 85 L340 30" fill="none" stroke="#F2A900" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round"/><path d="M318 26 L346 27 L336 52" fill="none" stroke="#F2A900" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><ol><li class="s1"><span class="st-n">STEP 1</span><b>Club</b></li><li class="s2"><span class="st-n">STEP 2</span><b>명인</b></li><li class="s3"><span class="st-n">STEP 3</span><b>프레스티지</b></li><li class="s4"><span class="st-n">STEP 4</span><b>명예임원</b></li></ol></div></div>
+<div class="card"><span class="eyebrow">Manager</span><h3>관리자의 길 (관리자 전환 경로)</h3><p>일반 GFC에서 CM, CA(컨설턴트)를 거쳐 지점장·지역단장으로 전환하는 경로이며, 삼성생명 계약직 직원 전환이 가능합니다.</p><div class="stairs"><svg class="st-arrow" viewBox="0 0 400 200" preserveAspectRatio="none" aria-hidden="true"><path d="M30 175 L130 130 L230 85 L340 30" fill="none" stroke="#F2A900" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round"/><path d="M318 26 L346 27 L336 52" fill="none" stroke="#F2A900" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><ol><li class="s1"><span class="st-n">STEP 1</span><b>CM</b></li><li class="s2"><span class="st-n">STEP 2</span><b>CA</b></li><li class="s3"><span class="st-n">STEP 3</span><b>지점장</b></li><li class="s4"><span class="st-n">STEP 4</span><b>지역단장</b></li></ol></div></div>
 </div></div></section>
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>각자의 경험이 기업 컨설팅의 <span class="c-blue">전문성</span>으로 이어집니다</h2></div>
