@@ -222,3 +222,6 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 .logo-div{width:1px;height:26px;background:#CBD5E1}.logo b{font-size:19px;font-weight:800;color:var(--blue)}
 .ft-logo{height:34px;width:auto;display:block;margin-bottom:14px}
 @media (max-width:1024px){.logo img{height:32px}.logo b{font-size:17px}.logo-div{height:22px}}
+.logo img{height:36px}.logo b{font-size:24px;font-weight:800;color:#2388FF;letter-spacing:-.01em;line-height:1}
+.logo-div{background:#2388FF;opacity:.35;height:28px}
+@media (max-width:1024px){.logo img{height:30px}.logo b{font-size:20px}.logo-div{height:22px}}
