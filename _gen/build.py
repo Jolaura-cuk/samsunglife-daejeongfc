@@ -34,8 +34,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=46">
-<script src="assets/js/config.js?v=46"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=47">
+<script src="assets/js/config.js?v=47"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -44,7 +44,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=46"></script>
+<script src="assets/js/layout.js?v=47"></script>
 </body>
 </html>
 '''
@@ -372,7 +372,7 @@ for blk in faqs:
     q,a=blk.split('\n',1)
     items+=f'<details><summary>{q}</summary><div class="a">{a}</div></details>\n'
 page('faq.html',f'자주 묻는 질문 | {T}','삼성생명 GFC 지원 전에 가장 많이 묻는 질문과 답변.','''
-<section class="phero has-img" style="background-image:url(assets/img/faq.svg)"><div class="wrap"><span class="eyebrow">FAQ</span><h1>자주 묻는 질문</h1><p>삼성생명 GFC 지원 전에 가장 많이 묻는 질문과 답변입니다.</p></div></section>
+<section class="phero has-img" style="background-image:url(assets/img/faqh.jpg)"><div class="wrap"><span class="eyebrow">FAQ</span><h1>자주 묻는 질문</h1><p>삼성생명 GFC 지원 전에 가장 많이 묻는 질문과 답변입니다.</p></div></section>
 <section class="sec"><div class="wrap faq">'''+items+'''<p class="note">더 궁금한 점은 <a href="apply.html?type=consult">상담 신청</a>으로 문의해 주세요.</p></div></section>
 '''+CTA)
 
