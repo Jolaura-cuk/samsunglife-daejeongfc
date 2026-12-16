@@ -14,8 +14,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="assets/css/style.css?v=7">
-<script src="assets/js/config.js?v=7"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=8">
+<script src="assets/js/config.js?v=8"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -24,7 +24,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=7"></script>
+<script src="assets/js/layout.js?v=8"></script>
 </body>
 </html>
 '''
@@ -140,7 +140,7 @@ page('about.html',f'GFC 소개 | {T}','CEO와 기업을 이해하는 금융 컨�
 # ---------------- recruit
 page('recruit.html',f'모집요강 | {T}','삼성생명 GFC 지원 자격, 위촉 절차, GTC 교육 과정을 안내합니다.','''
 <section class="phero"><div class="wrap"><span class="eyebrow">모집요강</span><h1>기업과 CEO를 만나는 일,<br>시작 전에 알아보세요</h1>
-<p>삼성생명 GFC는 기업의 보장과 재무적 과제를 상담하는 기업재무컨설턴트입니다. 위촉 형태와 활동 내용, 교육 과정을 살펴보고 지원을 준비하세요.</p>
+<p>삼성생명 GFC는 기업의 보장과 재무적 과제를 상담하는 기업재무컨설턴트입니다.<br>위촉 형태와 활동 내용, 교육 과정을 살펴보고 지원을 준비하세요.</p>
 <p class="notice">※ 본 모집은 삼성생명 임직원 채용이 아닌 GFC 위촉 컨설턴트 모집입니다. 세부 자격과 위촉 조건은 모집 담당자에게 확인해 주세요.</p></div></section>
 
 <section class="sec"><div class="wrap"><div class="sec-head"><h2>지원 대상과 <span class="c-blue">자격</span></h2><p>이전 경력과 지원 전 자격에 관계없이 새롭게 시작할 수 있습니다.</p></div>
