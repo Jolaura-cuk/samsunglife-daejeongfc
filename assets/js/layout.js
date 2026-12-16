@@ -41,6 +41,7 @@
   document.querySelectorAll('[data-s]').forEach(function (el) {
     var k = el.getAttribute('data-s');
     if (k === 'phone-link') { el.href = 'tel:' + S.phone; el.textContent = S.phone; }
+    else if (k === 'briefing-phone-link') { el.href = 'tel:' + S.briefingPhone; el.textContent = S.briefingPhone; }
     else if (k === 'email-link') { el.href = 'mailto:' + S.email; el.textContent = S.email; }
     else el.textContent = S[k];
   });

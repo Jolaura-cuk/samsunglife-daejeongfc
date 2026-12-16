@@ -13,6 +13,7 @@ window.SITE = {
   managerTitle: "수석팀장",
   phone: "010-5002-8841",
   email: "gkatks5ghl@naver.com",
+  briefingPhone: "010-3000-8755",            // 직무설명회 문의 전화
   zip: "35209",
   address: "대전 서구 한밭대로 755 (삼성생명) 삼성생명빌딩 18층",
   /* 상담·지원 신청서가 도착할 이메일 */
