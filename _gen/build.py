@@ -14,8 +14,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="assets/css/style.css?v=4">
-<script src="assets/js/config.js?v=4"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=5">
+<script src="assets/js/config.js?v=5"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -24,7 +24,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=4"></script>
+<script src="assets/js/layout.js?v=5"></script>
 </body>
 </html>
 '''
@@ -51,7 +51,7 @@ page('index.html',f'{T} | 기업재무컨설턴트 모집','삼성생명 GFC 대
 <div class="card"><span class="lbl">1년 이상 활동</span><strong class="big">716만원</strong></div>
 <div class="card"><span class="lbl">1년 이상 활동 상위 30%</span><strong class="big c-purple">1,565만원</strong></div>
 <div class="card"><span class="lbl">최고 근속</span><strong class="big c-blue">43년</strong></div>
-</div><p class="note">월 과세표준 기준 삼성생명 GFC사업부 2025년 평균, 근속은 2025년 2월 말 기준. 개인별 활동 결과에 따라 달라질 수 있습니다.</p></div>
+</div><p class="note">월 과세표준 기준 삼성생명 GFC사업부 2025년 평균, 근속은 2026년 2월 말 기준. 개인별 활동 결과에 따라 달라질 수 있습니다.</p></div>
 
 <section class="sec"><div class="wrap">
 <div class="split"><div class="simg" style="background-image:url(assets/img/meeting.jpg)" role="img" aria-label="기업 대표와 상담하는 GFC 컨설턴트"></div>
@@ -66,7 +66,7 @@ page('index.html',f'{T} | 기업재무컨설턴트 모집','삼성생명 GFC 대
 <div class="card"><span class="lbl">주 연령대</span><strong class="big">30~60대</strong></div>
 <div class="card"><span class="lbl">최고 연령</span><strong class="big">78세</strong></div>
 <div class="card"><span class="lbl">최고 근속</span><strong class="big">43년</strong></div>
-</div><p class="note">삼성생명 GFC사업부 2025년 2월 말 위촉 컨설턴트 기준</p>
+</div><p class="note">삼성생명 GFC사업부 2026년 2월 말 위촉 컨설턴트 기준</p>
 </div></section>
 
 <section class="sec" style="padding-top:0"><div class="wrap">
@@ -99,7 +99,7 @@ page('about.html',f'GFC 소개 | {T}','CEO와 기업을 이해하는 금융 컨�
 <table class="tbl">
 <tr><th>하는 일</th><td>기업보장·퇴직연금·CEO 플랜·개인보장 검토, 임직원 단체보험, 기업 승계 관련 검토</td></tr>
 <tr><th>고객</th><td>5인 이상 국내 기업 81.9만 개(2024 전국사업체조사, 통계청) 규모의 기업보험 시장</td></tr>
-<tr><th>활동 연령</th><td>주 활동 연령 30~60대, 최고 연령 78세·최고 근속 43년(2025년 2월 말 위촉 컨설턴트 기준)</td></tr>
+<tr><th>활동 연령</th><td>주 활동 연령 30~60대, 최고 연령 78세·최고 근속 43년(2026년 2월 말 위촉 컨설턴트 기준)</td></tr>
 <tr><th>교육</th><td>GTC I~IV 단계별 교육, 삼성생명 교육·영업지원 시스템</td></tr>
 <tr><th>신분</th><td>임직원 채용이 아닌 위촉 컨설턴트(개인사업자)</td></tr>
 <tr><th>보상</th><td>고정급 없이 성과에 따른 수수료. 전체 월평균 과세표준 508만원, 1년 이상 활동 716만원, 1년 이상 활동 상위 30% 1,565만원(2025년 기준)</td></tr>
@@ -121,7 +121,7 @@ page('about.html',f'GFC 소개 | {T}','CEO와 기업을 이해하는 금융 컨�
 </div></div></section>
 
 <section class="sec" style="padding-top:0"><div class="wrap"><div class="grid grid-2">
-<div class="card"><h3>경험을 버리지 않고 이어가는 커리어</h3><p>GFC는 한 가지 경력만을 전제로 하는 직업이 아니라 기존의 경험과 관계, 전문성을 새로운 시장에서 활용할 수 있는 커리어입니다.</p><p>2025년 2월 말 위촉 컨설턴트 기준 주 활동 연령대는 30~60대이며, 최고 연령 78세, 최고 근속 43년으로 다양한 연령과 경력의 컨설턴트가 활동하고 있습니다. 주 활동 연령대는 현재 활동 컨설턴트에 대한 통계이며 지원 가능 연령을 의미하지 않습니다.</p><p>관련 자격을 갖춘 경우 생명보험뿐 아니라 자동차보험, 화재보험, 펀드, 신용카드 등으로 상담 영역을 넓힐 수 있습니다.</p></div>
+<div class="card"><h3>경험을 버리지 않고 이어가는 커리어</h3><p>GFC는 한 가지 경력만을 전제로 하는 직업이 아니라 기존의 경험과 관계, 전문성을 새로운 시장에서 활용할 수 있는 커리어입니다.</p><p>2026년 2월 말 위촉 컨설턴트 기준 주 활동 연령대는 30~60대이며, 최고 연령 78세, 최고 근속 43년으로 다양한 연령과 경력의 컨설턴트가 활동하고 있습니다. 주 활동 연령대는 현재 활동 컨설턴트에 대한 통계이며 지원 가능 연령을 의미하지 않습니다.</p><p>관련 자격을 갖춘 경우 생명보험뿐 아니라 자동차보험, 화재보험, 펀드, 신용카드 등으로 상담 영역을 넓힐 수 있습니다.</p></div>
 <div class="card"><h3>전국 조직과 삼성생명의 지원을 기반으로</h3><p>GFC의 활동 뒤에는 전국 조직과 삼성생명의 교육·영업지원 시스템이 있습니다. 2025년 12월 기준 삼성생명 GFC사업부는 전국 12개 지역단, 91개 지점에서 약 6,000명의 컨설턴트가 활동하고 있습니다.</p>
 <div class="grid" style="margin-top:8px"><div><strong class="big c-blue">12</strong><span class="lbl"> 지역단</span></div><div><strong class="big c-blue">91</strong><span class="lbl"> 지점</span></div><div><strong class="big c-blue">6,000</strong><span class="lbl">명</span></div></div></div>
 </div></div></section>

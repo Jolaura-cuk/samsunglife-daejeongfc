@@ -28,7 +28,7 @@
       '<div><strong>' + S.branch + ' · ' + S.manager + ' ' + S.managerTitle + '</strong>' +
       '<p>' + S.zip + ' ' + S.address + '</p>' +
       '<p>Tel <a href="tel:' + S.phone + '">' + S.phone + '</a> · <a href="mailto:' + S.email + '">' + S.email + '</a></p>' +
-      '<p class="small">본 사이트는 삼성생명 GFC(기업재무컨설턴트) 모집을 위한 웹사이트이며, 삼성생명 임직원 채용과는 무관합니다.</p></div>' +
+      '<p class="ft-notice">삼성생명 GFC(기업재무컨설턴트) 모집을 위한 웹사이트이며, 삼성생명 임직원 채용과는 무관합니다.</p></div>' +
       '<div class="ft-links"><a href="privacy.html">개인정보 처리방침</a><a href="faq.html">FAQ</a></div>' +
       '</div>';
   }
