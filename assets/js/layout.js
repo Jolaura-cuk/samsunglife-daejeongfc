@@ -61,8 +61,10 @@
       data._template = 'table';
       data['접수 사이트'] = S.domain;
       btn.disabled = true; btn.textContent = '전송 중...';
+      var ac = window.AbortController ? new AbortController() : null;
+      if (ac) setTimeout(function () { ac.abort(); }, 20000);
       fetch('https://formsubmit.co/ajax/' + S.formEmail, {
-        method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        signal: ac ? ac.signal : undefined, method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify(data)
       }).then(function (r) { return r.json(); }).then(function (res) {
         if (String(res.success) !== 'true') throw new Error(res.message || 'fail');
