@@ -288,10 +288,19 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 .steps.biz .step:nth-child(3){background-image:url(../img/t3.jpg)}.steps.biz .step:nth-child(4){background-image:url(../img/t4.jpg)}
 .steps .step h3{min-height:2.6em;display:flex;align-items:flex-end}.steps .step p{min-height:4.8em}
 .edu-top{flex-direction:column;align-items:flex-start;gap:8px}.edu-pnote{padding-left:6px}
-.steps.comp .step:nth-child(1){background-image:url(../img/u1.jpg)}.steps.comp .step:nth-child(2){background-image:url(../img/u2.jpg)}.steps.comp .step:nth-child(3){background-image:url(../img/u3.jpg)}
+
 @media(min-width:1100px){.sec-head p.one{max-width:none;white-space:nowrap;font-size:16.5px}}
 @media(min-width:1100px){.phero.has-img .wrap>p.two{max-width:none;white-space:nowrap;font-size:17px;text-shadow:0 0 12px #F6FAFF,0 0 4px #F6FAFF}}
 .steps .step h3{font-size:24px!important;line-height:1.3}.steps .step p{font-size:17px!important;line-height:1.55;opacity:1}
 .steps.comp .step h3{font-size:28px!important}.steps.comp .step p{font-size:19px!important;min-height:0}
 .card.bgimg h3{font-size:24px}.card.bgimg p{font-size:16.5px;line-height:1.6}
 @media(max-width:768px){.steps .step h3{font-size:21px!important}.steps .step p{font-size:16px!important}}
+.steps.comp .step p{min-height:3.1em!important}
+.steps.comp .step{position:relative;overflow:hidden;min-height:300px;background-image:none!important}
+.steps.comp .step:nth-child(1){background:linear-gradient(135deg,#5FA8FF,#2388FF)!important}
+.steps.comp .step:nth-child(2){background:linear-gradient(135deg,#2388FF,#1660C4)!important}
+.steps.comp .step:nth-child(3){background:linear-gradient(135deg,#1660C4,#6B4FE0)!important}
+.steps.comp .step:before{display:none}
+.steps.comp .step:after{content:attr(data-en);position:absolute;left:22px;right:10px;top:22px;font-size:54px;line-height:1;font-weight:900;letter-spacing:-1px;color:#fff;opacity:.16;word-break:keep-all;pointer-events:none}
+.steps.comp .step>*{position:relative;z-index:1}
+.steps.comp .step h3{font-size:32px!important}.steps.comp .step p{font-size:20px!important}
