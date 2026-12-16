@@ -30,8 +30,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=26">
-<script src="assets/js/config.js?v=26"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=27">
+<script src="assets/js/config.js?v=27"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -40,7 +40,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=26"></script>
+<script src="assets/js/layout.js?v=27"></script>
 </body>
 </html>
 '''
@@ -248,7 +248,7 @@ page('compensation.html',f'보상 &amp; 비전 | {T}','삼성생명 GFC의 소�
 <section class="phero has-img" style="background-image:url(assets/img/sedan.jpg)"><div class="wrap"><span class="eyebrow">보상 &amp; 비전</span><h1>The Master<br>프로로서의 성공, 그 이상의 자부심</h1>
 <p>본인의 의지와 노력 여하에 따라 상한선 없는 수수료를 받게 됩니다. 단, 위촉초기에는 활동비를 지급해서 활동에 집중할 수 있는 시간을 확보해 줍니다.</p></div></section>
 
-<section class="sec"><div class="wrap"><div class="steps">
+<section class="sec"><div class="wrap"><div class="steps comp">
 <div class="step"><h3>활동 초기</h3><p>위촉초기 활동비 지급</p></div>
 <div class="step"><h3>활동 과정</h3><p>활동에 집중할 수 있는 시간 확보</p></div>
 <div class="step"><h3>성장과 보상</h3><p>본인의 의지와 노력 여하에 따라 상한선 없는 수수료</p></div>
