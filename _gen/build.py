@@ -34,8 +34,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=42">
-<script src="assets/js/config.js?v=42"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=44">
+<script src="assets/js/config.js?v=44"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -44,7 +44,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=42"></script>
+<script src="assets/js/layout.js?v=44"></script>
 </body>
 </html>
 '''
@@ -99,8 +99,8 @@ page('index.html',f'{T} | 기업재무컨설턴트 모집','삼성생명 GFC 대
 </div></section>
 
 <section class="sec sec-tint"><div class="wrap"><div class="grid grid-2">
-<div class="card white"><div class="ico">01</div><h3>삼성만의 지원 시스템</h3><p>초보부터 고능률까지 이어지는 체계적인 양성 과정. 관련 경력이 없는 분도 단계별 교육과 지원을 통해 금융전문가로 성장할 수 있도록 돕습니다.</p></div>
-<div class="card white"><div class="ico p">02</div><h3>종합금융 컨설팅</h3><p>생명보험, 자동차보험, 화재보험, 펀드, 신용카드 등 다양한 금융상품을 바탕으로 고객 상황에 맞는 종합금융 컨설팅을 제공합니다. (해당 자격 보유자에 한합니다.)</p></div>
+<div class="card typo t1" data-en="SUPPORT SYSTEM"><h3>삼성만의 지원 시스템</h3><p>초보부터 고능률까지 이어지는 체계적인 양성 과정. 관련 경력이 없는 분도 단계별 교육과 지원을 통해 금융전문가로 성장할 수 있도록 돕습니다.</p></div>
+<div class="card typo t3" data-en="TOTAL FINANCE"><h3>종합금융 컨설팅</h3><p>생명보험, 자동차보험, 화재보험, 펀드, 신용카드 등 다양한 금융상품을 바탕으로 고객 상황에 맞는 종합금융 컨설팅을 제공합니다. (해당 자격 보유자에 한합니다.)</p></div>
 </div></div></section>
 
 <section class="sec region-sec"><div class="wrap">
@@ -130,9 +130,9 @@ page('about.html',f'GFC 소개 | {T}','CEO와 기업을 이해하는 금융 컨�
 </table></div></section>
 
 <section class="sec sec-tint"><div class="wrap"><div class="grid grid-2">
-<div class="card white"><span class="eyebrow">GFC란?</span><h3>Group Financial Consultant</h3><p>삼성생명 GFC는 Group Financial Consultant의 약자입니다. 기업보험시장에서 기업과 CEO를 만나 기업보장, 퇴직연금, CEO 관련 플랜 등 다양한 재무적 과제를 함께 살펴봅니다.</p><p>단순히 한 가지 금융상품을 소개하는 것이 아니라 기업의 상황을 이해하고 필요한 대비 방향을 함께 검토하는 일을 합니다.</p></div>
-<div class="card white"><span class="eyebrow">기업과 CEO의 고민</span><h3>기업과 CEO의 고민에서 일이 시작됩니다</h3><p>기업에는 임직원 재해, 퇴직재원, CEO와 임원의 보장, 기업의 지속과 승계 등 여러 재무적 과제가 있습니다. GFC는 이러한 상황을 살펴보고 필요한 영역을 함께 검토합니다.</p>
-<div class="chips"><span class="chip">기업보장</span><span class="chip">퇴직연금</span><span class="chip">CEO Plan</span><span class="chip">개인보장</span></div>
+<div class="card typo t2" data-en="GROUP FINANCIAL CONSULTANT"><span class="eyebrow">GFC란?</span><h3>Group Financial Consultant</h3><p>삼성생명 GFC는 Group Financial Consultant의 약자입니다. 기업보험시장에서 기업과 CEO를 만나 기업보장, 퇴직연금, CEO 관련 플랜 등 다양한 재무적 과제를 함께 살펴봅니다.</p><p>단순히 한 가지 금융상품을 소개하는 것이 아니라 기업의 상황을 이해하고 필요한 대비 방향을 함께 검토하는 일을 합니다.</p></div>
+<div class="card typo t3" data-en="CEO's CHALLENGE"><span class="eyebrow">기업과 CEO의 고민</span><h3>기업과 CEO의 고민에서 일이 시작됩니다</h3><p>기업에는 임직원 재해, 퇴직재원, CEO와 임원의 보장, 기업의 지속과 승계 등 여러 재무적 과제가 있습니다. GFC는 이러한 상황을 살펴보고 필요한 영역을 함께 검토합니다.</p>
+<ul class="chk two"><li>기업보장</li><li>퇴직연금</li><li>CEO Plan</li><li>개인보장</li></ul>
 <p style="font-size:14px">가업승계나 주식가치와 같이 전문적인 세무·회계 판단이 필요한 부분은 관련 전문가의 확인과 협업이 필요합니다.</p></div>
 </div></div></section>
 
@@ -144,8 +144,8 @@ page('about.html',f'GFC 소개 | {T}','CEO와 기업을 이해하는 금융 컨�
 </div></div></section>
 
 <section class="sec" style="padding-top:0"><div class="wrap"><div class="grid grid-2">
-<div class="card"><h3>경험을 버리지 않고 이어가는 커리어</h3><p>GFC는 한 가지 경력만을 전제로 하는 직업이 아니라 기존의 경험과 관계, 전문성을 새로운 시장에서 활용할 수 있는 커리어입니다.</p><p>2026년 2월 말 위촉 컨설턴트 기준 주 활동 연령대는 40~60대이며, 최고 연령 78세, 최고 근속 43년으로 다양한 연령과 경력의 컨설턴트가 활동하고 있습니다. 주 활동 연령대는 현재 활동 컨설턴트에 대한 통계이며 지원 가능 연령을 의미하지 않습니다.</p><p>관련 자격을 갖춘 경우 생명보험뿐 아니라 자동차보험, 화재보험, 펀드, 신용카드 등으로 상담 영역을 넓힐 수 있습니다.</p></div>
-<div class="card"><h3>전국 조직과 삼성생명의 지원을 기반으로</h3><p>GFC의 활동 뒤에는 전국 조직과 삼성생명의 교육·영업지원 시스템이 있습니다. 2025년 12월 기준 삼성생명 GFC사업부는 전국 12개 지역단, 91개 지점에서 약 6,000명의 컨설턴트가 활동하고 있습니다.</p>
+<div class="card typo t1" data-en="YOUR CAREER CONTINUES"><h3>경험을 버리지 않고 이어가는 커리어</h3><p>GFC는 한 가지 경력만을 전제로 하는 직업이 아니라 기존의 경험과 관계, 전문성을 새로운 시장에서 활용할 수 있는 커리어입니다.</p><p>2026년 2월 말 위촉 컨설턴트 기준 주 활동 연령대는 40~60대이며, 최고 연령 78세, 최고 근속 43년으로 다양한 연령과 경력의 컨설턴트가 활동하고 있습니다. 주 활동 연령대는 현재 활동 컨설턴트에 대한 통계이며 지원 가능 연령을 의미하지 않습니다.</p><p>관련 자격을 갖춘 경우 생명보험뿐 아니라 자동차보험, 화재보험, 펀드, 신용카드 등으로 상담 영역을 넓힐 수 있습니다.</p></div>
+<div class="card typo t2" data-en="NATIONWIDE NETWORK"><h3>전국 조직과 삼성생명의 지원을 기반으로</h3><p>GFC의 활동 뒤에는 전국 조직과 삼성생명의 교육·영업지원 시스템이 있습니다. 2025년 12월 기준 삼성생명 GFC사업부는 전국 12개 지역단, 91개 지점에서 약 6,000명의 컨설턴트가 활동하고 있습니다.</p>
 <div class="grid" style="margin-top:8px"><div><strong class="big c-blue">12</strong><span class="lbl"> 지역단</span></div><div><strong class="big c-blue">91</strong><span class="lbl"> 지점</span></div><div><strong class="big c-blue">6,000</strong><span class="lbl">명</span></div></div></div>
 </div></div></section>
 
@@ -168,16 +168,16 @@ page('recruit.html',f'모집요강 | {T}','삼성생명 GFC 지원 자격, 위�
 
 <section class="sec"><div class="wrap"><div class="sec-head"><h2>지원 대상과 <span class="c-blue">자격</span></h2><p>이전 경력과 지원 전 자격에 관계없이 새롭게 시작할 수 있습니다.</p></div>
 <div class="grid">
-<div class="card"><span class="chip" style="align-self:flex-start">자격 없이 지원 가능</span><p>지원 전 단계에서는 보험 관련 필수 자격이나 활동 자격이 없어도 지원할 수 있습니다. 필요한 교육과 절차는 지원 후 안내받습니다.</p></div>
-<div class="card"><span class="chip" style="align-self:flex-start">이전 경력 무관</span><p>이전에 어떤 일을 했는지와 관계없이 지원할 수 있습니다. 교육과 양성 프로그램을 통해 GFC 활동을 준비합니다.</p></div>
-<div class="card blue"><span class="chip" style="align-self:flex-start;background:#fff">지원 자격</span><p style="color:#fff">고등학교 졸업 이상 학력의 남녀를 대상으로 모집합니다.</p></div>
+<div class="card typo t1" data-en="NO LICENSE NEEDED"><h3>자격 없이 지원 가능</h3><p>지원 전 단계에서는 보험 관련 필수 자격이나 활동 자격이 없어도 지원할 수 있습니다. 필요한 교육과 절차는 지원 후 안내받습니다.</p></div>
+<div class="card typo t2" data-en="ANY CAREER WELCOME"><h3>이전 경력 무관</h3><p>이전에 어떤 일을 했는지와 관계없이 지원할 수 있습니다. 교육과 양성 프로그램을 통해 GFC 활동을 준비합니다.</p></div>
+<div class="card typo t3" data-en="WHO CAN APPLY"><h3>지원 자격</h3><p>고등학교 졸업 이상 학력의 남녀를 대상으로 모집합니다.</p></div>
 </div></div></section>
 
 <section class="sec" style="padding-top:0"><div class="wrap"><div class="sec-head"><h2>이런 경험이 도움이 됩니다</h2><p>아래는 GFC 업무를 이해하기 위한 참고 경험이며, 필수 자격이나 우대조건을 뜻하지 않습니다.</p></div>
 <div class="grid">
-<div class="card"><span class="chip" style="align-self:flex-start">영업 · B2B · 고객관리</span><p>고객의 이야기를 듣고 관계를 이어온 경험</p></div>
-<div class="card"><span class="chip" style="align-self:flex-start">금융 · 재무 · 컨설팅</span><p>재무 자료를 읽고 과제를 정리하거나 해결 방향을 설명해 본 경험</p></div>
-<div class="card blue"><span class="chip" style="align-self:flex-start;background:#fff">자료 정리 · 설명 · 관련 자격</span><p style="color:#fff">문서 정리와 제안 경험, 금융·세무·회계 관련 자격</p></div>
+<div class="card typo t1" data-en="SALES &amp; B2B"><h3>영업 · B2B · 고객관리</h3><p>고객의 이야기를 듣고 관계를 이어온 경험</p></div>
+<div class="card typo t2" data-en="FINANCE"><h3>금융 · 재무 · 컨설팅</h3><p>재무 자료를 읽고 과제를 정리하거나 해결 방향을 설명해 본 경험</p></div>
+<div class="card typo t3" data-en="LICENSE &amp; SKILLS"><h3>자료 정리 · 설명 · 관련 자격</h3><p>문서 정리와 제안 경험, 금융·세무·회계 관련 자격</p></div>
 </div></div></section>
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>지원부터 위촉까지, <span class="c-blue">네 단계</span>로 진행됩니다</h2></div>
@@ -218,9 +218,9 @@ page('business.html',f'비즈니스 모델 | {T}','기업재무·퇴직연금·C
 <p class="two">GFC는 기업과 CEO, 임직원의 상황을 함께 살피고 필요한 과제를 정리합니다.<br class="pc"> 기업재무, 퇴직연금, CEO Plan, 개인보장 등 다양한 영역을 연결해 맞춤형 컨설팅을 설계합니다.</p></div></section>
 
 <section class="sec"><div class="wrap"><div class="grid">
-<div class="card"><div class="ico">01</div><h3>기업의 상황을 함께 살핍니다</h3><p>기업·CEO·임직원의 현재 과제와 준비 방향을 확인합니다.</p></div>
-<div class="card"><div class="ico p">02</div><h3>필요한 영역을 연결합니다</h3><p>기업재무, 퇴직연금, CEO Plan, 개인보장 영역을 종합적으로 검토합니다.</p></div>
-<div class="card"><div class="ico y">03</div><h3>활동 과정을 지원합니다</h3><p>기업 정보, 모바일 업무지원, 분석 자료를 활용할 수 있습니다.</p></div>
+<div class="card typo t1" data-en="UNDERSTAND"><span class="snum2">01</span><h3>기업의 상황을 함께 살핍니다</h3><p>기업·CEO·임직원의 현재 과제와 준비 방향을 확인합니다.</p></div>
+<div class="card typo t2" data-en="CONNECT"><span class="snum2">02</span><h3>필요한 영역을 연결합니다</h3><p>기업재무, 퇴직연금, CEO Plan, 개인보장 영역을 종합적으로 검토합니다.</p></div>
+<div class="card typo t3" data-en="SUPPORT"><span class="snum2">03</span><h3>활동 과정을 지원합니다</h3><p>기업 정보, 모바일 업무지원, 분석 자료를 활용할 수 있습니다.</p></div>
 </div></div></section>
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>기업의 과제를 함께 풀어가는 <span class="c-blue">네 가지 컨설팅 영역</span></h2></div>
