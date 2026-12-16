@@ -241,3 +241,5 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 @media (max-width:1024px){.grid.grid-2:has(>.bgimg){grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){.grid.grid-2:has(>.bgimg){grid-template-columns:1fr}}
 .grid.grid-2:has(>.bgimg) .card.bgimg{min-height:520px}
+@media(max-width:900px){br.pc{display:none}}
+.ft .ft-copy{font-size:12.5px;color:var(--muted);margin-top:6px}
