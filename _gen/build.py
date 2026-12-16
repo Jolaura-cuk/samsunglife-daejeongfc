@@ -34,8 +34,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=33">
-<script src="assets/js/config.js?v=33"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=34">
+<script src="assets/js/config.js?v=34"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -44,7 +44,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=33"></script>
+<script src="assets/js/layout.js?v=34"></script>
 </body>
 </html>
 '''
@@ -286,7 +286,7 @@ stories=[('한OO GFC','S은행 지점장 출신','1999년 5월 위촉 · 연도�
 ('김OO GFC','육군대령 전역','2011년 7월 위촉 · 연도상 5회 수상','국방대학교 교수, 지인소개 및 제조업 개척영업','신의 한 수 GFC, 인생의 2막을 멋지게 장식 중이다.'),
 ('맹OO GFC','GFC로 사회생활 시작','1993년 3월 위촉 · 연도상 30회 연속 수상','23~25년 삼성생명 최고영예 플래티넘 수상, 고졸로 인맥은 적었으나 컨설팅영업을 통해 시장개척','GFC가 된 것은, 제 인생 최고의 선택이었습니다.'),
 ('김OO GFC','S은행 IT직군 출신','2001년 4월 위촉 · 연도상 18회 수상','시장 개척을 통한 고객 발굴','오랜 시간 안정적인 성공을 꿈꾸려면, 같이 하고 함께 성장해야 한다!')]
-sc=''.join(f'<div class="card white"><span class="chip" style="align-self:flex-start">{b}</span><h3>{n}</h3><span class="lbl">{m}</span><p>{d}</p><p class="quote">“{q}”</p></div>' for n,b,m,d,q in stories)
+sc=''.join(f'<div class="card bgimg story" style="--img:url(../img/st{i}.jpg)"><span class="chip" style="align-self:flex-start">{b}</span><h3>{n}</h3><span class="lbl">{m}</span><p>{d}</p><p class="quote">“{q}”</p></div>' for i,(n,b,m,d,q) in enumerate(stories,1))
 page('success.html',f'성공스토리 | {T}','다양한 경력에서 출발한 선배 GFC들의 성공 사례와 커리어 패스.','''
 <section class="phero has-img" style="background-image:url(assets/img/success.jpg)"><div class="wrap"><span class="eyebrow">성공스토리</span><h1>The Owner<br>당신의 선택이 곧 비전이 됩니다</h1>
 <p>미래를 주도하는 법인 컨설팅 동반자. 기업의 성공적인 경영과 행복을 이어주는 든든한 GFC, 당신이 바로 성공신화의 주인공입니다.</p></div></section>
@@ -298,7 +298,7 @@ page('success.html',f'성공스토리 | {T}','다양한 경력에서 출발한 �
 </div></div></section>
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>각자의 경험이 기업 컨설팅의 <span class="c-blue">전문성</span>으로 이어집니다</h2></div>
-<div class="grid grid-2">'''+sc+'''</div></div></section>
+<div class="grid g4">'''+sc+'''</div></div></section>
 '''+CTA)
 
 def edu_html():
@@ -329,12 +329,12 @@ page('briefing.html',f'직무설명회 | {T}','삼성생명 GFC 직무설명회 
 <div class="mapbox"><iframe src="https://maps.google.com/maps?q=%EB%8C%80%EC%A0%84%20%EC%84%9C%EA%B5%AC%20%EB%A7%8C%EB%85%84%EB%A1%9C%2070&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="베스타 뷔페 위치"></iframe>
 <div class="map-btns"><a class="mbtn naver" href="https://map.naver.com/p/search/%EB%B2%A0%EC%8A%A4%ED%83%80%EB%B7%94%ED%8E%98%20%EB%8C%80%EC%A0%84%20%EB%A7%8C%EB%85%84%EB%A1%9C%2070" target="_blank" rel="noopener">네이버 지도로 보기</a><a class="mbtn kakao" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%84%9C%EA%B5%AC%20%EB%A7%8C%EB%85%84%EB%A1%9C%2070" target="_blank" rel="noopener">카카오맵으로 보기</a></div></div>
 <p class="note">참석하신 분들께 식사를 제공합니다.<br>아래 양식으로 신청해 주시면 담당자가 안내해 드립니다.</p></div>
-<form class="form paper" data-form="직무설명회 신청"><div class="paper-head"><img src="assets/img/logo-sfn-blue.png" alt="Samsung Financial Networks"><span class="paper-no">No. 2026-12</span></div><h3 class="paper-title">직무설명회 참가 신청서</h3><p class="paper-sub">삼성생명 GFC 잡페어 (대전) · 2026. 12. 29.(화) 11:00</p>
+<form class="form paper" data-form="직무설명회 신청"><div class="paper-head"><img src="assets/img/logo-sfn-blue.png" alt="Samsung Financial Networks"></div><h3 class="paper-title">직무설명회 참가 신청서</h3><p class="paper-sub">삼성생명 GFC 잡페어 (대전) · 2026. 12. 29.(화) 11:00</p>
 <div class="row"><label>이름<input name="이름" required autocomplete="name"></label><label>연락처<input name="연락처" type="tel" required placeholder="010-0000-0000" autocomplete="tel"></label></div>
 <label>희망 참석 시기<select name="희망시기"><option>12월 29일(화) 잡페어</option><option>다음 일정 안내 희망</option></select></label><div class="row"><label>참석 인원<select name="참석인원"><option>1명</option><option>2명</option><option>3명 이상</option></select></label><label>현재 직업 (선택)<input name="현재직업" placeholder="예: 금융권, 영업직"></label></div><label>문의 사항 (선택)<textarea name="문의사항" rows="4" placeholder="궁금한 점을 적어 주세요."></textarea></label>
 <label class="agree"><input type="checkbox" required> <span>개인정보 수집·이용에 동의합니다. (이름, 연락처 / 설명회 안내 목적 / 안내 완료 후 1년 보관) <a href="privacy.html" target="_blank">자세히</a></span></label>
 <button class="btn btn-primary" type="submit">설명회 참가 신청</button><div class="form-msg"></div>
-<div class="paper-foot"><span>신청일 2026년 &nbsp;&nbsp;월 &nbsp;&nbsp;일</span><span class="stamp">GFC<br>접수</span></div></form></div></div></section>
+</form></div></div></section>
 '''+CTA)
 
 # ---------------- apply
