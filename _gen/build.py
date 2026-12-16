@@ -34,8 +34,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=73">
-<script src="assets/js/config.js?v=73"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=74">
+<script src="assets/js/config.js?v=74"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -44,7 +44,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=73"></script>
+<script src="assets/js/layout.js?v=74"></script>
 </body>
 </html>
 '''
@@ -290,7 +290,7 @@ stories=[('한OO GFC','S은행 지점장 출신','1999년 5월 위촉 · 연도�
 ('김OO GFC','육군대령 전역','2011년 7월 위촉 · 연도상 5회 수상','국방대학교 교수, 지인소개 및 제조업 개척영업','신의 한 수 GFC, 인생의 2막을 멋지게 장식 중이다.'),
 ('맹OO GFC','GFC로 사회생활 시작','1993년 3월 위촉 · 연도상 30회 연속 수상','23~25년 삼성생명 최고영예 플래티넘 수상, 고졸로 인맥은 적었으나 컨설팅영업을 통해 시장개척','GFC가 된 것은, 제 인생 최고의 선택이었습니다.'),
 ('김OO GFC','S은행 IT직군 출신','2001년 4월 위촉 · 연도상 18회 수상','시장 개척을 통한 고객 발굴','오랜 시간 안정적인 성공을 꿈꾸려면, 같이 하고 함께 성장해야 한다!')]
-sc=''.join(f'<div class="card bgimg story" style="--img:url(../img/st{i}.jpg)"><span class="chip" style="align-self:flex-start">{b}</span><h3>{n}</h3><span class="lbl">{m}</span><p>{d}</p><p class="quote">“{q}”</p></div>' for i,(n,b,m,d,q) in enumerate(stories,1))
+sc=''.join(f'<div class="card bgimg story" style="--img:url(../img/st{i}.jpg)"><h3>{n} <small>({b})</small></h3><span class="lbl">{m}</span><p>{d}</p><p class="quote">“{q}”</p></div>' for i,(n,b,m,d,q) in enumerate(stories,1))
 page('success.html',f'성공스토리 | {T}','다양한 경력에서 출발한 선배 GFC들의 성공 사례와 커리어 패스.','''
 <section class="phero has-img" style="background-image:url(assets/img/succh.jpg)"><div class="wrap"><span class="eyebrow">성공스토리</span><h1>The Owner<br>당신의 선택이 곧 비전이 됩니다</h1>
 <p>미래를 주도하는 법인 컨설팅 동반자. 기업의 성공적인 경영과 행복을 이어주는 든든한 GFC, 당신이 바로 성공신화의 주인공입니다.</p></div></section>
@@ -327,8 +327,8 @@ page('briefing.html',f'직무설명회 | {T}','삼성생명 GFC 직무설명회 
 <p>삼성생명 GFC의 비전과 성공 스토리를 직접 확인하세요. 현직 전문가들의 생생한 경험담과 구체적인 직무 정보를 공유합니다.</p></div></section>
 <section class="sec"><div class="wrap"><div class="grid grid-2" style="align-items:start">
 <div class="card"><span class="eyebrow">진행 예정 설명회</span><h3>삼성생명 GFC 잡페어 (대전)</h3>
-<p style="font-size:18px;color:var(--ink);font-weight:700">지금까지 쌓아온 경험이 다음 꿈을 여는 힘이 됩니다.</p>
-<p>편하게 식사하며 제2의 커리어가 나에게 맞는지 알아보세요.</p>
+<p style="font-size:18px;color:var(--ink);font-weight:700;margin-bottom:0">지금까지 쌓아온 경험이 다음 꿈을 여는 힘이 됩니다.</p>
+<p style="margin-top:4px">편하게 식사하며 제2의 커리어가 나에게 맞는지 알아보세요.</p>
 <table class="tbl" style="margin-top:8px"><tr><th>일시</th><td>2026. 12. 29.(화) 11:00~13:00</td></tr><tr><th>장소</th><td>베스타 뷔페 · 대전 서구 만년로 70</td></tr><tr><th>강의</th><td>GFC 수석강사 지점장</td></tr><tr><th>문의</th><td><a data-s="briefing-phone-link"></a></td></tr></table>
 <div class="mapbox"><iframe src="https://maps.google.com/maps?q=%EB%8C%80%EC%A0%84%20%EC%84%9C%EA%B5%AC%20%EB%A7%8C%EB%85%84%EB%A1%9C%2070&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="베스타 뷔페 위치"></iframe>
 <div class="map-btns"><a class="mbtn naver" href="https://map.naver.com/p/search/%EB%B2%A0%EC%8A%A4%ED%83%80%EB%B7%94%ED%8E%98%20%EB%8C%80%EC%A0%84%20%EB%A7%8C%EB%85%84%EB%A1%9C%2070" target="_blank" rel="noopener">네이버 지도로 보기</a><a class="mbtn kakao" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%84%9C%EA%B5%AC%20%EB%A7%8C%EB%85%84%EB%A1%9C%2070" target="_blank" rel="noopener">카카오맵으로 보기</a></div></div>
