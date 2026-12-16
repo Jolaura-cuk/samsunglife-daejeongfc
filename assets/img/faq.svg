@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E7F2FF"/><stop offset="1" stop-color="#D6E8FF"/></linearGradient>
+    <linearGradient id="q" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2388FF"/><stop offset="1" stop-color="#1660C4"/></linearGradient>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B48CFF"/><stop offset="1" stop-color="#9C63FF"/></linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1B3A78" flood-opacity=".18"/></filter>
+  </defs>
+  <rect width="900" height="560" fill="url(#bg)"/>
+  <circle cx="760" cy="90" r="150" fill="#fff" opacity=".45"/>
+  <circle cx="330" cy="500" r="120" fill="#fff" opacity=".35"/>
+  <g font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-weight="800">
+    <text x="250" y="170" font-size="90" fill="#2388FF" opacity=".18">?</text>
+    <text x="820" y="470" font-size="120" fill="#9C63FF" opacity=".18">?</text>
+    <text x="840" y="200" font-size="60" fill="#2388FF" opacity=".22">!</text>
+    <!-- Q bubble -->
+    <g filter="url(#sh)">
+      <path d="M330 120h300a34 34 0 0 1 34 34v116a34 34 0 0 1-34 34H430l-52 46 8-46h-56a34 34 0 0 1-34-34V154a34 34 0 0 1 34-34z" fill="url(#q)"/>
+    </g>
+    <text x="352" y="246" font-size="92" fill="#fff">Q</text>
+    <rect x="450" y="176" width="170" height="16" rx="8" fill="#fff" opacity=".9"/>
+    <rect x="450" y="208" width="130" height="16" rx="8" fill="#fff" opacity=".6"/>
+    <rect x="450" y="240" width="150" height="16" rx="8" fill="#fff" opacity=".6"/>
+    <!-- A bubble -->
+    <g filter="url(#sh)">
+      <path d="M500 300h300a34 34 0 0 1 34 34v116a34 34 0 0 1-34 34h-56l8 46-52-46H500a34 34 0 0 1-34-34V334a34 34 0 0 1 34-34z" fill="#fff"/>
+    </g>
+    <circle cx="560" cy="392" r="46" fill="url(#a)"/>
+    <text x="536" y="414" font-size="62" fill="#fff">A</text>
+    <rect x="624" y="356" width="180" height="16" rx="8" fill="#2388FF" opacity=".85"/>
+    <rect x="624" y="388" width="150" height="16" rx="8" fill="#9DBFE8"/>
+    <rect x="624" y="420" width="165" height="16" rx="8" fill="#9DBFE8"/>
+    <!-- check badge -->
+    <g filter="url(#sh)"><circle cx="820" cy="300" r="30" fill="#22C55E"/></g>
+    <path d="M806 300l10 10 20-22" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

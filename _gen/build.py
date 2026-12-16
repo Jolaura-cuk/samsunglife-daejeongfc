@@ -30,8 +30,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=24">
-<script src="assets/js/config.js?v=24"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=25">
+<script src="assets/js/config.js?v=25"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -40,7 +40,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=24"></script>
+<script src="assets/js/layout.js?v=25"></script>
 </body>
 </html>
 '''
@@ -228,7 +228,7 @@ page('business.html',f'비즈니스 모델 | {T}','기업재무·퇴직연금·C
 </div></div></section>
 
 <section class="sec"><div class="wrap"><div class="sec-head"><h2>기업의 상황을 이해하는 것에서 컨설팅은 시작됩니다</h2><p>기업의 과제는 하나가 아니라 서로 연결되어 있습니다. 기업의 운영 환경과 구성원의 변화에 따라 검토해야 할 주제도 달라지며, GFC는 개별 주제를 나열하기보다 현재 상황에 맞는 우선순위를 함께 정리합니다.</p></div>
-<div class="steps">
+<div class="steps biz">
 <div class="step"><h3>기업 현황 이해</h3><p>기업, CEO, 임직원의 현재 상황과 검토가 필요한 주제를 함께 살펴봅니다.</p></div>
 <div class="step"><h3>우선 과제 설정</h3><p>보장, 퇴직연금, CEO 관련 준비, 개인보장 등 현재 우선순위를 정리합니다.</p></div>
 <div class="step"><h3>맞춤 컨설팅 설계</h3><p>각 영역을 기업의 상황에 맞춰 연결해 제안 방향을 설계합니다.</p></div>
@@ -327,7 +327,7 @@ page('briefing.html',f'직무설명회 | {T}','삼성생명 GFC 직무설명회 
 <p class="note">참석하신 분들께 식사를 제공합니다.<br>아래 양식으로 신청해 주시면 담당자가 안내해 드립니다.</p></div>
 <form class="form paper" data-form="직무설명회 신청"><div class="paper-head"><img src="assets/img/logo-sfn-blue.png" alt="Samsung Financial Networks"><span class="paper-no">No. 2026-12</span></div><h3 class="paper-title">직무설명회 참가 신청서</h3><p class="paper-sub">삼성생명 GFC 잡페어 (대전) · 2026. 12. 29.(화) 11:00</p>
 <div class="row"><label>이름<input name="이름" required autocomplete="name"></label><label>연락처<input name="연락처" type="tel" required placeholder="010-0000-0000" autocomplete="tel"></label></div>
-<label>희망 참석 시기<select name="희망시기"><option>12월 29일(화) 잡페어</option><option>다음 일정 안내 희망</option></select></label>
+<label>희망 참석 시기<select name="희망시기"><option>12월 29일(화) 잡페어</option><option>다음 일정 안내 희망</option></select></label><div class="row"><label>참석 인원<select name="참석인원"><option>1명</option><option>2명</option><option>3명 이상</option></select></label><label>현재 직업 (선택)<input name="현재직업" placeholder="예: 금융권, 영업직"></label></div><label>문의 사항 (선택)<textarea name="문의사항" rows="4" placeholder="궁금한 점을 적어 주세요."></textarea></label>
 <label class="agree"><input type="checkbox" required> <span>개인정보 수집·이용에 동의합니다. (이름, 연락처 / 설명회 안내 목적 / 안내 완료 후 1년 보관) <a href="privacy.html" target="_blank">자세히</a></span></label>
 <button class="btn btn-primary" type="submit">설명회 참가 신청</button><div class="form-msg"></div>
 <div class="paper-foot"><span>신청일 2026년 &nbsp;&nbsp;월 &nbsp;&nbsp;일</span><span class="stamp">GFC<br>접수</span></div></form></div></div></section>
@@ -364,7 +364,7 @@ for blk in faqs:
     q,a=blk.split('\n',1)
     items+=f'<details><summary>{q}</summary><div class="a">{a}</div></details>\n'
 page('faq.html',f'자주 묻는 질문 | {T}','삼성생명 GFC 지원 전에 가장 많이 묻는 질문과 답변.','''
-<section class="phero has-img" style="background-image:url(assets/img/faqh.jpg)"><div class="wrap"><span class="eyebrow">FAQ</span><h1>자주 묻는 질문</h1><p>삼성생명 GFC 지원 전에 가장 많이 묻는 질문과 답변입니다.</p></div></section>
+<section class="phero has-img" style="background-image:url(assets/img/faq.svg)"><div class="wrap"><span class="eyebrow">FAQ</span><h1>자주 묻는 질문</h1><p>삼성생명 GFC 지원 전에 가장 많이 묻는 질문과 답변입니다.</p></div></section>
 <section class="sec"><div class="wrap faq">'''+items+'''<p class="note">더 궁금한 점은 <a href="apply.html?type=consult">상담 신청</a>으로 문의해 주세요.</p></div></section>
 '''+CTA)
 
