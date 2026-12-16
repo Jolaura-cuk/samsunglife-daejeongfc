@@ -34,8 +34,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=48">
-<script src="assets/js/config.js?v=48"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=49">
+<script src="assets/js/config.js?v=49"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -44,7 +44,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=48"></script>
+<script src="assets/js/layout.js?v=49"></script>
 </body>
 </html>
 '''
@@ -358,9 +358,9 @@ page('apply.html',f'지원하기 | {T}','삼성생명 GFC 위촉 컨설턴트 �
 </form>
 <div class="bizcard"><span class="bc-tag">모집 담당자</span>
 <div class="bc-left"><img class="bc-logo" src="assets/img/logo-sfn.png" alt="Samsung Financial Networks"><img class="bc-mdrt" src="assets/img/mdrt.png" alt="MDRT Member" data-mdrt></div>
-<div class="bc-right"><strong class="bc-name"><span data-s="manager"></span></strong><span class="bc-title" data-s="managerTitle"></span><span class="bc-org" data-s="orgUnit"></span>
+<div class="bc-right"><div class="bc-nm"><strong class="bc-name"><span data-s="manager"></span></strong><span class="bc-title" data-s="managerTitle"></span></div><span class="bc-org" data-s="orgUnit"></span>
 <b class="bc-co">삼성생명</b><span class="bc-addr"><span data-s="zip"></span> <span data-s="address"></span></span>
-<span class="bc-tel" data-office>T <span data-s="officeTel"></span></span><a class="bc-mobile" data-s="phone-link"></a><a class="bc-mail" data-s="email-link"></a></div></div>
+<span class="bc-tel" data-office>T <span data-s="officeTel"></span></span><a class="bc-mobile" data-s="phone-link"></a><span class="bc-mailrow"><em>E-mail</em> <a class="bc-mail" data-s="email-link"></a></span></div></div>
 </div></div></section>
 <script>(function(){var t=new URLSearchParams(location.search).get('type');var s=document.getElementById('apply-type');if(t==='consult')s.value='상담';if(t==='briefing')s.value='설명회';var r=new URLSearchParams(location.search).get('region');if(r){document.getElementById('apply-region').value=r+' 지역단';}})();</script>
 ''')
