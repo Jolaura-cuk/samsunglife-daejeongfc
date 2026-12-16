@@ -34,8 +34,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=71">
-<script src="assets/js/config.js?v=71"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=72">
+<script src="assets/js/config.js?v=72"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -44,7 +44,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=71"></script>
+<script src="assets/js/layout.js?v=72"></script>
 </body>
 </html>
 '''
@@ -270,9 +270,9 @@ page('compensation.html',f'보상 &amp; 비전 | {T}','삼성생명 GFC의 소�
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>신인 GFC <span class="c-blue">2년간 수수료 예시</span></h2></div>
 <div class="grid grid-2">
 <div class="fee a"><div class="fee-l"><span class="fee-tag">환산 30만원 시</span><strong class="fee-avg"><em>₩</em>월평균 282<small>만원</small></strong>
-<div class="bars"><div class="bar"><b style="height:45.9%"><i>257만원</i></b><span>1차년도</span></div><div class="rise"><svg viewBox="0 0 100 60" aria-hidden="true"><path d="M6 52 C40 50 60 30 86 12" fill="none" stroke="#FFD66B" stroke-width="6" stroke-linecap="round"/><path d="M70 8 L92 6 L86 28" fill="none" stroke="#FFD66B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>+47만원</strong><em>18% UP</em></div><div class="bar"><b class="up" style="height:54.3%"><i>304만원</i></b><span>2차년도</span></div></div></div></div>
+<div class="bars"><div class="bar"><b style="height:36%"><i>257만원</i></b><span>1차년도</span></div><div class="rise"><svg viewBox="0 0 100 60" aria-hidden="true"><path d="M10 52 L86 11" fill="none" stroke="#FFD66B" stroke-width="6" stroke-linecap="round"/><path d="M68.1 7.7 L88 10 L79.0 27.9" fill="none" stroke="#FFD66B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>+47만원</strong><em>18% UP</em></div><div class="bar"><b class="up" style="height:74%"><i>304만원</i></b><span>2차년도</span></div></div></div></div>
 <div class="fee b"><div class="fee-l"><span class="fee-tag">환산 50만원 시</span><strong class="fee-avg"><em>₩</em>월평균 482<small>만원</small></strong>
-<div class="bars"><div class="bar"><b style="height:72.0%"><i>403만원</i></b><span>1차년도</span></div><div class="rise"><svg viewBox="0 0 100 60" aria-hidden="true"><path d="M6 52 C40 50 60 30 86 12" fill="none" stroke="#FFD66B" stroke-width="6" stroke-linecap="round"/><path d="M70 8 L92 6 L86 28" fill="none" stroke="#FFD66B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>+147만원</strong><em>36% UP</em></div><div class="bar"><b class="up" style="height:98.2%"><i>550만원</i></b><span>2차년도</span></div></div></div></div>
+<div class="bars"><div class="bar"><b style="height:36%"><i>403만원</i></b><span>1차년도</span></div><div class="rise"><svg viewBox="0 0 100 60" aria-hidden="true"><path d="M10 52 L86 11" fill="none" stroke="#FFD66B" stroke-width="6" stroke-linecap="round"/><path d="M68.1 7.7 L88 10 L79.0 27.9" fill="none" stroke="#FFD66B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>+147만원</strong><em>36% UP</em></div><div class="bar"><b class="up" style="height:96%"><i>550만원</i></b><span>2차년도</span></div></div></div></div>
 </div><p class="note">※ 단순 참고 목적 예시로, 실제 소득과 상이할 수 있습니다. 수수료는 회사 사정에 따라 변경될 수 있습니다.</p></div></section>
 
 <section class="sec"><div class="wrap"><div class="sec-head"><h2>다양한 <span class="c-blue">활동지원제도</span></h2></div>
@@ -295,7 +295,7 @@ page('success.html',f'성공스토리 | {T}','다양한 경력에서 출발한 �
 <section class="phero has-img" style="background-image:url(assets/img/succh.jpg)"><div class="wrap"><span class="eyebrow">성공스토리</span><h1>The Owner<br>당신의 선택이 곧 비전이 됩니다</h1>
 <p>미래를 주도하는 법인 컨설팅 동반자. 기업의 성공적인 경영과 행복을 이어주는 든든한 GFC, 당신이 바로 성공신화의 주인공입니다.</p></div></section>
 
-<section class="sec"><div class="wrap"><div class="sec-head"><h2>GFC <span class="c-blue">커리어 패스</span></h2><p>삼성생명 GFC에게는 영업 성과를 바탕으로 고소득을 목표로 하는 길과, 일정 과정을 거쳐 관리자로 전환하는 길이 있습니다.</p></div>
+<section class="sec"><div class="wrap"><div class="sec-head"><h2>GFC <span class="c-blue">커리어 패스</span></h2><p class="one">삼성생명 GFC에게는 영업 성과를 바탕으로 고소득을 목표로 하는 길과, 일정 과정을 거쳐 관리자로 전환하는 길이 있습니다.</p></div>
 <div class="grid grid-2">
 <div class="card"><span class="eyebrow">Pro GFC</span><h3>고소득의 길 (영업 전문 경로)</h3><p>Club(30만 ~ 150만), 명인, 프레스티지, 명예임원으로 이어지는 영업 성과와 전문성 중심의 경로입니다.</p><div class="stairs"><svg class="st-arrow" viewBox="0 0 400 200" preserveAspectRatio="none" aria-hidden="true"><path d="M30 175 L130 130 L230 85 L340 30" fill="none" stroke="#F2A900" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round"/><path d="M318 26 L346 27 L336 52" fill="none" stroke="#F2A900" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><ol><li class="s1"><span class="st-n">STEP 1</span><b>Club</b></li><li class="s2"><span class="st-n">STEP 2</span><b>명인</b></li><li class="s3"><span class="st-n">STEP 3</span><b>프레스티지</b></li><li class="s4"><span class="st-n">STEP 4</span><b>명예임원</b></li></ol></div></div>
 <div class="card"><span class="eyebrow">Manager</span><h3>관리자의 길 (관리자 전환 경로)</h3><p>일반 GFC에서 CM, CA(컨설턴트)를 거쳐 지점장·지역단장으로 전환하는 경로이며, 삼성생명 계약직 직원 전환이 가능합니다.</p><div class="stairs"><svg class="st-arrow" viewBox="0 0 400 200" preserveAspectRatio="none" aria-hidden="true"><path d="M30 175 L130 130 L230 85 L340 30" fill="none" stroke="#F2A900" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round"/><path d="M318 26 L346 27 L336 52" fill="none" stroke="#F2A900" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg><ol><li class="s1"><span class="st-n">STEP 1</span><b>CM</b></li><li class="s2"><span class="st-n">STEP 2</span><b>CA</b></li><li class="s3"><span class="st-n">STEP 3</span><b>지점장</b></li><li class="s4"><span class="st-n">STEP 4</span><b>지역단장</b></li></ol></div></div>
