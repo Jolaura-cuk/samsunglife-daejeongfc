@@ -34,8 +34,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=63">
-<script src="assets/js/config.js?v=63"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=64">
+<script src="assets/js/config.js?v=64"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -44,7 +44,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=63"></script>
+<script src="assets/js/layout.js?v=64"></script>
 </body>
 </html>
 '''
@@ -188,7 +188,7 @@ page('recruit.html',f'모집요강 | {T}','삼성생명 GFC 지원 자격, 위�
 <div class="step"><h3>최종합격 · 코드 부여</h3><p>등록교육을 마친 뒤 최종합격자에게 GFC 코드가 부여됩니다.</p></div>
 </div><p class="note">협회 시험의 응시자격과 삼성생명 GFC의 모집·위촉 기준은 구분하여 확인해야 합니다.</p></div></section>
 
-<section class="sec"><div class="wrap"><div class="sec-head"><span class="eyebrow">GTC 교육</span><h2>기초부터 법인 과제까지, 단계별로 배웁니다</h2><p>입문 과정과 지역단·연수소 교육, GTC I~IV 과정으로 단계별 활동을 준비합니다.</p></div>
+<section class="sec"><div class="wrap"><div class="sec-head"><span class="eyebrow">GTC 교육</span><h2>기초부터 법인 과제까지, <span class="c-blue">단계별로</span> 배웁니다</h2><p>입문 과정과 지역단·연수소 교육, GTC I~IV 과정으로 단계별 활동을 준비합니다.</p></div>
 <div class="grid">
 <div class="card"><span class="chip" style="align-self:flex-start">GTC I · 기초</span><p>판매자격 취득, 판매 프로세스 이해, 시스템 체득</p></div>
 <div class="card"><span class="chip" style="align-self:flex-start">GTC II · 고객 이해</span><p>고객발굴 및 니즈환기, 보장분석 및 상품제안, 주력상품의 이해</p></div>
@@ -196,11 +196,11 @@ page('recruit.html',f'모집요강 | {T}','삼성생명 GFC 지원 자격, 위�
 <div class="card blue"><span class="chip" style="align-self:flex-start;background:#fff">GTC IV · 법인 과제</span><p style="color:#fff">법인 전환, 법인절세전략, 기업승계</p></div>
 </div></div></section>
 
-<section class="sec" style="padding-top:0"><div class="wrap"><div class="sec-head"><h2>상담과 영업 활동을 돕는 기반</h2></div>
+<section class="sec" style="padding-top:0"><div class="wrap"><div class="sec-head"><h2>상담과 영업 활동을 돕는 <span class="c-blue">기반</span></h2></div>
 <div class="grid">
-<div class="card line"><h3>기업을 이해하는 자료</h3><p>기업 검색, 기업보장설계 프로그램, 기업분석보고서</p></div>
-<div class="card line"><h3>모바일 영업지원</h3><p>사랑ON을 통한 고객·보유계약 조회와 설계·청약 업무 지원</p></div>
-<div class="card line"><h3>교육 · 조직 지원</h3><p>지역단·연수소 교육과 전문 과정 (CSA 지원 등 일부 제도는 별도 선발 기준)</p></div>
+<div class="card lite" data-en="DATA &amp; REPORTS"><h3>기업을 이해하는 자료</h3><p>기업 검색, 기업보장설계 프로그램, 기업분석보고서</p></div>
+<div class="card lite" data-en="MOBILE SUPPORT"><h3>모바일 영업지원</h3><p>사랑ON을 통한 고객·보유계약 조회와 설계·청약 업무 지원</p></div>
+<div class="card lite" data-en="TRAINING"><h3>교육 · 조직 지원</h3><p>지역단·연수소 교육과 전문 과정 (CSA 지원 등 일부 제도는 별도 선발 기준)</p></div>
 </div><p class="note">활동 지원은 제도별 적용 대상과 회사 기준에 따라 달라집니다. 전문 교육을 이수하는 것만으로 별도 전문자격이 부여되는 것은 아닙니다.</p></div></section>
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>결정하기 전에 확인할 <span class="c-blue">네 가지</span></h2></div>
