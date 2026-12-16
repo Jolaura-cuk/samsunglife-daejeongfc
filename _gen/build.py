@@ -34,8 +34,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=35">
-<script src="assets/js/config.js?v=35"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=36">
+<script src="assets/js/config.js?v=36"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -44,7 +44,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=35"></script>
+<script src="assets/js/layout.js?v=36"></script>
 </body>
 </html>
 '''
@@ -339,7 +339,7 @@ page('briefing.html',f'직무설명회 | {T}','삼성생명 GFC 직무설명회 
 
 # ---------------- apply
 page('apply.html',f'지원하기 | {T}','삼성생명 GFC 위촉 컨설턴트 모집 지원 및 상담 신청.','''
-<section class="phero has-img" style="background-image:url(assets/img/hero.jpg)"><div class="wrap"><span class="eyebrow">지원하기</span><h1>GFC 모집 지원 신청</h1>
+<section class="phero has-img" style="background-image:url(assets/img/apph.jpg)"><div class="wrap"><span class="eyebrow">지원하기</span><h1>GFC 모집 지원 신청</h1>
 <p>금융전문가로의 새로운 시작, 망설이지 말고 도전하세요. 이름과 연락처 등 간단한 정보를 남겨 주시면 모집 담당자가 지원 절차를 안내해 드립니다.</p>
 <p style="font-size:15px">지원 전에 <a href="recruit.html">모집요강</a>과 <a href="faq.html">자주 묻는 질문</a>을 확인해 보세요. 직접 설명을 듣고 싶다면 <a href="briefing.html">직무설명회</a>에 참석하실 수 있습니다.</p></div></section>
 <section class="sec"><div class="wrap"><div class="grid grid-2" style="align-items:start">
