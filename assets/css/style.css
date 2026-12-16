@@ -210,3 +210,11 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 .bc-mobile{font-size:18px;color:#1428A0}.bc-mail{color:#3F4049}
 @media (max-width:640px){.bizcard{grid-template-columns:1fr;gap:18px;padding:34px 22px 24px}.bc-left{flex-direction:row;align-items:center;justify-content:space-between}.bc-logo{width:120px}.bc-mdrt{margin-top:0;width:46px}.bc-name{font-size:24px}}
 .bizcard{box-sizing:border-box;max-width:100%;min-width:0}.grid>*{min-width:0}
+/* STEP 카드 배경 이미지 */
+.steps .step{min-height:340px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;color:#fff;border:0;background:#1A4E9A center 15%/cover no-repeat;box-shadow:0 10px 26px rgba(27,28,42,.10)}
+.steps .step:nth-child(1){background-image:url(../img/s1.jpg)}.steps .step:nth-child(2){background-image:url(../img/s2.jpg)}
+.steps .step:nth-child(3){background-image:url(../img/s3.jpg)}.steps .step:nth-child(4){background-image:url(../img/s4.jpg)}
+.steps .step:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,60,130,0) 20%,rgba(20,60,130,.6) 50%,rgba(14,42,98,.94) 100%);z-index:0}
+.steps .step>*,.steps .step:before{position:relative;z-index:1}
+.steps .step:before{align-self:flex-start;background:#fff;color:var(--blue);padding:4px 10px;border-radius:8px}
+.steps .step h3{color:#fff}.steps .step p{color:#fff;opacity:.95}
