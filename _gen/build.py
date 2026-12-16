@@ -30,8 +30,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=27">
-<script src="assets/js/config.js?v=27"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=28">
+<script src="assets/js/config.js?v=28"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -40,7 +40,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=27"></script>
+<script src="assets/js/layout.js?v=28"></script>
 </body>
 </html>
 '''
@@ -145,7 +145,7 @@ page('about.html',f'GFC 소개 | {T}','CEO와 기업을 이해하는 금융 컨�
 <div class="grid" style="margin-top:8px"><div><strong class="big c-blue">12</strong><span class="lbl"> 지역단</span></div><div><strong class="big c-blue">91</strong><span class="lbl"> 지점</span></div><div><strong class="big c-blue">6,000</strong><span class="lbl">명</span></div></div></div>
 </div></div></section>
 
-<section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>지원부터 위촉까지의 과정</h2><p>지원 후 직무설명, 면접(지역단장), 등록교육, 최종합격 및 코드 부여 순으로 진행됩니다. 세부 일정은 모집 담당자에게 확인해 주세요.</p></div>
+<section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>지원부터 위촉까지의 과정</h2><p class="one">지원 후 직무설명, 면접(지역단장), 등록교육, 최종합격 및 코드 부여 순으로 진행됩니다. 세부 일정은 모집 담당자에게 확인해 주세요.</p></div>
 <div class="steps">
 <div class="step"><h3>직무설명</h3><p>GFC의 업무와 활동 방식, 지원 제도를 안내합니다.</p></div>
 <div class="step"><h3>면접</h3><p>지역단장 면접을 통해 지원자의 경험과 활동 적합성을 확인합니다.</p></div>
@@ -171,9 +171,9 @@ page('recruit.html',f'모집요강 | {T}','삼성생명 GFC 지원 자격, 위�
 
 <section class="sec" style="padding-top:0"><div class="wrap"><div class="sec-head"><h2>이런 경험이 도움이 됩니다</h2><p>아래는 GFC 업무를 이해하기 위한 참고 경험이며, 필수 자격이나 우대조건을 뜻하지 않습니다.</p></div>
 <div class="grid">
-<div class="card bgimg exp" style="--img:url(../img/x1.jpg)"><h3>영업 · B2B · 고객관리</h3><p>고객의 이야기를 듣고 관계를 이어온 경험</p></div>
-<div class="card bgimg exp" style="--img:url(../img/x2.jpg)"><h3>금융 · 재무 · 컨설팅</h3><p>재무 자료를 읽고 과제를 정리하거나 해결 방향을 설명해 본 경험</p></div>
-<div class="card bgimg exp" style="--img:url(../img/x3.jpg)"><h3>자료 정리 · 설명 · 관련 자격</h3><p>문서 정리와 제안 경험, 금융·세무·회계 관련 자격</p></div>
+<div class="card"><span class="chip" style="align-self:flex-start">영업 · B2B · 고객관리</span><p>고객의 이야기를 듣고 관계를 이어온 경험</p></div>
+<div class="card"><span class="chip" style="align-self:flex-start">금융 · 재무 · 컨설팅</span><p>재무 자료를 읽고 과제를 정리하거나 해결 방향을 설명해 본 경험</p></div>
+<div class="card blue"><span class="chip" style="align-self:flex-start;background:#fff">자료 정리 · 설명 · 관련 자격</span><p style="color:#fff">문서 정리와 제안 경험, 금융·세무·회계 관련 자격</p></div>
 </div></div></section>
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>지원부터 위촉까지, <span class="c-blue">네 단계</span>로 진행됩니다</h2></div>
