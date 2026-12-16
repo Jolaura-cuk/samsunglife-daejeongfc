@@ -18,14 +18,8 @@
     header.innerHTML =
       '<div class="wrap hd">' +
       '<a class="logo" href="index.html">삼성생명 <b>' + S.regionLabel + ' GFC</b></a>' +
-      '<button class="menu-btn" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span><span></span></button>' +
       '<nav class="gnb">' + links + '<a class="btn-apply" href="apply.html">지원하기</a></nav>' +
       '</div>';
-    var btn = header.querySelector('.menu-btn');
-    btn.addEventListener('click', function () {
-      var open = header.classList.toggle('open');
-      btn.setAttribute('aria-expanded', open);
-    });
   }
   var footer = document.getElementById('site-footer');
   if (footer) {
