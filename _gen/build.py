@@ -14,8 +14,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=19">
-<script src="assets/js/config.js?v=19"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=20">
+<script src="assets/js/config.js?v=20"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -24,7 +24,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=19"></script>
+<script src="assets/js/layout.js?v=20"></script>
 </body>
 </html>
 '''
@@ -185,10 +185,10 @@ page('recruit.html',f'모집요강 | {T}','삼성생명 GFC 지원 자격, 위�
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>결정하기 전에 확인할 <span class="c-blue">네 가지</span></h2></div>
 <div class="grid grid-2">
-<div class="card white"><h3>모집 형태와 계약</h3><p>삼성생명 임직원 채용이 아닌 위촉 컨설턴트 모집입니다. 위촉 계약의 내용과 활동 조건을 확인하세요.</p></div>
-<div class="card white"><h3>본인에게 적용되는 자격 · 등록</h3><p>지원 가능 여부, 필요한 시험·교육·등록, 제출서류를 확인하세요. 상품별 활동은 해당 자격을 갖춘 범위에서 이루어집니다.</p></div>
-<div class="card white"><h3>활동 지원 제도</h3><p>자격요건을 충족하면 학자금, 건강검진, 경조, 장기 활동 지원을 받을 수 있습니다. 해당 지원금은 환수되지 않습니다.</p></div>
-<div class="card white"><h3>활동 장소 · 방식</h3><p>거주지 인근 지역단 배정이 가능하며, 자율 출퇴근 방식으로 활동합니다.</p></div>
+<div class="card bgimg" style="--img:url(../img/c1.jpg)"><h3>모집 형태와 계약</h3><p>삼성생명 임직원 채용이 아닌 위촉 컨설턴트 모집입니다. 위촉 계약의 내용과 활동 조건을 확인하세요.</p></div>
+<div class="card bgimg" style="--img:url(../img/c2.jpg)"><h3>본인에게 적용되는 자격 · 등록</h3><p>지원 가능 여부, 필요한 시험·교육·등록, 제출서류를 확인하세요. 상품별 활동은 해당 자격을 갖춘 범위에서 이루어집니다.</p></div>
+<div class="card bgimg" style="--img:url(../img/c3.jpg)"><h3>활동 지원 제도</h3><p>자격요건을 충족하면 학자금, 건강검진, 경조, 장기 활동 지원을 받을 수 있습니다. 해당 지원금은 환수되지 않습니다.</p></div>
+<div class="card bgimg" style="--img:url(../img/c4.jpg)"><h3>활동 장소 · 방식</h3><p>거주지 인근 지역단 배정이 가능하며, 자율 출퇴근 방식으로 활동합니다.</p></div>
 </div><p class="note">세부 모집·위촉 조건은 지원 시점의 안내를 확인해 주세요.</p></div></section>
 '''+CTA)
 
@@ -205,10 +205,10 @@ page('business.html',f'비즈니스 모델 | {T}','기업재무·퇴직연금·C
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>기업의 과제를 함께 풀어가는 <span class="c-blue">네 가지 컨설팅 영역</span></h2></div>
 <div class="grid grid-2">
-<div class="card white"><span class="lbl c-blue" style="font-weight:800">01</span><h3>기업재무 컨설팅</h3><p>기업 운영 과정에서 검토할 수 있는 보장과 재무 관련 과제를 살펴봅니다.</p><div class="chips"><span class="chip">산재사고 대비</span><span class="chip">민사소송 비용</span><span class="chip">유족 합의금 마련</span><span class="chip">경영진 리스크 검토</span></div></div>
-<div class="card white"><span class="lbl c-blue" style="font-weight:800">02</span><h3>퇴직연금 컨설팅</h3><p>퇴직연금과 임직원의 안정적인 직장생활을 위한 준비 방향을 함께 검토합니다.</p><div class="chips"><span class="chip">근퇴법 준수</span><span class="chip">회사의 책임</span><span class="chip">종업원 Loyalty</span><span class="chip">DB/DC/IRP 운용</span></div></div>
-<div class="card white"><span class="lbl c-blue" style="font-weight:800">03</span><h3>CEO 컨설팅</h3><p>CEO와 핵심 인력의 역할, 보상, 기업 운영의 연속성을 고려합니다.</p><div class="chips"><span class="chip">핵심인재 보호</span><span class="chip">임원 보상</span><span class="chip">경영권 방어</span><span class="chip">회사 리스크 대비</span></div></div>
-<div class="card white"><span class="lbl c-blue" style="font-weight:800">04</span><h3>개인보장 컨설팅</h3><p>CEO·임직원·가족의 보장과 재무 준비 과제를 함께 살펴봅니다.</p><div class="chips"><span class="chip">가족보장</span><span class="chip">상속·증여 재원</span><span class="chip">가업승계</span><span class="chip">종업원 보장</span></div></div>
+<div class="card bgimg" style="--img:url(../img/b1.jpg)"><span class="lbl c-blue" style="font-weight:800">01</span><h3>기업재무 컨설팅</h3><p>기업 운영 과정에서 검토할 수 있는 보장과 재무 관련 과제를 살펴봅니다.</p><div class="chips"><span class="chip">산재사고 대비</span><span class="chip">민사소송 비용</span><span class="chip">유족 합의금 마련</span><span class="chip">경영진 리스크 검토</span></div></div>
+<div class="card bgimg" style="--img:url(../img/b2.jpg)"><span class="lbl c-blue" style="font-weight:800">02</span><h3>퇴직연금 컨설팅</h3><p>퇴직연금과 임직원의 안정적인 직장생활을 위한 준비 방향을 함께 검토합니다.</p><div class="chips"><span class="chip">근퇴법 준수</span><span class="chip">회사의 책임</span><span class="chip">종업원 Loyalty</span><span class="chip">DB/DC/IRP 운용</span></div></div>
+<div class="card bgimg" style="--img:url(../img/b3.jpg)"><span class="lbl c-blue" style="font-weight:800">03</span><h3>CEO 컨설팅</h3><p>CEO와 핵심 인력의 역할, 보상, 기업 운영의 연속성을 고려합니다.</p><div class="chips"><span class="chip">핵심인재 보호</span><span class="chip">임원 보상</span><span class="chip">경영권 방어</span><span class="chip">회사 리스크 대비</span></div></div>
+<div class="card bgimg" style="--img:url(../img/b4.jpg)"><span class="lbl c-blue" style="font-weight:800">04</span><h3>개인보장 컨설팅</h3><p>CEO·임직원·가족의 보장과 재무 준비 과제를 함께 살펴봅니다.</p><div class="chips"><span class="chip">가족보장</span><span class="chip">상속·증여 재원</span><span class="chip">가업승계</span><span class="chip">종업원 보장</span></div></div>
 </div></div></section>
 
 <section class="sec"><div class="wrap"><div class="sec-head"><h2>기업의 상황을 이해하는 것에서 컨설팅은 시작됩니다</h2><p>기업의 과제는 하나가 아니라 서로 연결되어 있습니다. 기업의 운영 환경과 구성원의 변화에 따라 검토해야 할 주제도 달라지며, GFC는 개별 주제를 나열하기보다 현재 상황에 맞는 우선순위를 함께 정리합니다.</p></div>
@@ -221,9 +221,9 @@ page('business.html',f'비즈니스 모델 | {T}','기업재무·퇴직연금·C
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>컨설팅 활동을 뒷받침하는 <span class="c-blue">영업지원 환경</span></h2></div>
 <div class="grid">
-<div class="card white"><h3>기업 정보 탐색</h3><p>CRETOP / KISLINE을 활용해 기업 정보를 확인하고 상담 준비에 활용할 수 있습니다.</p></div>
-<div class="card white"><h3>모바일 업무지원</h3><p>사랑ON을 통해 고객·계약 조회와 설계·청약 관련 업무를 지원합니다.</p></div>
-<div class="card white"><h3>기업분석보고서</h3><p>급여, 퇴직금, 가업승계, 배당 등 기업의 주요 주제를 정리하는 보고서 서비스를 활용할 수 있습니다.</p></div>
+<div class="card bgimg" style="--img:url(../img/e1.jpg)"><h3>기업 정보 탐색</h3><p>CRETOP / KISLINE을 활용해 기업 정보를 확인하고 상담 준비에 활용할 수 있습니다.</p></div>
+<div class="card bgimg" style="--img:url(../img/e2.jpg)"><h3>모바일 업무지원</h3><p>사랑ON을 통해 고객·계약 조회와 설계·청약 관련 업무를 지원합니다.</p></div>
+<div class="card bgimg" style="--img:url(../img/e3.jpg)"><h3>기업분석보고서</h3><p>급여, 퇴직금, 가업승계, 배당 등 기업의 주요 주제를 정리하는 보고서 서비스를 활용할 수 있습니다.</p></div>
 </div></div></section>
 '''+CTA)
 
@@ -283,13 +283,15 @@ page('success.html',f'성공스토리 | {T}','다양한 경력에서 출발한 �
 
 # ---------------- briefing
 page('briefing.html',f'직무설명회 | {T}','삼성생명 GFC 직무설명회 일정 안내 및 참가 신청.','''
-<section class="phero has-img" style="background-image:url(assets/img/meeting.jpg)"><div class="wrap"><span class="eyebrow">직무설명회</span><h1>직무 설명회 신청</h1>
+<section class="phero has-img" style="background-image:url(assets/img/hotel.jpg)"><div class="wrap"><span class="eyebrow">직무설명회</span><h1>직무 설명회 신청</h1>
 <p>삼성생명 GFC의 비전과 성공 스토리를 직접 확인하세요. 현직 전문가들의 생생한 경험담과 구체적인 직무 정보를 공유합니다.</p></div></section>
 <section class="sec"><div class="wrap"><div class="grid grid-2" style="align-items:start">
 <div class="card"><span class="eyebrow">진행 예정 설명회</span><h3>삼성생명 GFC 잡페어 (대전)</h3>
 <p style="font-size:18px;color:var(--ink);font-weight:700">지금까지 쌓아온 경험이 다음 꿈을 여는 힘이 됩니다.</p>
 <p>편하게 식사하며 제2의 커리어가 나에게 맞는지 알아보세요.</p>
 <table class="tbl" style="margin-top:8px"><tr><th>일시</th><td>2026. 12. 29.(화) 11:00~13:00</td></tr><tr><th>장소</th><td>베스타 뷔페 · 대전 서구 만년로 70</td></tr><tr><th>강의</th><td>GFC 수석강사 지점장</td></tr><tr><th>문의</th><td><a data-s="briefing-phone-link"></a></td></tr></table>
+<div class="mapbox"><iframe src="https://maps.google.com/maps?q=%EB%8C%80%EC%A0%84%20%EC%84%9C%EA%B5%AC%20%EB%A7%8C%EB%85%84%EB%A1%9C%2070&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="베스타 뷔페 위치"></iframe>
+<div class="map-btns"><a class="mbtn naver" href="https://map.naver.com/p/search/%EB%B2%A0%EC%8A%A4%ED%83%80%EB%B7%94%ED%8E%98%20%EB%8C%80%EC%A0%84%20%EB%A7%8C%EB%85%84%EB%A1%9C%2070" target="_blank" rel="noopener">네이버 지도로 보기</a><a class="mbtn kakao" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%84%9C%EA%B5%AC%20%EB%A7%8C%EB%85%84%EB%A1%9C%2070" target="_blank" rel="noopener">카카오맵으로 보기</a></div></div>
 <p class="note">참석하신 분들께 식사를 제공합니다.<br>아래 양식으로 신청해 주시면 담당자가 안내해 드립니다.</p></div>
 <form class="form" data-form="직무설명회 신청">
 <div class="row"><label>이름<input name="이름" required autocomplete="name"></label><label>연락처<input name="연락처" type="tel" required placeholder="010-0000-0000" autocomplete="tel"></label></div>
@@ -330,7 +332,7 @@ for blk in faqs:
     q,a=blk.split('\n',1)
     items+=f'<details><summary>{q}</summary><div class="a">{a}</div></details>\n'
 page('faq.html',f'자주 묻는 질문 | {T}','삼성생명 GFC 지원 전에 가장 많이 묻는 질문과 답변.','''
-<section class="phero"><div class="wrap"><span class="eyebrow">FAQ</span><h1>자주 묻는 질문</h1><p>삼성생명 GFC 지원 전에 가장 많이 묻는 질문과 답변입니다.</p></div></section>
+<section class="phero has-img" style="background-image:url(assets/img/faqh.jpg)"><div class="wrap"><span class="eyebrow">FAQ</span><h1>자주 묻는 질문</h1><p>삼성생명 GFC 지원 전에 가장 많이 묻는 질문과 답변입니다.</p></div></section>
 <section class="sec"><div class="wrap faq">'''+items+'''<p class="note">더 궁금한 점은 <a href="apply.html?type=consult">상담 신청</a>으로 문의해 주세요.</p></div></section>
 '''+CTA)
 
