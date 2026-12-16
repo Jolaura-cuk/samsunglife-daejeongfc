@@ -14,8 +14,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="assets/css/style.css?v=5">
-<script src="assets/js/config.js?v=5"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=6">
+<script src="assets/js/config.js?v=6"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -24,7 +24,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=5"></script>
+<script src="assets/js/layout.js?v=6"></script>
 </body>
 </html>
 '''
@@ -43,7 +43,7 @@ page('index.html',f'{T} | 기업재무컨설턴트 모집','삼성생명 GFC 대
 <div class="hero-txt">
 <span class="eyebrow">삼성생명 법인컨설팅 전문가 GFC 모집</span>
 <h1>금융전문가로서의 내일,<br>시작부터 달라야 합니다</h1>
-<p class="lead">당신이 쌓아온 경험과 커리어가 소중한 자산이 되는 곳, 삼성생명 GFC. 최고의 환경에서 기업 재무 컨설턴트로 성장하십시오.</p>
+<p class="lead">당신이 쌓아온 경험과 커리어가 소중한 자산이 되는 곳, 삼성생명 GFC.<br>최고의 환경에서 기업 재무 컨설턴트로 성장하십시오.</p>
 <div class="btns"><a class="btn btn-primary" href="apply.html?type=consult">상담 신청하기</a><a class="btn btn-line" href="recruit.html">모집요강 보기</a><a class="btn btn-line" href="briefing.html"><span data-s="branch"></span>&nbsp;직무설명회 신청</a></div>
 </div></div></section>
 <div class="wrap hero-stats"><div class="grid">
