@@ -307,7 +307,7 @@ def edu_html():
         r+=f'<div class="edu-row"><div class="edu-no">{i:02d}</div><div class="edu-what"><h3>{a}</h3>'+(f'<span class="edu-sub">{a2}</span>' if a2 else '')+f'</div><div class="edu-when"><strong>{d}</strong>'+(f'<span>{d2}</span>' if d2 else '')+'</div><ul class="edu-items">'+''.join(f'<li>{x}</li>' for x in items)+'</ul></div>'
     etc=''.join(f'<div class="edu-etc"><b>{k}</b><p>{v}</p></div>' for k,v in EDU['etc'])
     notes=''.join(f'<li>{x}</li>' for x in EDU['notes'])
-    return f'''<section class="phero has-img" style="background-image:url(assets/img/s3.jpg)"><div class="wrap"><span class="eyebrow">교육일정</span><h1>{EDU['title'].replace("GFC","<br>GFC",1)}</h1>
+    return f'''<section class="phero has-img" style="background-image:url(assets/img/eduh.jpg)"><div class="wrap"><span class="eyebrow">교육일정</span><h1>{EDU['title'].replace("GFC","<br>GFC",1)}</h1>
 <p>{EDU['org']}</p></div></section>
 <section class="sec"><div class="wrap">
 <div class="edu-top"><span class="edu-period">{EDU['period']}</span><span class="edu-pnote">※ 해당 월에 따라 시기가 조율될 수 있습니다.</span></div><div class="edu-list">{r}</div>
