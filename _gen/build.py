@@ -164,7 +164,7 @@ page('about.html',f'GFC 소개 | {T}','CEO와 기업을 이해하는 금융 컨�
 page('recruit.html',f'모집요강 | {T}','삼성생명 GFC 지원 자격, 위촉 절차, GTC 교육 과정을 안내합니다.','''
 <section class="phero has-img" style="background-image:url(assets/img/rech.jpg)"><div class="wrap"><span class="eyebrow">모집요강</span><h1>기업과 CEO를 만나는 일,<br>시작 전에 알아보세요</h1>
 <p>삼성생명 GFC는 기업의 보장과 재무적 과제를 상담하는<br class="pc"> 기업재무컨설턴트입니다.<br class="pc"> 위촉 형태와 활동 내용, 교육 과정을 살펴보고<br class="pc"> 지원을 준비하세요.</p>
-<p class="notice">※ 본 모집은 삼성생명 임직원 채용이 아닌 GFC <b class="kb">위촉</b> 컨설턴트 모집입니다.<br class="pc"> 세부 자격과 위촉 조건은 모집 담당자에게 확인해 주세요.</p></div></section>
+<p class="notice">※ 본 모집은 삼성생명 임직원 채용이 아닌 GFC 위촉 컨설턴트 모집입니다.<br class="pc"> 세부 자격과 위촉 조건은 모집 담당자에게 확인해 주세요.</p></div></section>
 
 <section class="sec"><div class="wrap"><div class="sec-head"><h2>지원 대상과 <span class="c-blue">자격</span></h2><p>이전 경력과 지원 전 자격에 관계없이 새롭게 시작할 수 있습니다.</p></div>
 <div class="grid">
@@ -205,7 +205,7 @@ page('recruit.html',f'모집요강 | {T}','삼성생명 GFC 지원 자격, 위�
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>결정하기 전에 확인할 <span class="c-blue">네 가지</span></h2></div>
 <div class="grid grid-2">
-<div class="card bgimg al four" data-en="CONTRACT" style="--img:url(../img/c1.jpg)"><i class="fblur"></i><p>위촉 컨설턴트 모집<br>임직원 채용 아님<br>위촉 계약 내용 확인<br>활동 조건 확인</p></div>
+<div class="card bgimg al four" data-en="CONTRACT" style="--img:url(../img/c1.jpg)"><i class="fblur"></i><p><b class="kb">위촉</b> 컨설턴트 모집<br>임직원 채용 아님<br>위촉 계약 내용 확인<br>활동 조건 확인</p></div>
 <div class="card bgimg al four" data-en="LICENSE" style="--img:url(../img/c2.jpg)"><i class="fblur"></i><p>지원 가능 여부 확인<br>시험·교육·등록 절차<br>제출서류 준비<br><b class="kb">자격</b> 범위 내 상품별 활동</p></div>
 <div class="card bgimg al four" data-en="BENEFITS" style="--img:url(../img/c3.jpg)"><i class="fblur"></i><p>자격요건 충족 시 <b class="kb">지원</b><br>학자금 · 건강검진 · 경조<br>장기 활동 지원<br>지원금 환수 없음</p></div>
 <div class="card bgimg al four" data-en="WORKSTYLE" style="--img:url(../img/c4.jpg)"><i class="fblur"></i><p>거주지 인근 지역단 배정<br><b class="kb">자율</b> 출퇴근</p></div>
