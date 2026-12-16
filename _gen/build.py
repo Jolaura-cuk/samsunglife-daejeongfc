@@ -14,8 +14,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=16">
-<script src="assets/js/config.js?v=16"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=17">
+<script src="assets/js/config.js?v=17"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -24,7 +24,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=16"></script>
+<script src="assets/js/layout.js?v=17"></script>
 </body>
 </html>
 '''
@@ -309,7 +309,7 @@ page('apply.html',f'지원하기 | {T}','삼성생명 GFC 위촉 컨설턴트 �
 <label>신청 구분<select name="구분" id="apply-type"><option value="지원">GFC 지원</option><option value="상담">상담 신청</option><option value="설명회">직무설명회 참석</option></select></label>
 <label>희망 상담 지역<select name="희망지역" id="apply-region"><option value="">대전 (기본)</option><option>서울 지역단</option><option>삼성 지역단</option><option>강남 지역단</option><option>서초 지역단</option><option>경인 지역단</option><option>경기 지역단</option><option>충청 지역단</option><option>부산 지역단</option><option>대구 지역단</option><option>호남 지역단</option></select></label>
 <div class="row"><label>이름<input name="이름" required autocomplete="name"></label><label>연락처<input name="연락처" type="tel" required placeholder="010-0000-0000" autocomplete="tel"></label></div>
-<div class="row"><label>연령대<select name="연령대"><option value="">선택</option><option>20대</option><option>30대</option><option>40대</option><option>50대</option><option>60대 이상</option></select></label><label>희망 연락 시간<select name="연락시간"><option>언제든 가능</option><option>오전</option><option>오후</option><option>저녁</option></select></label></div>
+<div class="row"><label>연령대<select name="연령대"><option value="">선택</option><option>40대</option><option>50대</option><option>60대 이상</option></select></label><label>희망 연락 시간<select name="연락시간"><option>언제든 가능</option><option>오전</option><option>오후</option><option>저녁</option></select></label></div>
 <label>주요 경력 / 문의 내용 (선택)<textarea name="문의내용" rows="4" placeholder="예) 은행 15년 근무, 퇴직 후 새로운 커리어를 찾고 있습니다."></textarea></label>
 <label class="agree"><input type="checkbox" required> <span>개인정보 수집·이용에 동의합니다. (이름, 연락처, 연령대, 문의내용 / 모집 상담 목적 / 상담 완료 후 1년 보관) <a href="privacy.html" target="_blank">자세히</a></span></label>
 <button class="btn btn-primary" type="submit">신청하기</button><div class="form-msg"></div>

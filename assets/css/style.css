@@ -218,3 +218,7 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 .steps .step>*,.steps .step:before{position:relative;z-index:1}
 .steps .step:before{align-self:flex-start;background:#fff;color:var(--blue);padding:4px 10px;border-radius:8px}
 .steps .step h3{color:#fff}.steps .step p{color:#fff;opacity:.95}
+.logo{display:flex;align-items:center;gap:12px}.logo img{height:38px;width:auto;display:block}
+.logo-div{width:1px;height:26px;background:#CBD5E1}.logo b{font-size:19px;font-weight:800;color:var(--blue)}
+.ft-logo{height:34px;width:auto;display:block;margin-bottom:14px}
+@media (max-width:1024px){.logo img{height:32px}.logo b{font-size:17px}.logo-div{height:22px}}
