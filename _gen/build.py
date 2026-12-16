@@ -1,4 +1,6 @@
-import os
+import os, sys, time, re
+IMGV=str(int(time.time()))
+_css=os.path.join(sys.argv[1] if len(sys.argv)>1 else '.','assets/css/style.css')
 import sys; OUT=sys.argv[1] if len(sys.argv)>1 else '.'
 # ---------------- education schedule (매달 이 EDU 블록만 바꾸면 됩니다)
 EDU={
@@ -17,6 +19,8 @@ EDU={
 }
 def page(fn,title,desc,body):
     body=body.replace('%%EDU_MONTH%%',EDU['month'])
+    import re as _re
+    body=_re.sub(r'(img/[A-Za-z0-9_\-]+\.(?:jpg|png|svg))(?=[)"\'])',r'\1?v='+IMGV,body)
     html=f'''<!doctype html>
 <html lang="ko">
 <head>
@@ -30,8 +34,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=32">
-<script src="assets/js/config.js?v=32"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=33">
+<script src="assets/js/config.js?v=33"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -40,7 +44,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=32"></script>
+<script src="assets/js/layout.js?v=33"></script>
 </body>
 </html>
 '''
@@ -381,3 +385,7 @@ page('privacy.html',f'개인정보 처리방침 | {T}','개인정보 처리방�
 <h3>6. 개인정보 보호 책임자</h3><p><span data-s="branch"></span> <span data-s="manager"></span> <span data-s="managerTitle"></span> · <a data-s="phone-link"></a> · <a data-s="email-link"></a></p>
 </div></section>''')
 print('built')
+
+_c=open(_css).read()
+_c=re.sub(r'(img/[A-Za-z0-9_\-]+\.(?:jpg|png|svg))(\?v=\d+)?\)',lambda m:m.group(1)+'?v='+IMGV+')',_c)
+open(_css,'w').write(_c)
