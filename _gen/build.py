@@ -34,8 +34,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=44">
-<script src="assets/js/config.js?v=44"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=45">
+<script src="assets/js/config.js?v=45"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -44,13 +44,13 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=44"></script>
+<script src="assets/js/layout.js?v=45"></script>
 </body>
 </html>
 '''
     open(os.path.join(OUT,fn),'w').write(html)
 
-CTA='''<div class="wrap"><section class="cta"><div><h2>지금 바로 삼성생명 GFC의 주인공이 되세요</h2><p>망설이는 순간에도 기회는 흘러갑니다. 당신의 잠재력을 믿고 도전하세요.</p></div><a class="btn btn-white" href="apply.html">지원하기</a></section></div>'''
+CTA='''<div class="wrap"><section class="cta cta2"><div class="cta-txt"><span class="cta-eb">JOIN SAMSUNG LIFE GFC</span><h2>지금 바로 삼성생명 GFC의<br class="pc"> 주인공이 되세요</h2><p>망설이는 순간에도 기회는 흘러갑니다. 당신의 잠재력을 믿고 도전하세요.</p></div><div class="cta-btns"><a class="cta-go" href="apply.html">지금 지원하기 <span aria-hidden="true">→</span></a><a class="cta-sub" href="briefing.html">직무설명회 신청</a></div></section></div>'''
 def links(items):
     return '<div class="grid">'+''.join(f'<a class="card white" href="{h}"><h3>{t}</h3><p>{d}</p><span class="more">자세히 보기 →</span></a>' for h,t,d in items)+'</div>'
 
