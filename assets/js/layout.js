@@ -48,7 +48,7 @@
   });
 })();
 
-/* 신청서 전송: config.js 의 formEmail 로 메일이 갑니다 (FormSubmit 무료 서비스) */
+/* 신청서 전송: config.js 의 formKey(Web3Forms) 계정 메일(formEmail)로 갑니다 */
 (function () {
   var S = window.SITE;
   document.querySelectorAll('form[data-form]').forEach(function (f) {
@@ -57,13 +57,14 @@
       var msg = f.querySelector('.form-msg'), btn = f.querySelector('button[type=submit]');
       var data = {};
       new FormData(f).forEach(function (v, k) { data[k] = v; });
-      data._subject = '[' + S.siteName + '] ' + f.getAttribute('data-form') + ' - ' + (data['이름'] || '');
-      data._template = 'table';
+      data.access_key = S.formKey;
+      data.subject = '[' + S.siteName + '] ' + f.getAttribute('data-form') + ' - ' + (data['이름'] || '');
+      data.from_name = S.siteName + ' 홈페이지';
       data['접수 사이트'] = S.domain;
       btn.disabled = true; btn.textContent = '전송 중...';
       var ac = window.AbortController ? new AbortController() : null;
       if (ac) setTimeout(function () { ac.abort(); }, 20000);
-      fetch('https://formsubmit.co/ajax/' + S.formEmail, {
+      fetch('https://api.web3forms.com/submit', {
         signal: ac ? ac.signal : undefined, method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify(data)
       }).then(function (r) { return r.json(); }).then(function (res) {

@@ -18,5 +18,7 @@ window.SITE = {
   address: "대전 서구 한밭대로 755 (삼성생명) 삼성생명빌딩 18층",
   /* 상담·지원 신청서가 도착할 이메일 */
   formEmail: "as0827as@naver.com",
+  /* Web3Forms 접수 키 (as0827as@naver.com 계정에서 발급, 공개돼도 되는 키) */
+  formKey: "7b8f2205-959d-4823-9572-7b0f70655a70",
   domain: "samsunglife-daejeongfc.com"
 };
