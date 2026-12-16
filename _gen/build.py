@@ -34,8 +34,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=69">
-<script src="assets/js/config.js?v=69"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=70">
+<script src="assets/js/config.js?v=70"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -44,7 +44,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=69"></script>
+<script src="assets/js/layout.js?v=70"></script>
 </body>
 </html>
 '''
@@ -218,9 +218,9 @@ page('business.html',f'비즈니스 모델 | {T}','기업재무·퇴직연금·C
 <p class="two">GFC는 기업과 CEO, 임직원의 상황을 함께 살피고 필요한 과제를 정리합니다.<br class="pc"> 기업재무, 퇴직연금, CEO Plan, 개인보장 등 다양한 영역을 연결해 맞춤형 컨설팅을 설계합니다.</p></div></section>
 
 <section class="sec"><div class="wrap"><div class="grid">
-<div class="card typo t1" data-en="UNDERSTAND"><span class="snum2">01</span><h3>기업의 상황을 함께 살핍니다</h3><p>기업·CEO·임직원의 현재 과제와 준비 방향을 확인합니다.</p></div>
-<div class="card typo t2" data-en="CONNECT"><span class="snum2">02</span><h3>필요한 영역을 연결합니다</h3><p>기업재무, 퇴직연금, CEO Plan, 개인보장 영역을 종합적으로 검토합니다.</p></div>
-<div class="card typo t3" data-en="SUPPORT"><span class="snum2">03</span><h3>활동 과정을 지원합니다</h3><p>기업 정보, 모바일 업무지원, 분석 자료를 활용할 수 있습니다.</p></div>
+<div class="card lite" data-en="UNDERSTAND"><h3>기업의 상황을 함께 살핍니다</h3><p>기업·CEO·임직원의 현재 과제와 준비 방향을 확인합니다.</p></div>
+<div class="card lite" data-en="CONNECT"><h3>필요한 영역을 연결합니다</h3><p>기업재무, 퇴직연금, CEO Plan, 개인보장 영역을 종합적으로 검토합니다.</p></div>
+<div class="card lite" data-en="SUPPORT"><h3>활동 과정을 지원합니다</h3><p>기업 정보, 모바일 업무지원, 분석 자료를 활용할 수 있습니다.</p></div>
 </div></div></section>
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>기업의 과제를 함께 풀어가는 <span class="c-blue">네 가지 컨설팅 영역</span></h2></div>
