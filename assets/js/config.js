@@ -13,6 +13,6 @@ window.SITE = {
   zip: "35209",
   address: "대전 서구 한밭대로 755 (삼성생명) 삼성생명빌딩 18층",
   /* 상담·지원 신청서가 도착할 이메일 */
-  formEmail: "gkatks5ghl@naver.com",
+  formEmail: "as0827as@naver.com",
   domain: "samsunglife-daejeongfc.com"
 };
