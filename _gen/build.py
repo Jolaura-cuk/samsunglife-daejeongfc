@@ -14,8 +14,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="assets/css/style.css?v=13">
-<script src="assets/js/config.js?v=13"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=14">
+<script src="assets/js/config.js?v=14"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -24,7 +24,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=13"></script>
+<script src="assets/js/layout.js?v=14"></script>
 </body>
 </html>
 '''
