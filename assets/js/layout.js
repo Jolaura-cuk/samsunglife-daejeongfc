@@ -55,10 +55,20 @@
     f.addEventListener('submit', function (e) {
       e.preventDefault();
       var msg = f.querySelector('.form-msg'), btn = f.querySelector('button[type=submit]');
-      var data = {};
-      new FormData(f).forEach(function (v, k) { data[k] = v; });
+      /* 메일에 홈페이지 화면 그대로(항목명 = 화면 라벨, 값 = 화면에 보이는 선택지) 표시 */
+      var data = {}, kind = f.getAttribute('data-form');
+      if (!f.querySelector('#apply-type')) data['신청 구분'] = kind;
+      f.querySelectorAll('input[name], select[name], textarea[name]').forEach(function (el) {
+        if (el.type === 'checkbox' || el.type === 'hidden') return;
+        var lb = el.closest('label'), key = el.name;
+        if (lb && lb.firstChild && lb.firstChild.nodeType === 3) key = lb.firstChild.textContent.replace(/\(선택\)/g, '').trim() || key;
+        var val = el.tagName === 'SELECT' ? (el.selectedOptions[0] ? el.selectedOptions[0].text : '') : el.value;
+        if (el.id === 'apply-type') kind = val;
+        data[key] = (val || '').trim() || '(미입력)';
+      });
+      data['개인정보 동의'] = '동의함';
       data.access_key = S.formKey;
-      data.subject = '[' + S.siteName + '] ' + f.getAttribute('data-form') + ' - ' + (data['이름'] || '');
+      data.subject = '[' + S.siteName + '] ' + kind + ' - ' + (data['이름'] || '');
       data.from_name = S.siteName + ' 홈페이지';
       data['접수 사이트'] = S.domain;
       btn.disabled = true; btn.textContent = '전송 중...';
