@@ -268,3 +268,4 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 .card.bgimg.exp{min-height:380px}
 .hero-bg .eyebrow{display:inline-block;background:#fff;color:#1660c4;font-size:18px;font-weight:800;padding:10px 20px;border-radius:999px;box-shadow:0 6px 18px rgba(0,30,90,.18);letter-spacing:-.2px}
 @media(max-width:768px){.hero-bg .eyebrow{font-size:15px;padding:8px 16px}}
+@media(min-width:901px){.sec-head p:has(br.pc){max-width:none}}
