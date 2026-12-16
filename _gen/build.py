@@ -3,7 +3,7 @@ import sys; OUT=sys.argv[1] if len(sys.argv)>1 else '.'
 # ---------------- education schedule (매달 이 EDU 블록만 바꾸면 됩니다)
 EDU={
  'month':'12월','title':"'26.12월 GFC 입문과정 교육일정",'org':'충청법인지역단','updated':"'26. 11. 16(월) 기준",
- 'period':'채용기간 1~11일 (당월 15일 수료) / 16~31일 (익월 1일 수료)',
+ 'period':'채용기간 1~11일 (당월 15일 입문교육 시작) / 16~31일 (익월 1일 입문교육 시작)',
  'rows':[
   ('TS 및 서류마감','면접','~12/3(목)','',['제출 서류: 동의서, 초본, 통장사본, 경력증명서(3년 이상)','복장: 정장']),
   ('등록 시험 (G0)','','12/4(금) ~ 12/11(금)','총 6일 · 등록시험 12/14(월) 예정 · 10:00~17:00 (종료시간 인별 변동 가능)',['장소: 17층 교육장 (대전 둔산동 삼성생명빌딩)','대전권은 대중교통 이용, 타지역 교육생은 주차 가능','등록시험 시간은 미확정이며 교육 중 세부일정 공지']),
@@ -30,8 +30,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=23">
-<script src="assets/js/config.js?v=23"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=24">
+<script src="assets/js/config.js?v=24"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -40,7 +40,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=23"></script>
+<script src="assets/js/layout.js?v=24"></script>
 </body>
 </html>
 '''
@@ -60,7 +60,7 @@ page('index.html',f'{T} | 기업재무컨설턴트 모집','삼성생명 GFC 대
 <span class="eyebrow">삼성생명 법인컨설팅 전문가 GFC 모집</span>
 <h1>금융전문가로서의 내일,<br>시작부터 달라야 합니다</h1>
 <p class="lead">당신이 쌓아온 경험과 커리어가 소중한 자산이 되는 곳, 삼성생명 GFC.<br>최고의 환경에서 기업 재무 컨설턴트로 성장하십시오.</p>
-<div class="btns"><a class="btn btn-primary" href="apply.html?type=consult">상담 신청하기</a><a class="btn btn-line" href="recruit.html">모집요강 보기</a><a class="btn btn-line" href="briefing.html">직무설명회 신청</a><a class="btn btn-edu" href="education.html">%%EDU_MONTH%% 교육일정 보기</a></div>
+<div class="btns"><a class="btn btn-primary" href="apply.html?type=consult">상담 신청하기</a><a class="btn btn-line" href="recruit.html">모집요강 보기</a><a class="btn btn-line" href="briefing.html">직무설명회 신청</a><a class="btn btn-line" href="education.html">%%EDU_MONTH%% 교육일정 보기</a></div>
 </div></div></section>
 <div class="wrap hero-stats"><div class="grid">
 <div class="card"><span class="lbl">전체 월평균</span><strong class="big">508만원</strong></div>
@@ -101,7 +101,7 @@ page('index.html',f'{T} | 기업재무컨설턴트 모집','삼성생명 GFC 대
 
 <section class="sec region-sec"><div class="wrap">
 <div class="sec-head center"><span class="eyebrow">NATIONWIDE</span><h2>전국 어디서나 <span class="c-blue">상담·지원</span> 가능합니다</h2><p>전국 10개 지역단에서 상담과 교육을 진행합니다. 원하는 지역을 누르면 바로 상담 신청서로 이동하며,<br class="pc"> 거주 지역에서 가장 가까운 지점으로 안내해 드립니다.</p></div>
-<div class="rgrid"><a class="rcard" href="apply.html?type=consult&amp;region=서울"><span class="rnum">01</span><strong>서울 지역단</strong><p>명동, 명중, 시청, 태평로, 남산, 용산, 선진, 중앙, 정동, 광화문</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=삼성"><span class="rnum">02</span><strong>삼성 지역단</strong><p>삼성, 삼성제일, 서울중앙, 서울삼성, 서울, 삼성중앙, 중부, 원주</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=강남"><span class="rnum">03</span><strong>강남 지역단</strong><p>압구정, 관훈, 관훈제일, 명문, 청담, 강남삼성, 신강남, 신관훈</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=서초"><span class="rnum">04</span><strong>서초 지역단</strong><p>대치, 강남금융, 삼성금융, 코엑스, 뉴코엑스, 테헤란, 강남</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=경인"><span class="rnum">05</span><strong>경인 지역단</strong><p>인천, 경일, 경일삼성, 경인금융, 인천삼성, 인천중앙, 경인</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=경기"><span class="rnum">06</span><strong>경기 지역단</strong><p>수원, 경원, 동수원, 경기, 안산, 평택, 분당, 판교</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=충청"><span class="rnum">07</span><strong>충청 지역단</strong><p>충청, 대전삼성, 대전중앙, 천안, 천안아산, 서산, 삼성센터, 청주</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=부산"><span class="rnum">08</span><strong>부산 지역단</strong><p>부산중앙, 부산제일, 부산, 부산삼성, 신울산, 울산, 창원중앙, 경남삼성, 진주, 부경</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=대구"><span class="rnum">09</span><strong>대구 지역단</strong><p>대구삼성, 대구, 대구제일, 대경, 대원, 대성, 영남, 안동, 포항</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=호남"><span class="rnum">10</span><strong>호남 지역단</strong><p>광주, 호남, 목포, 전북중앙, 전북, 익산, 전남, 제주</p><span class="rgo">이 지역으로 상담 신청 →</span></a></div></div></section>
+<div class="rgrid"><a class="rcard" href="apply.html?type=consult&amp;region=서울"><span class="rnum">01</span><strong>서울 지역단</strong><p>명동, 명중, 시청, 태평로, 남산, 용산, 선진, 중앙, 정동, 광화문</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=삼성"><span class="rnum">02</span><strong>삼성 지역단</strong><p>삼성, 삼성제일, 서울중앙, 서울삼성, 서울, 삼성중앙, 중부, 원주</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=강남"><span class="rnum">03</span><strong>강남 지역단</strong><p>압구정, 관훈, 관훈제일, 명문, 청담, 강남삼성, 신강남, 신관훈</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=서초"><span class="rnum">04</span><strong>서초 지역단</strong><p>대치, 강남금융, 삼성금융, 코엑스, 뉴코엑스, 테헤란, 강남</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=경인"><span class="rnum">05</span><strong>경인 지역단</strong><p>인천, 경일, 경일삼성, 경인금융, 인천삼성, 인천중앙, 경인</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=경기"><span class="rnum">06</span><strong>경기 지역단</strong><p>수원, 경원, 동수원, 경기, 안산, 평택, 분당, 판교</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=충청"><span class="rnum">07</span><strong>충청 지역단</strong><p>충청, 대전삼성, 대전중앙, 세종, 천안, 천안아산, 서산, 삼성센터, 청주</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=부산"><span class="rnum">08</span><strong>부산 지역단</strong><p>부산중앙, 부산제일, 부산, 부산삼성, 신울산, 울산, 창원중앙, 경남삼성, 진주, 부경</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=대구"><span class="rnum">09</span><strong>대구 지역단</strong><p>대구삼성, 대구, 대구제일, 대경, 대원, 대성, 영남, 안동, 포항</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=호남"><span class="rnum">10</span><strong>호남 지역단</strong><p>광주, 호남, 목포, 전북중앙, 전북, 익산, 전남, 제주</p><span class="rgo">이 지역으로 상담 신청 →</span></a></div></div></section>
 <section class="sec"><div class="wrap">
 <div class="sec-head"><span class="eyebrow">MORE</span><h2>더 알아보기</h2></div>
 '''+pcards([('about.html','lobby.jpg','GFC 소개','CEO와 기업을 이해하는 금융 컨설턴트'),('business.html','meeting.jpg','비즈니스 모델','기업재무 · 퇴직연금 · CEO · 개인보장 4대 컨설팅 영역'),('compensation.html','vision.jpg','보상 &amp; 비전','소득체계, 신인 수수료, 활동지원제도'),('success.html','success.jpg','성공스토리','다양한 경력에서 출발한 선배 GFC 사례')])+'''
@@ -201,10 +201,10 @@ page('recruit.html',f'모집요강 | {T}','삼성생명 GFC 지원 자격, 위�
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>결정하기 전에 확인할 <span class="c-blue">네 가지</span></h2></div>
 <div class="grid grid-2">
-<div class="card bgimg" style="--img:url(../img/c1.jpg)"><h3>모집 형태와 계약</h3><p>삼성생명 임직원 채용이 아닌 위촉 컨설턴트 모집입니다. 위촉 계약의 내용과 활동 조건을 확인하세요.</p></div>
-<div class="card bgimg" style="--img:url(../img/c2.jpg)"><h3>본인에게 적용되는 자격 · 등록</h3><p>지원 가능 여부, 필요한 시험·교육·등록, 제출서류를 확인하세요. 상품별 활동은 해당 자격을 갖춘 범위에서 이루어집니다.</p></div>
-<div class="card bgimg" style="--img:url(../img/c3.jpg)"><h3>활동 지원 제도</h3><p>자격요건을 충족하면 학자금, 건강검진, 경조, 장기 활동 지원을 받을 수 있습니다. 해당 지원금은 환수되지 않습니다.</p></div>
-<div class="card bgimg" style="--img:url(../img/c4.jpg)"><h3>활동 장소 · 방식</h3><p>거주지 인근 지역단 배정이 가능하며, 자율 출퇴근 방식으로 활동합니다.</p></div>
+<div class="card bgimg al" style="--img:url(../img/c1.jpg)"><h3>모집 형태와 계약</h3><p>삼성생명 임직원 채용이 아닌 위촉 컨설턴트 모집입니다. 위촉 계약의 내용과 활동 조건을 확인하세요.</p></div>
+<div class="card bgimg al" style="--img:url(../img/c2.jpg)"><h3>본인에게 적용되는 자격 · 등록</h3><p>지원 가능 여부, 필요한 시험·교육·등록, 제출서류를 확인하세요. 상품별 활동은 해당 자격을 갖춘 범위에서 이루어집니다.</p></div>
+<div class="card bgimg al" style="--img:url(../img/c3.jpg)"><h3>활동 지원 제도</h3><p>자격요건을 충족하면 학자금, 건강검진, 경조, 장기 활동 지원을 받을 수 있습니다. 해당 지원금은 환수되지 않습니다.</p></div>
+<div class="card bgimg al" style="--img:url(../img/c4.jpg)"><h3>활동 장소 · 방식</h3><p>거주지 인근 지역단 배정이 가능하며, 자율 출퇴근 방식으로 활동합니다.</p></div>
 </div><p class="note">세부 모집·위촉 조건은 지원 시점의 안내를 확인해 주세요.</p></div></section>
 '''+CTA)
 
@@ -221,10 +221,10 @@ page('business.html',f'비즈니스 모델 | {T}','기업재무·퇴직연금·C
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>기업의 과제를 함께 풀어가는 <span class="c-blue">네 가지 컨설팅 영역</span></h2></div>
 <div class="grid grid-2">
-<div class="card bgimg" style="--img:url(../img/b1.jpg)"><span class="lbl c-blue" style="font-weight:800">01</span><h3>기업재무 컨설팅</h3><p>기업 운영 과정에서 검토할 수 있는 보장과 재무 관련 과제를 살펴봅니다.</p><div class="chips"><span class="chip">산재사고 대비</span><span class="chip">민사소송 비용</span><span class="chip">유족 합의금 마련</span><span class="chip">경영진 리스크 검토</span></div></div>
-<div class="card bgimg" style="--img:url(../img/b2.jpg)"><span class="lbl c-blue" style="font-weight:800">02</span><h3>퇴직연금 컨설팅</h3><p>퇴직연금과 임직원의 안정적인 직장생활을 위한 준비 방향을 함께 검토합니다.</p><div class="chips"><span class="chip">근퇴법 준수</span><span class="chip">회사의 책임</span><span class="chip">종업원 Loyalty</span><span class="chip">DB/DC/IRP 운용</span></div></div>
-<div class="card bgimg" style="--img:url(../img/b3.jpg)"><span class="lbl c-blue" style="font-weight:800">03</span><h3>CEO 컨설팅</h3><p>CEO와 핵심 인력의 역할, 보상, 기업 운영의 연속성을 고려합니다.</p><div class="chips"><span class="chip">핵심인재 보호</span><span class="chip">임원 보상</span><span class="chip">경영권 방어</span><span class="chip">회사 리스크 대비</span></div></div>
-<div class="card bgimg" style="--img:url(../img/b4.jpg)"><span class="lbl c-blue" style="font-weight:800">04</span><h3>개인보장 컨설팅</h3><p>CEO·임직원·가족의 보장과 재무 준비 과제를 함께 살펴봅니다.</p><div class="chips"><span class="chip">가족보장</span><span class="chip">상속·증여 재원</span><span class="chip">가업승계</span><span class="chip">종업원 보장</span></div></div>
+<div class="card bgimg al" style="--img:url(../img/b1.jpg)"><span class="lbl c-blue" style="font-weight:800">01</span><h3>기업재무 컨설팅</h3><p>기업 운영 과정에서 검토할 수 있는 보장과 재무 관련 과제를 살펴봅니다.</p><div class="chips"><span class="chip">산재사고 대비</span><span class="chip">민사소송 비용</span><span class="chip">유족 합의금 마련</span><span class="chip">경영진 리스크 검토</span></div></div>
+<div class="card bgimg al" style="--img:url(../img/b2.jpg)"><span class="lbl c-blue" style="font-weight:800">02</span><h3>퇴직연금 컨설팅</h3><p>퇴직연금과 임직원의 안정적인 직장생활을 위한 준비 방향을 함께 검토합니다.</p><div class="chips"><span class="chip">근퇴법 준수</span><span class="chip">회사의 책임</span><span class="chip">종업원 Loyalty</span><span class="chip">DB/DC/IRP 운용</span></div></div>
+<div class="card bgimg al" style="--img:url(../img/b3.jpg)"><span class="lbl c-blue" style="font-weight:800">03</span><h3>CEO 컨설팅</h3><p>CEO와 핵심 인력의 역할, 보상, 기업 운영의 연속성을 고려합니다.</p><div class="chips"><span class="chip">핵심인재 보호</span><span class="chip">임원 보상</span><span class="chip">경영권 방어</span><span class="chip">회사 리스크 대비</span></div></div>
+<div class="card bgimg al" style="--img:url(../img/b4.jpg)"><span class="lbl c-blue" style="font-weight:800">04</span><h3>개인보장 컨설팅</h3><p>CEO·임직원·가족의 보장과 재무 준비 과제를 함께 살펴봅니다.</p><div class="chips"><span class="chip">가족보장</span><span class="chip">상속·증여 재원</span><span class="chip">가업승계</span><span class="chip">종업원 보장</span></div></div>
 </div></div></section>
 
 <section class="sec"><div class="wrap"><div class="sec-head"><h2>기업의 상황을 이해하는 것에서 컨설팅은 시작됩니다</h2><p>기업의 과제는 하나가 아니라 서로 연결되어 있습니다. 기업의 운영 환경과 구성원의 변화에 따라 검토해야 할 주제도 달라지며, GFC는 개별 주제를 나열하기보다 현재 상황에 맞는 우선순위를 함께 정리합니다.</p></div>
@@ -269,11 +269,11 @@ page('compensation.html',f'보상 &amp; 비전 | {T}','삼성생명 GFC의 소�
 
 <section class="sec"><div class="wrap"><div class="sec-head"><h2>다양한 <span class="c-blue">활동지원제도</span></h2></div>
 <div class="grid g5">
-<div class="card bgimg" style="--img:url(../img/w1.jpg)"><div class="ico">학</div><h3>학자금</h3><p>13차월 이상 근속 및 150만 Club 이상 시 자녀 1명, 대학생 연 140만원</p></div>
-<div class="card bgimg" style="--img:url(../img/w2.jpg)"><div class="ico p">P</div><h3>FC몰 포인트</h3><p>13차월 이상 및 30만 Club 이상 시 제휴사에서 활용 가능한 포인트 제공</p></div>
-<div class="card bgimg" style="--img:url(../img/w3.jpg)"><div class="ico y">선</div><h3>명절 선물</h3><p>설, 추석 기념선물 이용 가능 포인트 지급</p></div>
-<div class="card bgimg" style="--img:url(../img/w4.jpg)"><div class="ico k">경</div><h3>경조비</h3><p>가족 결혼, 사망 시 경조비 및 화환, 상조물품 지원 (전 GFC)</p></div>
-<div class="card bgimg" style="--img:url(../img/w5.jpg)"><div class="ico">축</div><h3>장기활동 축하금</h3><p>위촉 10/15/20/25/30/40년차 20~200만원</p></div>
+<div class="card bgimg al" style="--img:url(../img/w1.jpg)"><h3>학자금</h3><p>13차월 이상 근속 및 150만 Club 이상 시 자녀 1명, 대학생 연 140만원</p></div>
+<div class="card bgimg al" style="--img:url(../img/w2.jpg)"><h3>FC몰 포인트</h3><p>13차월 이상 및 30만 Club 이상 시 제휴사에서 활용 가능한 포인트 제공</p></div>
+<div class="card bgimg al" style="--img:url(../img/w3.jpg)"><h3>명절 선물</h3><p>설, 추석 기념선물 이용 가능 포인트 지급</p></div>
+<div class="card bgimg al" style="--img:url(../img/w4.jpg)"><h3>경조비</h3><p>가족 결혼, 사망 시 경조비 및 화환, 상조물품 지원 (전 GFC)</p></div>
+<div class="card bgimg al" style="--img:url(../img/w5.jpg)"><h3>장기활동 축하금</h3><p>위촉 10/15/20/25/30/40년차 20~200만원</p></div>
 </div></div></section>
 '''+CTA)
 
@@ -304,9 +304,9 @@ def edu_html():
     etc=''.join(f'<div class="edu-etc"><b>{k}</b><p>{v}</p></div>' for k,v in EDU['etc'])
     notes=''.join(f'<li>{x}</li>' for x in EDU['notes'])
     return f'''<section class="phero has-img" style="background-image:url(assets/img/lobby.jpg)"><div class="wrap"><span class="eyebrow">교육일정</span><h1>{EDU['title'].replace("GFC","<br>GFC",1)}</h1>
-<p>{EDU['org']} · {EDU['updated']}</p></div></section>
-<section class="sec"><div class="wrap"><div class="edu-period">{EDU['period']}</div>
-<div class="edu-list">{r}</div>
+<p>{EDU['org']}</p></div></section>
+<section class="sec"><div class="wrap">
+<div class="edu-top"><span class="edu-period">{EDU['period']}</span><span class="edu-pnote">※ 해당 월에 따라 시기가 조율될 수 있습니다.</span></div><div class="edu-list">{r}</div>
 <h3 class="edu-h">기타 과정</h3><div class="edu-etcs">{etc}</div>
 <ul class="edu-notes">{notes}</ul>
 <div class="btns" style="justify-content:center;margin-top:28px"><a class="btn btn-primary" href="apply.html?type=consult">교육 입과 상담 신청</a><a class="btn btn-line" href="briefing.html">직무설명회 보기</a></div>
@@ -325,12 +325,12 @@ page('briefing.html',f'직무설명회 | {T}','삼성생명 GFC 직무설명회 
 <div class="mapbox"><iframe src="https://maps.google.com/maps?q=%EB%8C%80%EC%A0%84%20%EC%84%9C%EA%B5%AC%20%EB%A7%8C%EB%85%84%EB%A1%9C%2070&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="베스타 뷔페 위치"></iframe>
 <div class="map-btns"><a class="mbtn naver" href="https://map.naver.com/p/search/%EB%B2%A0%EC%8A%A4%ED%83%80%EB%B7%94%ED%8E%98%20%EB%8C%80%EC%A0%84%20%EB%A7%8C%EB%85%84%EB%A1%9C%2070" target="_blank" rel="noopener">네이버 지도로 보기</a><a class="mbtn kakao" href="https://map.kakao.com/link/search/%EB%8C%80%EC%A0%84%20%EC%84%9C%EA%B5%AC%20%EB%A7%8C%EB%85%84%EB%A1%9C%2070" target="_blank" rel="noopener">카카오맵으로 보기</a></div></div>
 <p class="note">참석하신 분들께 식사를 제공합니다.<br>아래 양식으로 신청해 주시면 담당자가 안내해 드립니다.</p></div>
-<form class="form" data-form="직무설명회 신청">
+<form class="form paper" data-form="직무설명회 신청"><div class="paper-head"><img src="assets/img/logo-sfn-blue.png" alt="Samsung Financial Networks"><span class="paper-no">No. 2026-12</span></div><h3 class="paper-title">직무설명회 참가 신청서</h3><p class="paper-sub">삼성생명 GFC 잡페어 (대전) · 2026. 12. 29.(화) 11:00</p>
 <div class="row"><label>이름<input name="이름" required autocomplete="name"></label><label>연락처<input name="연락처" type="tel" required placeholder="010-0000-0000" autocomplete="tel"></label></div>
 <label>희망 참석 시기<select name="희망시기"><option>12월 29일(화) 잡페어</option><option>다음 일정 안내 희망</option></select></label>
 <label class="agree"><input type="checkbox" required> <span>개인정보 수집·이용에 동의합니다. (이름, 연락처 / 설명회 안내 목적 / 안내 완료 후 1년 보관) <a href="privacy.html" target="_blank">자세히</a></span></label>
 <button class="btn btn-primary" type="submit">설명회 참가 신청</button><div class="form-msg"></div>
-</form></div></div></section>
+<div class="paper-foot"><span>신청일 2026년 &nbsp;&nbsp;월 &nbsp;&nbsp;일</span><span class="stamp">GFC<br>접수</span></div></form></div></div></section>
 '''+CTA)
 
 # ---------------- apply

@@ -269,3 +269,18 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 .hero-bg .eyebrow{display:inline-block;background:#fff;color:#1660c4;font-size:18px;font-weight:800;padding:10px 20px;border-radius:999px;box-shadow:0 6px 18px rgba(0,30,90,.18);letter-spacing:-.2px}
 @media(max-width:768px){.hero-bg .eyebrow{font-size:15px;padding:8px 16px}}
 @media(min-width:901px){.sec-head p:has(br.pc){max-width:none}}
+.card.bgimg.al p{min-height:4.9em}
+.card.bgimg.al .chips{min-height:72px;align-content:flex-start}
+.card.bgimg.al:before{background:linear-gradient(180deg,rgba(20,60,130,0) 5%,rgba(20,60,130,.6) 38%,rgba(14,42,98,.95) 100%)}
+.form.paper{position:relative;border-radius:6px;border:1px solid #e4e9f2;background:#fffdf8 repeating-linear-gradient(180deg,transparent 0 37px,rgba(35,136,255,.05) 37px 38px);box-shadow:0 2px 0 #f0ece2,0 8px 0 -3px #fbf8f1,0 9px 0 -3px #e9e4d8,0 22px 40px rgba(27,28,42,.12);padding:40px 40px 32px;align-content:start}
+.form.paper:before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,#2388FF,#9C63FF);border-radius:6px 6px 0 0}
+.paper-head{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--ink);padding-bottom:14px}
+.paper-head img{height:26px}.paper-no{font-size:13px;color:var(--muted);letter-spacing:.5px}
+.paper-title{text-align:center;font-size:28px;letter-spacing:4px;margin:14px 0 0}
+.paper-sub{text-align:center;color:var(--muted);margin:-6px 0 6px;font-size:14.5px}
+.form.paper input,.form.paper select{background:#fff}
+.paper-foot{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:22px;border-top:1px dashed #cfd8e6;color:var(--body);font-size:14.5px}
+.stamp{width:72px;height:72px;border:3px solid #e5484d;color:#e5484d;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:14px;line-height:1.2;transform:rotate(-12deg);opacity:.85}
+@media(min-width:901px){.grid.grid-2:has(>.form.paper){align-items:stretch!important}.form.paper{display:flex;flex-direction:column;gap:20px}.form.paper .paper-foot{margin-top:auto}}
+.edu-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-bottom:22px}.edu-top .edu-period{margin:0}.edu-pnote{font-size:13.5px;color:var(--muted)}
+@media(min-width:1024px){.hero-bg .hero-txt{max-width:720px}.hero-bg .btns{flex-wrap:nowrap;gap:10px}.hero-bg .btns .btn{padding:0 20px;font-size:15.5px;white-space:nowrap}}
