@@ -196,3 +196,16 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 @media (max-width:1024px){.rgrid{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:640px){.rgrid{grid-template-columns:repeat(2,1fr);gap:10px}.rcard{padding:18px 14px 14px}.rcard strong{font-size:16px}.rcard p{font-size:12.5px}.rcard .rgo{font-size:12px}}
 .sec-head.center .eyebrow{align-self:center;margin-left:auto;margin-right:auto;display:inline-block}
+/* 명함형 담당자 카드 */
+.bizcard{position:relative;background:#fff;border:1px solid #DCE6F2;border-radius:18px;box-shadow:0 18px 40px rgba(27,28,42,.10);padding:40px 36px 34px;display:grid;grid-template-columns:150px 1fr;gap:28px;min-height:300px}
+.bc-tag{position:absolute;top:-13px;left:28px;background:var(--blue);color:#fff;font-size:13px;font-weight:800;padding:5px 14px;border-radius:20px}
+.bc-left{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start}
+.bc-logo{width:140px;height:auto}.bc-mdrt{width:58px;height:auto;margin-top:24px}
+.bc-right{display:flex;flex-direction:column;gap:3px;color:#1B1C2A;font-size:15px}
+.bc-name{font-size:28px;font-weight:800;letter-spacing:.3em;margin-bottom:2px}
+.bc-title,.bc-org{font-size:15px}
+.bc-co{font-size:18px;font-weight:800;margin-top:10px}
+.bc-addr{font-size:14.5px;color:#3F4049;margin-bottom:8px}
+.bc-tel,.bc-mobile,.bc-mail{font-size:15px;color:#1B1C2A;text-decoration:none;font-weight:700}
+.bc-mobile{font-size:18px;color:#1428A0}.bc-mail{color:#3F4049}
+@media (max-width:640px){.bizcard{grid-template-columns:1fr;gap:18px;padding:34px 22px 24px}.bc-left{flex-direction:row;align-items:center;justify-content:space-between}.bc-logo{width:120px}.bc-mdrt{margin-top:0;width:46px}.bc-name{font-size:24px}}

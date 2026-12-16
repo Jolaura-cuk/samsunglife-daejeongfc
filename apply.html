@@ -11,8 +11,8 @@
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="assets/css/style.css?v=11">
-<script src="assets/js/config.js?v=11"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=12">
+<script src="assets/js/config.js?v=12"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -31,14 +31,17 @@
 <label class="agree"><input type="checkbox" required> <span>개인정보 수집·이용에 동의합니다. (이름, 연락처, 연령대, 문의내용 / 모집 상담 목적 / 상담 완료 후 1년 보관) <a href="privacy.html" target="_blank">자세히</a></span></label>
 <button class="btn btn-primary" type="submit">신청하기</button><div class="form-msg"></div>
 </form>
-<div class="contact-box"><span>모집 담당자</span><strong style="font-size:24px"><span data-s="manager"></span> <span data-s="managerTitle"></span></strong><span data-s="branch"></span>
-<a data-s="phone-link"></a><a data-s="email-link" style="font-size:16px;font-weight:500"></a><span style="font-size:14px;color:#E7F2FF" ><span data-s="zip"></span> <span data-s="address"></span></span></div>
+<div class="bizcard"><span class="bc-tag">모집 담당자</span>
+<div class="bc-left"><img class="bc-logo" src="assets/img/logo-sfn.png" alt="Samsung Financial Networks"><img class="bc-mdrt" src="assets/img/mdrt.png" alt="MDRT Member" data-mdrt></div>
+<div class="bc-right"><strong class="bc-name"><span data-s="manager"></span></strong><span class="bc-title" data-s="managerTitle"></span><span class="bc-org" data-s="orgUnit"></span>
+<b class="bc-co">삼성생명</b><span class="bc-addr"><span data-s="zip"></span> <span data-s="address"></span></span>
+<span class="bc-tel" data-office>T <span data-s="officeTel"></span></span><a class="bc-mobile" data-s="phone-link"></a><a class="bc-mail" data-s="email-link"></a></div></div>
 </div></div></section>
 <script>(function(){var t=new URLSearchParams(location.search).get('type');var s=document.getElementById('apply-type');if(t==='consult')s.value='상담';if(t==='briefing')s.value='설명회';var r=new URLSearchParams(location.search).get('region');if(r){document.getElementById('apply-region').value=r+' 지역단';}})();</script>
 
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=11"></script>
+<script src="assets/js/layout.js?v=12"></script>
 </body>
 </html>

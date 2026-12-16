@@ -6,6 +6,9 @@ window.SITE = {
   siteName: "삼성생명 대전GFC",
   regionLabel: "대전",                       // 로고 옆 지역명
   branch: "대전 삼성법인지점",
+  orgUnit: "충청법인지역단 대전삼성법인지점",   // 명함에 표시되는 소속
+  officeTel: "042-488-6460",                 // 명함의 사무실 전화 (없으면 "")
+  mdrt: true,                                // 명함에 MDRT 로고 표시 여부
   manager: "안중찬",
   managerTitle: "수석팀장",
   phone: "010-5002-8841",

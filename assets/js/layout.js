@@ -36,6 +36,8 @@
   if (cta) {
     cta.innerHTML = '<a href="tel:' + S.phone + '">전화 상담</a><a href="apply.html?type=consult" class="gold">상담 신청</a>';
   }
+  if (!S.mdrt) document.querySelectorAll('[data-mdrt]').forEach(function (e) { e.remove(); });
+  if (!S.officeTel) document.querySelectorAll('[data-office]').forEach(function (e) { e.remove(); });
   document.querySelectorAll('[data-s]').forEach(function (el) {
     var k = el.getAttribute('data-s');
     if (k === 'phone-link') { el.href = 'tel:' + S.phone; el.textContent = S.phone; }
