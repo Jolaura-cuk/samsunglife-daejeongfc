@@ -34,8 +34,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=66">
-<script src="assets/js/config.js?v=66"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=67">
+<script src="assets/js/config.js?v=67"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -44,7 +44,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=66"></script>
+<script src="assets/js/layout.js?v=67"></script>
 </body>
 </html>
 '''
@@ -189,12 +189,12 @@ page('recruit.html',f'모집요강 | {T}','삼성생명 GFC 지원 자격, 위�
 </div><p class="note">협회 시험의 응시자격과 삼성생명 GFC의 모집·위촉 기준은 구분하여 확인해야 합니다.</p></div></section>
 
 <section class="sec"><div class="wrap"><div class="sec-head"><span class="eyebrow">GTC 교육</span><h2>기초부터 법인 과제까지, <span class="c-blue">단계별로</span> 배웁니다</h2><p>입문 과정과 지역단·연수소 교육, GTC I~IV 과정으로 단계별 활동을 준비합니다.</p></div>
-<div class="grid">
-<div class="card lite" data-en="FOUNDATION"><h3>GTC I · 기초</h3><p>판매자격 취득, 판매 프로세스 이해, 시스템 체득</p></div>
-<div class="card lite" data-en="CUSTOMER"><h3>GTC II · 고객 이해</h3><p>고객발굴 및 니즈환기, 보장분석 및 상품제안, 주력상품의 이해</p></div>
-<div class="card lite" data-en="EXPERTISE"><h3>GTC III · 직무 심화</h3><p>퇴직금 플랜, 정관 컨설팅, 배당 컨설팅</p></div>
-<div class="card lite gtc4" data-en="CORPORATE"><h3>GTC IV · 법인 과제</h3><p>법인 전환, 법인절세전략, 기업승계</p></div>
-</div></div></section>
+<ol class="gtcflow">
+<li><span class="gn">I</span><span class="ge">GTC I · FOUNDATION</span><h3>기초</h3><p>판매자격 취득, 판매 프로세스 이해, 시스템 체득</p></li>
+<li><span class="gn">II</span><span class="ge">GTC II · CUSTOMER</span><h3>고객 이해</h3><p>고객발굴 및 니즈환기, 보장분석 및 상품제안, 주력상품의 이해</p></li>
+<li><span class="gn">III</span><span class="ge">GTC III · EXPERTISE</span><h3>직무 심화</h3><p>퇴직금 플랜, 정관 컨설팅, 배당 컨설팅</p></li>
+<li class="last"><span class="gn">IV</span><span class="ge">GTC IV · CORPORATE</span><h3>법인 과제</h3><p>법인 전환, 법인절세전략, 기업승계</p></li>
+</ol></div></section>
 
 <section class="sec" style="padding-top:0"><div class="wrap"><div class="sec-head"><h2>상담과 영업 활동을 돕는 <span class="c-blue">기반</span></h2></div>
 <div class="grid">

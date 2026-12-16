@@ -212,8 +212,8 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 .bizcard{box-sizing:border-box;max-width:100%;min-width:0}.grid>*{min-width:0}
 /* STEP 카드 배경 이미지 */
 .steps .step{min-height:340px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;color:#fff;border:0;background:#1A4E9A center 15%/cover no-repeat;box-shadow:0 10px 26px rgba(27,28,42,.10)}
-.steps .step:nth-child(1){background-image:url(../img/s1.jpg?v=1797461562)}.steps .step:nth-child(2){background-image:url(../img/s2.jpg?v=1797461562)}
-.steps .step:nth-child(3){background-image:url(../img/s3.jpg?v=1797461562)}.steps .step:nth-child(4){background-image:url(../img/s4.jpg?v=1797461562)}
+.steps .step:nth-child(1){background-image:url(../img/s1.jpg?v=1797461739)}.steps .step:nth-child(2){background-image:url(../img/s2.jpg?v=1797461739)}
+.steps .step:nth-child(3){background-image:url(../img/s3.jpg?v=1797461739)}.steps .step:nth-child(4){background-image:url(../img/s4.jpg?v=1797461739)}
 .steps .step:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,60,130,0) 20%,rgba(20,60,130,.6) 50%,rgba(14,42,98,.94) 100%);z-index:0}
 .steps .step>*,.steps .step:before{position:relative;z-index:1}
 .steps .step:before{align-self:flex-start;background:#fff;color:var(--blue);padding:4px 10px;border-radius:8px}
@@ -284,8 +284,8 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 @media(min-width:901px){.grid.grid-2:has(>.form.paper){align-items:stretch!important}.form.paper{display:flex;flex-direction:column;gap:20px}.form.paper .paper-foot{margin-top:auto}}
 .edu-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-bottom:22px}.edu-top .edu-period{margin:0}.edu-pnote{font-size:13.5px;color:var(--muted)}
 @media(min-width:1024px){.hero-bg .hero-txt{max-width:720px}.hero-bg .btns{flex-wrap:nowrap;gap:10px}.hero-bg .btns .btn{padding:0 20px;font-size:15.5px;white-space:nowrap}}
-.steps.biz .step:nth-child(1){background-image:url(../img/t1.jpg?v=1797461562)}.steps.biz .step:nth-child(2){background-image:url(../img/t2.jpg?v=1797461562)}
-.steps.biz .step:nth-child(3){background-image:url(../img/t3.jpg?v=1797461562)}.steps.biz .step:nth-child(4){background-image:url(../img/t4.jpg?v=1797461562)}
+.steps.biz .step:nth-child(1){background-image:url(../img/t1.jpg?v=1797461739)}.steps.biz .step:nth-child(2){background-image:url(../img/t2.jpg?v=1797461739)}
+.steps.biz .step:nth-child(3){background-image:url(../img/t3.jpg?v=1797461739)}.steps.biz .step:nth-child(4){background-image:url(../img/t4.jpg?v=1797461739)}
 .steps .step h3{min-height:2.6em;display:flex;align-items:flex-end}.steps .step p{min-height:4.8em}
 .edu-top{flex-direction:column;align-items:flex-start;gap:8px}.edu-pnote{padding-left:6px}
 
@@ -499,3 +499,20 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 /* v66 GTC IV 강조 */
 .card.lite.gtc4{background:#F6FAFF!important}
 .card.lite.gtc4 h3{color:#2388FF}
+
+/* v67 GTC 단계 스테퍼 */
+.gtcflow{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;counter-reset:none}
+.gtcflow li{position:relative;padding-top:0}
+.gtcflow li:not(.last):after{content:"";position:absolute;top:31px;left:72px;right:-24px;height:3px;border-radius:3px;background:linear-gradient(90deg,#2388FF,#9C63FF);opacity:.35}
+.gtcflow li:not(.last):before{content:"";position:absolute;top:26px;right:-26px;border-left:9px solid #9C63FF;border-top:6px solid transparent;border-bottom:6px solid transparent;opacity:.6}
+.gtcflow .gn{display:flex;align-items:center;justify-content:center;width:64px;height:64px;border-radius:50%;font-size:22px;font-weight:800;letter-spacing:-.02em;margin-bottom:22px;box-shadow:0 8px 20px rgba(35,136,255,.18)}
+.gtcflow li:nth-child(1) .gn{background:#E7F2FF;color:#2388FF}
+.gtcflow li:nth-child(2) .gn{background:#B9DBFF;color:#1366D6}
+.gtcflow li:nth-child(3) .gn{background:#2388FF;color:#fff}
+.gtcflow li.last .gn{background:linear-gradient(135deg,#2388FF,#9C63FF);color:#fff;box-shadow:0 10px 24px rgba(156,99,255,.35)}
+.gtcflow .ge{display:block;font-size:12px;font-weight:800;letter-spacing:.14em;color:#8FA3BF;margin-bottom:8px}
+.gtcflow li.last .ge{color:#9C63FF}
+.gtcflow h3{font-size:24px;font-weight:800;color:#1B1C2A;margin:0 0 10px;letter-spacing:-.02em}
+.gtcflow li.last h3{color:#2388FF}
+.gtcflow p{font-size:16px;line-height:1.6;color:#4A5468;margin:0;word-break:keep-all}
+@media(max-width:768px){.gtcflow{grid-template-columns:1fr;gap:26px}.gtcflow li{padding-left:84px;min-height:64px}.gtcflow .gn{position:absolute;left:0;top:0;width:56px;height:56px;font-size:19px}.gtcflow li:not(.last):after{top:64px;left:27px;right:auto;bottom:-22px;width:3px;height:auto;background:linear-gradient(180deg,#2388FF,#9C63FF)}.gtcflow li:not(.last):before{display:none}}
