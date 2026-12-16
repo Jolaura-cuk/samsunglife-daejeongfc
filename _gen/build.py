@@ -34,8 +34,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=55">
-<script src="assets/js/config.js?v=55"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=56">
+<script src="assets/js/config.js?v=56"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -44,7 +44,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=55"></script>
+<script src="assets/js/layout.js?v=56"></script>
 </body>
 </html>
 '''
@@ -173,11 +173,11 @@ page('recruit.html',f'모집요강 | {T}','삼성생명 GFC 지원 자격, 위�
 <div class="card typo t3" data-en="WHO CAN APPLY"><h3>지원 자격</h3><p>고등학교 졸업 이상 학력의 남녀를 대상으로 모집합니다.</p></div>
 </div></div></section>
 
-<section class="sec" style="padding-top:0"><div class="wrap"><div class="sec-head"><h2>이런 경험이 도움이 됩니다</h2><p>아래는 GFC 업무를 이해하기 위한 참고 경험이며, 필수 자격이나 우대조건을 뜻하지 않습니다.</p></div>
+<section class="sec exp-sec" style="padding-top:0"><div class="wrap"><div class="sec-head"><h2>이런 경험이 <span class="c-blue">도움이 됩니다</span></h2><p>아래는 GFC 업무를 이해하기 위한 참고 경험이며, 필수 자격이나 우대조건을 뜻하지 않습니다.</p></div>
 <div class="grid">
-<div class="card typo t1" data-en="SALES &amp; B2B"><h3>영업 · B2B · 고객관리</h3><p>고객의 이야기를 듣고 관계를 이어온 경험</p></div>
-<div class="card typo t2" data-en="FINANCE"><h3>금융 · 재무 · 컨설팅</h3><p>재무 자료를 읽고 과제를 정리하거나 해결 방향을 설명해 본 경험</p></div>
-<div class="card typo t3" data-en="LICENSE &amp; SKILLS"><h3>자료 정리 · 설명 · 관련 자격</h3><p>문서 정리와 제안 경험, 금융·세무·회계 관련 자격</p></div>
+<div class="card lite" data-en="SALES &amp; B2B"><span class="lite-n">01</span><h3>영업 · B2B · 고객관리</h3><p>고객의 이야기를 듣고 관계를 이어온 경험</p></div>
+<div class="card lite" data-en="FINANCE"><span class="lite-n">02</span><h3>금융 · 재무 · 컨설팅</h3><p>재무 자료를 읽고 과제를 정리하거나 해결 방향을 설명해 본 경험</p></div>
+<div class="card lite" data-en="LICENSE &amp; SKILLS"><span class="lite-n">03</span><h3>자료 정리 · 설명 · 관련 자격</h3><p>문서 정리와 제안 경험, 금융·세무·회계 관련 자격</p></div>
 </div></div></section>
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>지원부터 위촉까지, <span class="c-blue">네 단계</span>로 진행됩니다</h2></div>
