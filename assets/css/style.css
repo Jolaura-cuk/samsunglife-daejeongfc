@@ -209,3 +209,4 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 .bc-tel,.bc-mobile,.bc-mail{font-size:15px;color:#1B1C2A;text-decoration:none;font-weight:700}
 .bc-mobile{font-size:18px;color:#1428A0}.bc-mail{color:#3F4049}
 @media (max-width:640px){.bizcard{grid-template-columns:1fr;gap:18px;padding:34px 22px 24px}.bc-left{flex-direction:row;align-items:center;justify-content:space-between}.bc-logo{width:120px}.bc-mdrt{margin-top:0;width:46px}.bc-name{font-size:24px}}
+.bizcard{box-sizing:border-box;max-width:100%;min-width:0}.grid>*{min-width:0}
