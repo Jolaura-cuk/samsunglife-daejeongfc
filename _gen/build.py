@@ -34,8 +34,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=87">
-<script src="assets/js/config.js?v=87"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=88">
+<script src="assets/js/config.js?v=88"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -44,7 +44,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=87"></script>
+<script src="assets/js/layout.js?v=88"></script>
 </body>
 </html>
 '''
@@ -205,10 +205,10 @@ page('recruit.html',f'모집요강 | {T}','삼성생명 GFC 지원 자격, 위�
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>결정하기 전에 확인할 <span class="c-blue">네 가지</span></h2></div>
 <div class="grid grid-2">
-<div class="card bgimg al four" data-en="CONTRACT" style="--img:url(../img/c1.jpg)"><i class="fblur"></i><p>위촉 컨설턴트 모집<br>임직원 채용 아님<br>위촉 계약 내용 확인<br>활동 조건 확인</p></div>
-<div class="card bgimg al four" data-en="LICENSE" style="--img:url(../img/c2.jpg)"><i class="fblur"></i><p>지원 가능 여부 확인<br>시험·교육·등록 절차<br>제출서류 준비<br>자격 범위 내 상품별 활동</p></div>
-<div class="card bgimg al four" data-en="BENEFITS" style="--img:url(../img/c3.jpg)"><i class="fblur"></i><p>자격요건 충족 시 지원<br>학자금 · 건강검진 · 경조<br>장기 활동 지원<br>지원금 환수 없음</p></div>
-<div class="card bgimg al four" data-en="WORKSTYLE" style="--img:url(../img/c4.jpg)"><i class="fblur"></i><p>거주지 인근 지역단 배정<br>자율 출퇴근</p></div>
+<div class="card bgimg al" style="--img:url(../img/c1.jpg)"><h3>모집 형태 · 계약</h3><p>삼성생명 임직원 채용이 아닌 위촉 컨설턴트 모집입니다.</p><ul class="chk"><li>위촉 컨설턴트 모집</li><li>임직원 채용 아님</li><li>위촉 계약 내용 확인</li><li>활동 조건 확인</li></ul></div>
+<div class="card bgimg al" style="--img:url(../img/c2.jpg)"><h3>자격 · 등록</h3><p>본인에게 적용되는 자격과 필요한 절차를 확인합니다.</p><ul class="chk"><li>지원 가능 여부 확인</li><li>시험·교육·등록 절차</li><li>제출서류 준비</li><li>자격 범위 내 상품별 활동</li></ul></div>
+<div class="card bgimg al" style="--img:url(../img/c3.jpg)"><h3>활동 지원 제도</h3><p>자격요건을 충족하면 다양한 지원을 받을 수 있습니다.</p><ul class="chk"><li>학자금 · 건강검진 · 경조</li><li>장기 활동 지원</li><li>지원금 환수 없음</li></ul></div>
+<div class="card bgimg al" style="--img:url(../img/c4.jpg)"><h3>활동 장소 · 방식</h3><p>가까운 곳에서 자율적으로 활동합니다.</p><ul class="chk"><li>거주지 인근 지역단 배정</li><li>자율 출퇴근</li></ul></div>
 </div><p class="note">세부 모집·위촉 조건은 지원 시점의 안내를 확인해 주세요.</p></div></section>
 '''+CTA)
 
