@@ -1,6 +1,22 @@
 import os
 import sys; OUT=sys.argv[1] if len(sys.argv)>1 else '.'
+# ---------------- education schedule (매달 이 EDU 블록만 바꾸면 됩니다)
+EDU={
+ 'month':'12월','title':"'26.12월 GFC 입문과정 교육일정",'org':'충청법인지역단','updated':"'26. 11. 16(월) 기준",
+ 'period':'채용기간 1~11일 (당월 15일 수료) / 16~31일 (익월 1일 수료)',
+ 'rows':[
+  ('TS 및 서류마감','면접','~12/3(목)','',['제출 서류: 동의서, 초본, 통장사본, 경력증명서(3년 이상)','복장: 정장']),
+  ('등록 시험 (G0)','','12/4(금) ~ 12/11(금)','총 6일 · 등록시험 12/14(월) 예정 · 10:00~17:00 (종료시간 인별 변동 가능)',['장소: 17층 교육장 (대전 둔산동 삼성생명빌딩)','대전권은 대중교통 이용, 타지역 교육생은 주차 가능','등록시험 시간은 미확정이며 교육 중 세부일정 공지']),
+  ('GTC 입문과정','출/퇴근 대면교육','12/15(화) ~ 12/31(목)','총 12일 · 09:30~17:00',['장소: 17층 교육장','대전권은 대중교통 이용, 타지역 교육생은 주차 가능']),
+  ('유경력 입문교육','','12월 10일, 17일','',['장소: 23층 세미나실 (대전 둔산동 삼성생명빌딩)','유경력 후보자만 입과 가능']),
+ ],
+ 'etc':[('RP테스트','단체보험, 법인명의 중심'),('F/T','Field Training을 통해 CM 주관 현장 코칭 및 평가'),('등록심사','좌식교육(GTC 입문과정), RP테스트, F/T 결과를 바탕으로 최종 등록 여부 심사')],
+ 'notes':['교육장 주소: 대전시 서구 한밭대로 755 (둔산동, 삼성생명빌딩 17층) · 대전 1호선 정부청사역 4번 출구',
+          '<b>경력증명서</b>: 국민연금 가입내역서, 고용보험 내역서, 폐업신고서 등 사업장 및 경력 기간이 확인되는 서류',
+          '<b>생/손보 유경력자 추가서류</b>: 금융사고 이력이 기재된 보험회사 경력증명서 (직전 2년 한정 / 은행, 증권사 출신 제외)'],
+}
 def page(fn,title,desc,body):
+    body=body.replace('%%EDU_MONTH%%',EDU['month'])
     html=f'''<!doctype html>
 <html lang="ko">
 <head>
@@ -14,8 +30,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=21">
-<script src="assets/js/config.js?v=21"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=22">
+<script src="assets/js/config.js?v=22"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -24,7 +40,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=21"></script>
+<script src="assets/js/layout.js?v=22"></script>
 </body>
 </html>
 '''
@@ -44,7 +60,7 @@ page('index.html',f'{T} | 기업재무컨설턴트 모집','삼성생명 GFC 대
 <span class="eyebrow">삼성생명 법인컨설팅 전문가 GFC 모집</span>
 <h1>금융전문가로서의 내일,<br>시작부터 달라야 합니다</h1>
 <p class="lead">당신이 쌓아온 경험과 커리어가 소중한 자산이 되는 곳, 삼성생명 GFC.<br>최고의 환경에서 기업 재무 컨설턴트로 성장하십시오.</p>
-<div class="btns"><a class="btn btn-primary" href="apply.html?type=consult">상담 신청하기</a><a class="btn btn-line" href="recruit.html">모집요강 보기</a><a class="btn btn-line" href="briefing.html"><span data-s="branch"></span>&nbsp;직무설명회 신청</a></div>
+<div class="btns"><a class="btn btn-primary" href="apply.html?type=consult">상담 신청하기</a><a class="btn btn-line" href="recruit.html">모집요강 보기</a><a class="btn btn-line" href="briefing.html">직무설명회 신청</a><a class="btn btn-edu" href="education.html">%%EDU_MONTH%% 교육일정 보기</a></div>
 </div></div></section>
 <div class="wrap hero-stats"><div class="grid">
 <div class="card"><span class="lbl">전체 월평균</span><strong class="big">508만원</strong></div>
@@ -155,9 +171,9 @@ page('recruit.html',f'모집요강 | {T}','삼성생명 GFC 지원 자격, 위�
 
 <section class="sec" style="padding-top:0"><div class="wrap"><div class="sec-head"><h2>이런 경험이 도움이 됩니다</h2><p>아래는 GFC 업무를 이해하기 위한 참고 경험이며, 필수 자격이나 우대조건을 뜻하지 않습니다.</p></div>
 <div class="grid">
-<div class="card line"><h3>영업 · B2B · 고객관리</h3><p>고객의 이야기를 듣고 관계를 이어온 경험</p></div>
-<div class="card line"><h3>금융 · 재무 · 컨설팅</h3><p>재무 자료를 읽고 과제를 정리하거나 해결 방향을 설명해 본 경험</p></div>
-<div class="card line"><h3>자료 정리 · 설명 · 관련 자격</h3><p>문서 정리와 제안 경험, 금융·세무·회계 관련 자격</p></div>
+<div class="card bgimg exp" style="--img:url(../img/x1.jpg)"><h3>영업 · B2B · 고객관리</h3><p>고객의 이야기를 듣고 관계를 이어온 경험</p></div>
+<div class="card bgimg exp" style="--img:url(../img/x2.jpg)"><h3>금융 · 재무 · 컨설팅</h3><p>재무 자료를 읽고 과제를 정리하거나 해결 방향을 설명해 본 경험</p></div>
+<div class="card bgimg exp" style="--img:url(../img/x3.jpg)"><h3>자료 정리 · 설명 · 관련 자격</h3><p>문서 정리와 제안 경험, 금융·세무·회계 관련 자격</p></div>
 </div></div></section>
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>지원부터 위촉까지, <span class="c-blue">네 단계</span>로 진행됩니다</h2></div>
@@ -194,8 +210,8 @@ page('recruit.html',f'모집요강 | {T}','삼성생명 GFC 지원 자격, 위�
 
 # ---------------- business
 page('business.html',f'비즈니스 모델 | {T}','기업재무·퇴직연금·CEO·개인보장, GFC의 4대 컨설팅 영역을 소개합니다.','''
-<section class="phero has-img" style="background-image:url(assets/img/meeting.jpg)"><div class="wrap"><span class="eyebrow">비즈니스 모델</span><h1>기업의 오늘을 이해하고,<br>내일을 함께 설계합니다</h1>
-<p>GFC는 기업과 CEO, 임직원의 상황을 함께 살피고 필요한 과제를 정리합니다. 기업재무, 퇴직연금, CEO Plan, 개인보장 등 다양한 영역을 연결해 맞춤형 컨설팅을 설계합니다.</p></div></section>
+<section class="phero has-img" style="background-image:url(assets/img/bizhero.jpg)"><div class="wrap"><span class="eyebrow">비즈니스 모델</span><h1>기업의 오늘을 이해하고,<br>내일을 함께 설계합니다</h1>
+<p>GFC는 기업과 CEO, 임직원의 상황을 함께 살피고 필요한 과제를 정리합니다. 기업재무, 퇴직연금,<br>CEO Plan, 개인보장 등 다양한 영역을 연결해 맞춤형 컨설팅을 설계합니다.</p></div></section>
 
 <section class="sec"><div class="wrap"><div class="grid">
 <div class="card"><div class="ico">01</div><h3>기업의 상황을 함께 살핍니다</h3><p>기업·CEO·임직원의 현재 과제와 준비 방향을 확인합니다.</p></div>
@@ -229,7 +245,7 @@ page('business.html',f'비즈니스 모델 | {T}','기업재무·퇴직연금·C
 
 # ---------------- compensation
 page('compensation.html',f'보상 &amp; 비전 | {T}','삼성생명 GFC의 소득체계, 신인 수수료 예시, 활동지원제도를 안내합니다.','''
-<section class="phero has-img" style="background-image:url(assets/img/vision.jpg)"><div class="wrap"><span class="eyebrow">보상 &amp; 비전</span><h1>The Master<br>프로로서의 성공, 그 이상의 자부심</h1>
+<section class="phero has-img" style="background-image:url(assets/img/sedan.jpg)"><div class="wrap"><span class="eyebrow">보상 &amp; 비전</span><h1>The Master<br>프로로서의 성공, 그 이상의 자부심</h1>
 <p>본인의 의지와 노력 여하에 따라 상한선 없는 수수료를 받게 됩니다. 단, 위촉초기에는 활동비를 지급해서 활동에 집중할 수 있는 시간을 확보해 줍니다.</p></div></section>
 
 <section class="sec"><div class="wrap"><div class="steps">
@@ -252,12 +268,12 @@ page('compensation.html',f'보상 &amp; 비전 | {T}','삼성생명 GFC의 소�
 </div><p class="note">※ 단순 참고 목적 예시로, 실제 소득과 상이할 수 있습니다. 수수료는 회사 사정에 따라 변경될 수 있습니다.</p></div></section>
 
 <section class="sec"><div class="wrap"><div class="sec-head"><h2>다양한 <span class="c-blue">활동지원제도</span></h2></div>
-<div class="grid">
-<div class="card"><div class="ico">학</div><h3>학자금</h3><p>13차월 이상 근속 및 150만 Club 이상 시 자녀 1명, 대학생 연 140만원</p></div>
-<div class="card"><div class="ico p">P</div><h3>FC몰 포인트</h3><p>13차월 이상 및 30만 Club 이상 시 제휴사에서 활용 가능한 포인트 제공</p></div>
-<div class="card"><div class="ico y">선</div><h3>명절 선물</h3><p>설, 추석 기념선물 이용 가능 포인트 지급</p></div>
-<div class="card"><div class="ico k">경</div><h3>경조비</h3><p>가족 결혼, 사망 시 경조비 및 화환, 상조물품 지원 (전 GFC)</p></div>
-<div class="card"><div class="ico">축</div><h3>장기활동 축하금</h3><p>위촉 10/15/20/25/30/40년차 20~200만원</p></div>
+<div class="grid g5">
+<div class="card bgimg" style="--img:url(../img/w1.jpg)"><div class="ico">학</div><h3>학자금</h3><p>13차월 이상 근속 및 150만 Club 이상 시 자녀 1명, 대학생 연 140만원</p></div>
+<div class="card bgimg" style="--img:url(../img/w2.jpg)"><div class="ico p">P</div><h3>FC몰 포인트</h3><p>13차월 이상 및 30만 Club 이상 시 제휴사에서 활용 가능한 포인트 제공</p></div>
+<div class="card bgimg" style="--img:url(../img/w3.jpg)"><div class="ico y">선</div><h3>명절 선물</h3><p>설, 추석 기념선물 이용 가능 포인트 지급</p></div>
+<div class="card bgimg" style="--img:url(../img/w4.jpg)"><div class="ico k">경</div><h3>경조비</h3><p>가족 결혼, 사망 시 경조비 및 화환, 상조물품 지원 (전 GFC)</p></div>
+<div class="card bgimg" style="--img:url(../img/w5.jpg)"><div class="ico">축</div><h3>장기활동 축하금</h3><p>위촉 10/15/20/25/30/40년차 20~200만원</p></div>
 </div></div></section>
 '''+CTA)
 
@@ -280,6 +296,22 @@ page('success.html',f'성공스토리 | {T}','다양한 경력에서 출발한 �
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>각자의 경험이 기업 컨설팅의 <span class="c-blue">전문성</span>으로 이어집니다</h2></div>
 <div class="grid grid-2">'''+sc+'''</div></div></section>
 '''+CTA)
+
+def edu_html():
+    r=''
+    for i,(a,a2,d,d2,items) in enumerate(EDU['rows'],1):
+        r+=f'<div class="edu-row"><div class="edu-no">{i:02d}</div><div class="edu-what"><h3>{a}</h3>'+(f'<span class="edu-sub">{a2}</span>' if a2 else '')+f'</div><div class="edu-when"><strong>{d}</strong>'+(f'<span>{d2}</span>' if d2 else '')+'</div><ul class="edu-items">'+''.join(f'<li>{x}</li>' for x in items)+'</ul></div>'
+    etc=''.join(f'<div class="edu-etc"><b>{k}</b><p>{v}</p></div>' for k,v in EDU['etc'])
+    notes=''.join(f'<li>{x}</li>' for x in EDU['notes'])
+    return f'''<section class="phero has-img" style="background-image:url(assets/img/lobby.jpg)"><div class="wrap"><span class="eyebrow">교육일정</span><h1>{EDU['title'].replace("GFC","<br>GFC",1)}</h1>
+<p>{EDU['org']} · {EDU['updated']}</p></div></section>
+<section class="sec"><div class="wrap"><div class="edu-period">{EDU['period']}</div>
+<div class="edu-list">{r}</div>
+<h3 class="edu-h">기타 과정</h3><div class="edu-etcs">{etc}</div>
+<ul class="edu-notes">{notes}</ul>
+<div class="btns" style="justify-content:center;margin-top:28px"><a class="btn btn-primary" href="apply.html?type=consult">교육 입과 상담 신청</a><a class="btn btn-line" href="briefing.html">직무설명회 보기</a></div>
+</div></section>'''
+page('education.html',f'{EDU["month"]} 교육일정 | {T}','삼성생명 GFC 입문과정 교육일정 안내.',edu_html()+CTA)
 
 # ---------------- briefing
 page('briefing.html',f'직무설명회 | {T}','삼성생명 GFC 직무설명회 일정 안내 및 참가 신청.','''

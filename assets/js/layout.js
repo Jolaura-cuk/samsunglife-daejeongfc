@@ -8,6 +8,7 @@
     ['compensation.html', '보상 & 비전'],
     ['success.html', '성공스토리'],
     ['briefing.html', '직무설명회'],
+    ['education.html', '교육일정'],
     ['faq.html', '자주 묻는 질문']
   ];
   var links = menu.map(function (m) {
