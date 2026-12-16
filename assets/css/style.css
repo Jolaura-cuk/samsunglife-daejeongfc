@@ -212,8 +212,8 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 .bizcard{box-sizing:border-box;max-width:100%;min-width:0}.grid>*{min-width:0}
 /* STEP 카드 배경 이미지 */
 .steps .step{min-height:340px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;color:#fff;border:0;background:#1A4E9A center 15%/cover no-repeat;box-shadow:0 10px 26px rgba(27,28,42,.10)}
-.steps .step:nth-child(1){background-image:url(../img/s1.jpg?v=1797431807)}.steps .step:nth-child(2){background-image:url(../img/s2.jpg?v=1797431807)}
-.steps .step:nth-child(3){background-image:url(../img/s3.jpg?v=1797431807)}.steps .step:nth-child(4){background-image:url(../img/s4.jpg?v=1797431807)}
+.steps .step:nth-child(1){background-image:url(../img/s1.jpg?v=1797431963)}.steps .step:nth-child(2){background-image:url(../img/s2.jpg?v=1797431963)}
+.steps .step:nth-child(3){background-image:url(../img/s3.jpg?v=1797431963)}.steps .step:nth-child(4){background-image:url(../img/s4.jpg?v=1797431963)}
 .steps .step:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,60,130,0) 20%,rgba(20,60,130,.6) 50%,rgba(14,42,98,.94) 100%);z-index:0}
 .steps .step>*,.steps .step:before{position:relative;z-index:1}
 .steps .step:before{align-self:flex-start;background:#fff;color:var(--blue);padding:4px 10px;border-radius:8px}
@@ -284,8 +284,8 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 @media(min-width:901px){.grid.grid-2:has(>.form.paper){align-items:stretch!important}.form.paper{display:flex;flex-direction:column;gap:20px}.form.paper .paper-foot{margin-top:auto}}
 .edu-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-bottom:22px}.edu-top .edu-period{margin:0}.edu-pnote{font-size:13.5px;color:var(--muted)}
 @media(min-width:1024px){.hero-bg .hero-txt{max-width:720px}.hero-bg .btns{flex-wrap:nowrap;gap:10px}.hero-bg .btns .btn{padding:0 20px;font-size:15.5px;white-space:nowrap}}
-.steps.biz .step:nth-child(1){background-image:url(../img/t1.jpg?v=1797431807)}.steps.biz .step:nth-child(2){background-image:url(../img/t2.jpg?v=1797431807)}
-.steps.biz .step:nth-child(3){background-image:url(../img/t3.jpg?v=1797431807)}.steps.biz .step:nth-child(4){background-image:url(../img/t4.jpg?v=1797431807)}
+.steps.biz .step:nth-child(1){background-image:url(../img/t1.jpg?v=1797431963)}.steps.biz .step:nth-child(2){background-image:url(../img/t2.jpg?v=1797431963)}
+.steps.biz .step:nth-child(3){background-image:url(../img/t3.jpg?v=1797431963)}.steps.biz .step:nth-child(4){background-image:url(../img/t4.jpg?v=1797431963)}
 .steps .step h3{min-height:2.6em;display:flex;align-items:flex-end}.steps .step p{min-height:4.8em}
 .edu-top{flex-direction:column;align-items:flex-start;gap:8px}.edu-pnote{padding-left:6px}
 
@@ -347,3 +347,29 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 @media(max-width:768px){.fee{padding:28px 24px}.fee-avg{font-size:30px}.bars{height:170px}}
 @media(min-width:769px){.card.bgimg.al:has(ul.chk) p{min-height:6.7em!important}}
 .phero.has-img .notice{display:inline-block;max-width:640px;background:rgba(255,255,255,.85);line-height:1.6}
+/* fee v2: taller bars + rise badge */
+.fee .bars{height:380px;gap:0;align-items:flex-end;margin-top:60px}
+.fee .bar b{max-width:150px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.fee .bar b:not(.up){background:rgba(255,255,255,.28)}
+.fee .bar b.up{background:linear-gradient(180deg,#FFE9A8 0%,#F7C64A 45%,#E9A21F 100%);box-shadow:0 0 0 4px rgba(255,214,107,.25),0 0 40px rgba(255,200,80,.55)}
+.fee .bar i{font-size:24px;top:-40px}
+.fee .bar b.up i{font-size:30px;color:#FFE08A;top:-46px}
+.fee .bar span{font-size:17px;font-weight:700;opacity:1}
+.rise{flex:0 0 150px;align-self:center;display:flex;flex-direction:column;align-items:center;text-align:center;margin-bottom:60px;z-index:2}
+.rise svg{width:110px;height:66px;margin-bottom:6px}
+.rise strong{display:block;background:#FFD66B;color:#3a2600;font-size:24px;font-weight:900;padding:6px 14px;border-radius:12px;white-space:nowrap}
+.rise em{font-style:normal;font-size:20px;font-weight:900;color:#FFE08A;margin-top:6px;letter-spacing:.02em}
+@media(max-width:768px){.fee .bars{height:280px}.rise{flex-basis:110px}.rise strong{font-size:18px}.rise svg{width:80px}}
+/* fee v3: white card for contrast */
+.fee,.fee.b{background:#fff!important;color:#1B1C2A;border:1px solid #DCE8FA;box-shadow:0 12px 40px rgba(35,136,255,.10)}
+.fee:after{color:rgba(35,136,255,.06)}
+.fee-tag{background:#E7F2FF;border-color:#CFE3FF;color:#1a6fe0}
+.fee-avg{color:#1B1C2A}.fee.b .fee-avg{color:#2388FF}
+.fee .bars{border-bottom:2px solid #C9D8EE}
+.fee .bar b:not(.up){background:linear-gradient(180deg,#5AA6FF,#2388FF)!important;box-shadow:0 8px 20px rgba(35,136,255,.25)}
+.fee .bar i{color:#1B1C2A}
+.fee .bar b.up i{color:#C98500}
+.fee .bar span{color:#4a5468}
+.rise svg path{stroke:#F2A900}
+.rise strong{background:#F7B500;color:#fff}
+.rise em{color:#E09A00}
