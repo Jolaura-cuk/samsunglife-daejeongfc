@@ -1,0 +1,79 @@
+(function () {
+  var S = window.SITE;
+  var path = location.pathname.split('/').pop() || 'index.html';
+  var menu = [
+    ['about.html', 'GFC 소개'],
+    ['recruit.html', '모집요강'],
+    ['business.html', '비즈니스 모델'],
+    ['compensation.html', '보상 & 비전'],
+    ['success.html', '성공스토리'],
+    ['briefing.html', '직무설명회'],
+    ['faq.html', '자주 묻는 질문']
+  ];
+  var links = menu.map(function (m) {
+    return '<a href="' + m[0] + '"' + (path === m[0] ? ' class="on"' : '') + '>' + m[1] + '</a>';
+  }).join('');
+  var header = document.getElementById('site-header');
+  if (header) {
+    header.innerHTML =
+      '<div class="wrap hd">' +
+      '<a class="logo" href="index.html">삼성생명 <b>' + S.regionLabel + ' GFC</b></a>' +
+      '<button class="menu-btn" aria-label="메뉴 열기" aria-expanded="false"><span></span><span></span><span></span></button>' +
+      '<nav class="gnb">' + links + '<a class="btn-apply" href="apply.html">지원하기</a></nav>' +
+      '</div>';
+    var btn = header.querySelector('.menu-btn');
+    btn.addEventListener('click', function () {
+      var open = header.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
+    });
+  }
+  var footer = document.getElementById('site-footer');
+  if (footer) {
+    footer.innerHTML =
+      '<div class="wrap ft">' +
+      '<div><strong>' + S.branch + ' · ' + S.manager + ' ' + S.managerTitle + '</strong>' +
+      '<p>' + S.zip + ' ' + S.address + '</p>' +
+      '<p>Tel <a href="tel:' + S.phone + '">' + S.phone + '</a> · <a href="mailto:' + S.email + '">' + S.email + '</a></p>' +
+      '<p class="small">본 사이트는 삼성생명 GFC(기업재무컨설턴트) 모집을 위한 웹사이트이며, 삼성생명 임직원 채용과는 무관합니다.</p></div>' +
+      '<div class="ft-links"><a href="privacy.html">개인정보 처리방침</a><a href="faq.html">FAQ</a></div>' +
+      '</div>';
+  }
+  var cta = document.getElementById('quick-call');
+  if (cta) {
+    cta.innerHTML = '<a href="tel:' + S.phone + '">전화 상담</a><a href="apply.html?type=consult" class="gold">상담 신청</a>';
+  }
+  document.querySelectorAll('[data-s]').forEach(function (el) {
+    var k = el.getAttribute('data-s');
+    if (k === 'phone-link') { el.href = 'tel:' + S.phone; el.textContent = S.phone; }
+    else if (k === 'email-link') { el.href = 'mailto:' + S.email; el.textContent = S.email; }
+    else el.textContent = S[k];
+  });
+})();
+
+/* 신청서 전송: config.js 의 formEmail 로 메일이 갑니다 (FormSubmit 무료 서비스) */
+(function () {
+  var S = window.SITE;
+  document.querySelectorAll('form[data-form]').forEach(function (f) {
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var msg = f.querySelector('.form-msg'), btn = f.querySelector('button[type=submit]');
+      var data = {};
+      new FormData(f).forEach(function (v, k) { data[k] = v; });
+      data._subject = '[' + S.siteName + '] ' + f.getAttribute('data-form') + ' - ' + (data['이름'] || '');
+      data._template = 'table';
+      data['접수 사이트'] = S.domain;
+      btn.disabled = true; btn.textContent = '전송 중...';
+      fetch('https://formsubmit.co/ajax/' + S.formEmail, {
+        method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(data)
+      }).then(function (r) { return r.json(); }).then(function (res) {
+        if (String(res.success) !== 'true') throw new Error(res.message || 'fail');
+        f.reset(); msg.style.display = 'block';
+        msg.textContent = '신청이 접수되었습니다. 담당자가 곧 연락드리겠습니다.';
+      }).catch(function () {
+        msg.style.display = 'block';
+        msg.innerHTML = '전송에 실패했습니다. 전화(<a href="tel:' + S.phone + '">' + S.phone + '</a>)로 문의해 주세요.';
+      }).finally(function () { btn.disabled = false; btn.textContent = '신청하기'; });
+    });
+  });
+})();

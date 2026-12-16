@@ -1,0 +1,18 @@
+/* ============================================================
+   담당자 정보 설정 파일
+   다른 도메인용 사이트를 만들 때는 이 파일만 바꾸면 됩니다.
+   ============================================================ */
+window.SITE = {
+  siteName: "삼성생명 대전GFC",
+  regionLabel: "대전",                       // 로고 옆 지역명
+  branch: "대전 삼성법인지점",
+  manager: "안중찬",
+  managerTitle: "수석팀장",
+  phone: "010-5002-8841",
+  email: "gkatks5ghl@naver.com",
+  zip: "35209",
+  address: "대전 서구 한밭대로 755 (삼성생명) 삼성생명빌딩 18층",
+  /* 상담·지원 신청서가 도착할 이메일 */
+  formEmail: "gkatks5ghl@naver.com",
+  domain: "samsunglife-daejeongfc.com"
+};
