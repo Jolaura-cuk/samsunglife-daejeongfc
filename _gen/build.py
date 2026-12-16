@@ -107,7 +107,7 @@ page('index.html',f'{T} | 기업재무컨설턴트 모집','삼성생명 GFC 대
 <div class="sec-head center"><span class="eyebrow">NATIONWIDE</span><h2>전국 어디서나 <span class="c-blue">상담·지원</span> 가능합니다</h2><p>전국 10개 지역단에서 상담과 교육을 진행합니다. 원하는 지역을 누르면 바로 상담 신청서로 이동하며,<br class="pc"> 거주 지역에서 가장 가까운 지점으로 안내해 드립니다.</p></div>
 <div class="rgrid"><a class="rcard" href="apply.html?type=consult&amp;region=서울"><span class="rnum">01</span><strong>서울 지역단</strong><p>명동, 명중, 시청, 태평로, 남산, 용산, 선진, 중앙, 정동, 광화문</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=삼성"><span class="rnum">02</span><strong>삼성 지역단</strong><p>삼성, 삼성제일, 서울중앙, 서울삼성, 서울, 삼성중앙, 중부, 원주</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=강남"><span class="rnum">03</span><strong>강남 지역단</strong><p>압구정, 관훈, 관훈제일, 명문, 청담, 강남삼성, 신강남, 신관훈</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=서초"><span class="rnum">04</span><strong>서초 지역단</strong><p>대치, 강남금융, 삼성금융, 코엑스, 뉴코엑스, 테헤란, 강남</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=경인"><span class="rnum">05</span><strong>경인 지역단</strong><p>인천, 경일, 경일삼성, 경인금융, 인천삼성, 인천중앙, 경인</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=경기"><span class="rnum">06</span><strong>경기 지역단</strong><p>수원, 경원, 동수원, 경기, 안산, 평택, 분당, 판교</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=충청"><span class="rnum">07</span><strong>충청 지역단</strong><p>충청, 대전삼성, 대전중앙, 세종, 천안, 천안아산, 서산, 삼성센터, 청주</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=부산"><span class="rnum">08</span><strong>부산 지역단</strong><p>부산중앙, 부산제일, 부산, 부산삼성, 신울산, 울산, 창원중앙, 경남삼성, 진주, 부경</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=대구"><span class="rnum">09</span><strong>대구 지역단</strong><p>대구삼성, 대구, 대구제일, 대경, 대원, 대성, 영남, 안동, 포항</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=호남"><span class="rnum">10</span><strong>호남 지역단</strong><p>광주, 호남, 목포, 전북중앙, 전북, 익산, 전남, 제주</p><span class="rgo">이 지역으로 상담 신청 →</span></a></div></div></section>
 <section class="sec"><div class="wrap">
-<div class="sec-head"><span class="eyebrow">MORE</span><h2>더 알아보기</h2></div>
+<div class="sec-head"><span class="eyebrow">MORE</span><h2>더 <span class="c-blue">알아보기</span></h2></div>
 '''+pcards([('about.html','abouth.jpg','GFC 소개','CEO와 기업을 이해하는 금융 컨설턴트'),('business.html','bizhero.jpg','비즈니스 모델','기업재무 · 퇴직연금 · CEO · 개인보장 4대 컨설팅 영역'),('compensation.html','sedan.jpg','보상 &amp; 비전','소득체계, 신인 수수료, 활동지원제도'),('success.html','succh.jpg','성공스토리','다양한 경력에서 출발한 선배 GFC 사례')])+'''
 </div></section>
 '''+CTA)
@@ -149,7 +149,7 @@ page('about.html',f'GFC 소개 | {T}','CEO와 기업을 이해하는 금융 컨�
 <div class="grid" style="margin-top:8px"><div><strong class="big c-blue">12</strong><span class="lbl"> 지역단</span></div><div><strong class="big c-blue">91</strong><span class="lbl"> 지점</span></div><div><strong class="big c-blue">6,000</strong><span class="lbl">명</span></div></div></div>
 </div></div></section>
 
-<section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>지원부터 위촉까지의 과정</h2><p class="one">지원 후 직무설명, 면접(지역단장), 등록교육, 최종합격 및 코드 부여 순으로 진행됩니다. 세부 일정은 모집 담당자에게 확인해 주세요.</p></div>
+<section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>지원부터 <span class="c-blue">위촉까지</span>의 과정</h2><p class="one">지원 후 직무설명, 면접(지역단장), 등록교육, 최종합격 및 코드 부여 순으로 진행됩니다. 세부 일정은 모집 담당자에게 확인해 주세요.</p></div>
 <div class="steps">
 <div class="step"><h3>직무설명</h3><p>GFC의 업무와 활동 방식, 지원 제도를 안내합니다.</p></div>
 <div class="step"><h3>면접</h3><p>지역단장 면접을 통해 지원자의 경험과 활동 적합성을 확인합니다.</p></div>
@@ -157,7 +157,7 @@ page('about.html',f'GFC 소개 | {T}','CEO와 기업을 이해하는 금융 컨�
 <div class="step"><h3>최종합격 · 코드 부여</h3><p>등록교육을 마친 뒤 최종합격자에게 GFC 코드가 부여됩니다.</p></div>
 </div></div></section>
 
-<section class="sec"><div class="wrap"><div class="sec-head"><h2>궁금한 내용을 더 자세히 확인해보세요</h2></div>
+<section class="sec"><div class="wrap"><div class="sec-head"><h2>궁금한 내용을 더 <span class="c-blue">자세히</span> 확인해보세요</h2></div>
 '''+links([('business.html','비즈니스 모델 보기','GFC가 실제 기업을 만나 하는 일'),('recruit.html','모집요강 보기','지원조건과 시작과정'),('compensation.html','보상 &amp; 비전','소득과 성장경로')])+'</div></section>'+CTA)
 
 # ---------------- recruit
@@ -231,7 +231,7 @@ page('business.html',f'비즈니스 모델 | {T}','기업재무·퇴직연금·C
 <div class="card bgimg al" style="--img:url(../img/b4.jpg)"><h3>개인보장 컨설팅</h3><p>CEO·임직원·가족의 보장과 재무 준비 과제를 함께 살펴봅니다.</p><ul class="chk"><li>가족보장</li><li>상속·증여 재원</li><li>가업승계</li><li>종업원 보장</li></ul></div>
 </div></div></section>
 
-<section class="sec"><div class="wrap"><div class="sec-head"><h2>기업의 상황을 이해하는 것에서 컨설팅은 시작됩니다</h2><p>기업의 과제는 하나가 아니라 서로 연결되어 있습니다. 기업의 운영 환경과 구성원의 변화에 따라 검토해야 할 주제도 달라지며, GFC는 개별 주제를 나열하기보다 현재 상황에 맞는 우선순위를 함께 정리합니다.</p></div>
+<section class="sec"><div class="wrap"><div class="sec-head"><h2>기업의 상황을 이해하는 것에서 <span class="c-blue">컨설팅</span>은 시작됩니다</h2><p>기업의 과제는 하나가 아니라 서로 연결되어 있습니다. 기업의 운영 환경과 구성원의 변화에 따라 검토해야 할 주제도 달라지며, GFC는 개별 주제를 나열하기보다 현재 상황에 맞는 우선순위를 함께 정리합니다.</p></div>
 <div class="steps biz">
 <div class="step"><h3>기업 현황 이해</h3><p>기업, CEO, 임직원의 현재 상황과 검토가 필요한 주제를 함께 살펴봅니다.</p></div>
 <div class="step"><h3>우선 과제 설정</h3><p>보장, 퇴직연금, CEO 관련 준비, 개인보장 등 현재 우선순위를 정리합니다.</p></div>
