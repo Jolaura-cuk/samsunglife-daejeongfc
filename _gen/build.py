@@ -14,8 +14,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap">
-<link rel="stylesheet" href="assets/css/style.css?v=10">
-<script src="assets/js/config.js?v=10"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=11">
+<script src="assets/js/config.js?v=11"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -24,7 +24,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=10"></script>
+<script src="assets/js/layout.js?v=11"></script>
 </body>
 </html>
 '''
@@ -83,6 +83,9 @@ page('index.html',f'{T} | 기업재무컨설턴트 모집','삼성생명 GFC 대
 <div class="card white"><div class="ico p">02</div><h3>종합금융 컨설팅</h3><p>생명보험, 자동차보험, 화재보험, 펀드, 신용카드 등 다양한 금융상품을 바탕으로 고객 상황에 맞는 종합금융 컨설팅을 제공합니다. (해당 자격 보유자에 한합니다.)</p></div>
 </div></div></section>
 
+<section class="sec region-sec"><div class="wrap">
+<div class="sec-head center"><span class="eyebrow">NATIONWIDE</span><h2>전국 어디서나 <span class="c-blue">상담·지원</span> 가능합니다</h2><p>전국 10개 지역단에서 상담과 교육을 진행합니다. 원하는 지역을 누르면 바로 상담 신청서로 이동하며, 거주 지역에서 가장 가까운 지점으로 안내해 드립니다.</p></div>
+<div class="rgrid"><a class="rcard" href="apply.html?type=consult&amp;region=서울"><span class="rnum">01</span><strong>서울 지역단</strong><p>명동, 명중, 시청, 태평로, 남산, 용산, 선진, 중앙, 정동, 광화문</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=삼성"><span class="rnum">02</span><strong>삼성 지역단</strong><p>삼성, 삼성제일, 서울중앙, 서울삼성, 서울, 삼성중앙, 중부, 원주</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=강남"><span class="rnum">03</span><strong>강남 지역단</strong><p>압구정, 관훈, 관훈제일, 명문, 청담, 강남삼성, 신강남, 신관훈</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=서초"><span class="rnum">04</span><strong>서초 지역단</strong><p>대치, 강남금융, 삼성금융, 코엑스, 뉴코엑스, 테헤란, 강남</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=경인"><span class="rnum">05</span><strong>경인 지역단</strong><p>인천, 경일, 경일삼성, 경인금융, 인천삼성, 인천중앙, 경인</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=경기"><span class="rnum">06</span><strong>경기 지역단</strong><p>수원, 경원, 동수원, 경기, 안산, 평택, 분당, 판교</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=충청"><span class="rnum">07</span><strong>충청 지역단</strong><p>충청, 대전삼성, 대전중앙, 천안, 천안아산, 서산, 삼성센터, 청주</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=부산"><span class="rnum">08</span><strong>부산 지역단</strong><p>부산중앙, 부산제일, 부산, 부산삼성, 신울산, 울산, 창원중앙, 경남삼성, 진주, 부경</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=대구"><span class="rnum">09</span><strong>대구 지역단</strong><p>대구삼성, 대구, 대구제일, 대경, 대원, 대성, 영남, 안동, 포항</p><span class="rgo">이 지역으로 상담 신청 →</span></a><a class="rcard" href="apply.html?type=consult&amp;region=호남"><span class="rnum">10</span><strong>호남 지역단</strong><p>광주, 호남, 목포, 전북중앙, 전북, 익산, 전남, 제주</p><span class="rgo">이 지역으로 상담 신청 →</span></a></div></div></section>
 <section class="sec"><div class="wrap">
 <div class="sec-head"><span class="eyebrow">MORE</span><h2>더 알아보기</h2></div>
 '''+pcards([('about.html','lobby.jpg','GFC 소개','CEO와 기업을 이해하는 금융 컨설턴트'),('business.html','meeting.jpg','비즈니스 모델','기업재무 · 퇴직연금 · CEO · 개인보장 4대 컨설팅 영역'),('compensation.html','vision.jpg','보상 &amp; 비전','소득체계, 신인 수수료, 활동지원제도'),('success.html','success.jpg','성공스토리','다양한 경력에서 출발한 선배 GFC 사례')])+'''
@@ -304,6 +307,7 @@ page('apply.html',f'지원하기 | {T}','삼성생명 GFC 위촉 컨설턴트 �
 <section class="sec"><div class="wrap"><div class="grid grid-2" style="align-items:start">
 <form class="form" data-form="지원·상담 신청">
 <label>신청 구분<select name="구분" id="apply-type"><option value="지원">GFC 지원</option><option value="상담">상담 신청</option><option value="설명회">직무설명회 참석</option></select></label>
+<label>희망 상담 지역<select name="희망지역" id="apply-region"><option value="">대전 (기본)</option><option>서울 지역단</option><option>삼성 지역단</option><option>강남 지역단</option><option>서초 지역단</option><option>경인 지역단</option><option>경기 지역단</option><option>충청 지역단</option><option>부산 지역단</option><option>대구 지역단</option><option>호남 지역단</option></select></label>
 <div class="row"><label>이름<input name="이름" required autocomplete="name"></label><label>연락처<input name="연락처" type="tel" required placeholder="010-0000-0000" autocomplete="tel"></label></div>
 <div class="row"><label>연령대<select name="연령대"><option value="">선택</option><option>20대</option><option>30대</option><option>40대</option><option>50대</option><option>60대 이상</option></select></label><label>희망 연락 시간<select name="연락시간"><option>언제든 가능</option><option>오전</option><option>오후</option><option>저녁</option></select></label></div>
 <label>주요 경력 / 문의 내용 (선택)<textarea name="문의내용" rows="4" placeholder="예) 은행 15년 근무, 퇴직 후 새로운 커리어를 찾고 있습니다."></textarea></label>
@@ -313,7 +317,7 @@ page('apply.html',f'지원하기 | {T}','삼성생명 GFC 위촉 컨설턴트 �
 <div class="contact-box"><span>모집 담당자</span><strong style="font-size:24px"><span data-s="manager"></span> <span data-s="managerTitle"></span></strong><span data-s="branch"></span>
 <a data-s="phone-link"></a><a data-s="email-link" style="font-size:16px;font-weight:500"></a><span style="font-size:14px;color:#E7F2FF" ><span data-s="zip"></span> <span data-s="address"></span></span></div>
 </div></div></section>
-<script>(function(){var t=new URLSearchParams(location.search).get('type');var s=document.getElementById('apply-type');if(t==='consult')s.value='상담';if(t==='briefing')s.value='설명회';})();</script>
+<script>(function(){var t=new URLSearchParams(location.search).get('type');var s=document.getElementById('apply-type');if(t==='consult')s.value='상담';if(t==='briefing')s.value='설명회';var r=new URLSearchParams(location.search).get('region');if(r){document.getElementById('apply-region').value=r+' 지역단';}})();</script>
 ''')
 
 # ---------------- faq

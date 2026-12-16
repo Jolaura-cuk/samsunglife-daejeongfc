@@ -181,3 +181,18 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 .card.bgimg h3{color:#fff;font-size:22px}.card.bgimg p{color:#fff;opacity:.95;text-shadow:0 1px 2px rgba(0,0,0,.25)}
 .card.bgimg .ico{background:#fff}
 @media (max-width:768px){.card.bgimg{min-height:300px}}
+/* 전국 지역단 */
+.region-sec{background:linear-gradient(180deg,var(--blue-50),#fff)}
+.sec-head.center{text-align:center;display:flex;flex-direction:column;align-items:center}.sec-head.center p{margin-left:auto;margin-right:auto}
+.rgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.rcard{position:relative;display:flex;flex-direction:column;gap:8px;background:#fff;border:1px solid #DCE9F8;border-radius:16px;padding:22px 20px 18px;text-decoration:none;color:var(--ink);transition:.18s;overflow:hidden}
+.rcard:before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:linear-gradient(90deg,var(--blue),var(--purple))}
+.rcard .rnum{align-self:flex-start;font-size:13px;font-weight:800;color:var(--blue);background:var(--blue-100);border-radius:8px;padding:3px 9px}
+.rcard strong{font-size:19px;font-weight:800}
+.rcard p{font-size:13.5px;color:var(--body);line-height:1.55;flex:1;margin:0}
+.rcard .rgo{font-size:13px;font-weight:800;color:var(--blue);margin-top:6px}
+.rcard:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(35,136,255,.16);border-color:var(--blue)}
+.rcard:hover .rgo{color:var(--purple)}
+@media (max-width:1024px){.rgrid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:640px){.rgrid{grid-template-columns:repeat(2,1fr);gap:10px}.rcard{padding:18px 14px 14px}.rcard strong{font-size:16px}.rcard p{font-size:12.5px}.rcard .rgo{font-size:12px}}
+.sec-head.center .eyebrow{align-self:center;margin-left:auto;margin-right:auto;display:inline-block}
