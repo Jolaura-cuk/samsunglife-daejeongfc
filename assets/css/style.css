@@ -212,8 +212,8 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 .bizcard{box-sizing:border-box;max-width:100%;min-width:0}.grid>*{min-width:0}
 /* STEP 카드 배경 이미지 */
 .steps .step{min-height:340px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;color:#fff;border:0;background:#1A4E9A center 15%/cover no-repeat;box-shadow:0 10px 26px rgba(27,28,42,.10)}
-.steps .step:nth-child(1){background-image:url(../img/s1.jpg?v=1797514451)}.steps .step:nth-child(2){background-image:url(../img/s2.jpg?v=1797514451)}
-.steps .step:nth-child(3){background-image:url(../img/s3.jpg?v=1797514451)}.steps .step:nth-child(4){background-image:url(../img/s4.jpg?v=1797514451)}
+.steps .step:nth-child(1){background-image:url(../img/s1.jpg?v=1797514780)}.steps .step:nth-child(2){background-image:url(../img/s2.jpg?v=1797514780)}
+.steps .step:nth-child(3){background-image:url(../img/s3.jpg?v=1797514780)}.steps .step:nth-child(4){background-image:url(../img/s4.jpg?v=1797514780)}
 .steps .step:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,60,130,0) 20%,rgba(20,60,130,.6) 50%,rgba(14,42,98,.94) 100%);z-index:0}
 .steps .step>*,.steps .step:before{position:relative;z-index:1}
 .steps .step:before{align-self:flex-start;background:#fff;color:var(--blue);padding:4px 10px;border-radius:8px}
@@ -284,8 +284,8 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 @media(min-width:901px){.grid.grid-2:has(>.form.paper){align-items:stretch!important}.form.paper{display:flex;flex-direction:column;gap:20px}.form.paper .paper-foot{margin-top:auto}}
 .edu-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-bottom:22px}.edu-top .edu-period{margin:0}.edu-pnote{font-size:13.5px;color:var(--muted)}
 @media(min-width:1024px){.hero-bg .hero-txt{max-width:720px}.hero-bg .btns{flex-wrap:nowrap;gap:10px}.hero-bg .btns .btn{padding:0 20px;font-size:15.5px;white-space:nowrap}}
-.steps.biz .step:nth-child(1){background-image:url(../img/t1.jpg?v=1797514451)}.steps.biz .step:nth-child(2){background-image:url(../img/t2.jpg?v=1797514451)}
-.steps.biz .step:nth-child(3){background-image:url(../img/t3.jpg?v=1797514451)}.steps.biz .step:nth-child(4){background-image:url(../img/t4.jpg?v=1797514451)}
+.steps.biz .step:nth-child(1){background-image:url(../img/t1.jpg?v=1797514780)}.steps.biz .step:nth-child(2){background-image:url(../img/t2.jpg?v=1797514780)}
+.steps.biz .step:nth-child(3){background-image:url(../img/t3.jpg?v=1797514780)}.steps.biz .step:nth-child(4){background-image:url(../img/t4.jpg?v=1797514780)}
 .steps .step h3{min-height:2.6em;display:flex;align-items:flex-end}.steps .step p{min-height:4.8em}
 .edu-top{flex-direction:column;align-items:flex-start;gap:8px}.edu-pnote{padding-left:6px}
 
@@ -630,3 +630,13 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 .edu-org{margin:0;color:#4A5468;font-size:16px}
 .edu-list+.edu-head{margin-top:72px}
 .edu-head .edu-mh{font-size:32px!important}
+
+/* v93 GFC 한눈에: 행 카드 */
+.tbl.glance{border-collapse:separate!important;border-spacing:0 12px!important;border:0!important;background:none!important;margin-top:-12px}
+.tbl.glance tr{box-shadow:0 6px 18px rgba(35,136,255,.07)}
+.tbl.glance th,.tbl.glance td{border:0!important;padding:22px 28px!important;font-size:16.5px}
+.tbl.glance th{width:210px;background:linear-gradient(135deg,#2388FF,#5B6CFF)!important;color:#fff!important;font-weight:800;border-radius:16px 0 0 16px;position:relative;white-space:nowrap}
+.tbl.glance th:after{content:"";position:absolute;right:0;top:22%;bottom:22%;width:3px;border-radius:2px;background:#B9DBFF}
+.tbl.glance td{background:#fff!important;color:#1B1C2A;font-weight:600;border:1px solid #E3ECF8!important;border-left:0!important;border-radius:0 16px 16px 0}
+@media(max-width:768px){.tbl.glance th{width:96px;padding:16px 14px!important;white-space:normal}.tbl.glance td{padding:16px!important;font-size:15px}}
+.tbl.glance th,.tbl.glance td{vertical-align:middle!important}

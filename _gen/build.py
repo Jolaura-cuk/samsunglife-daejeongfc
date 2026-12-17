@@ -59,8 +59,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=92">
-<script src="assets/js/config.js?v=92"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=93">
+<script src="assets/js/config.js?v=93"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -69,7 +69,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=92"></script>
+<script src="assets/js/layout.js?v=93"></script>
 </body>
 </html>
 '''
@@ -144,7 +144,7 @@ page('about.html',f'GFC 소개 | {T}','CEO와 기업을 이해하는 금융 컨�
 <p class="notice">※ 본 모집은 삼성생명 임직원 채용이 아닌 GFC 컨설턴트 모집입니다.</p></div></section>
 
 <section class="sec"><div class="wrap"><div class="sec-head"><h2>GFC <span class="c-blue">한눈에</span></h2><p>삼성생명 GFC(Group Financial Consultant)는 기업과 CEO의 보장·퇴직연금·CEO 플랜·개인보장 등<br class="pc"> 재무적 과제를 함께 검토하는 기업재무컨설턴트입니다.</p></div>
-<table class="tbl">
+<table class="tbl glance">
 <tr><th>하는 일</th><td>기업보장·퇴직연금·CEO 플랜·개인보장 검토, 임직원 단체보험, 기업 승계 관련 검토</td></tr>
 <tr><th>고객</th><td>5인 이상 국내 기업 81.9만 개(2024 전국사업체조사, 통계청) 규모의 기업보험 시장</td></tr>
 <tr><th>활동 연령</th><td>주 활동 연령 40~60대, 최고 연령 78세·최고 근속 43년(2026년 2월 말 위촉 컨설턴트 기준)</td></tr>
