@@ -49,8 +49,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=89">
-<script src="assets/js/config.js?v=89"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=90">
+<script src="assets/js/config.js?v=90"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -59,7 +59,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=89"></script>
+<script src="assets/js/layout.js?v=90"></script>
 </body>
 </html>
 '''
