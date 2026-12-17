@@ -61,8 +61,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=97">
-<script src="assets/js/config.js?v=97"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=98">
+<script src="assets/js/config.js?v=98"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -71,7 +71,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=97"></script>
+<script src="assets/js/layout.js?v=98"></script>
 </body>
 </html>
 '''
@@ -296,10 +296,8 @@ page('compensation.html',f'보상 &amp; 비전 | {T}','삼성생명 GFC의 소�
 
 <section class="sec sec-tint"><div class="wrap"><div class="sec-head"><h2>신인 GFC <span class="c-blue">2년간 수수료 예시</span></h2></div>
 <div class="grid grid-2">
-<div class="fee a"><div class="fee-l"><span class="fee-tag">환산 30만원 시</span><strong class="fee-avg"><em>₩</em>월평균 282<small>만원</small></strong>
-<div class="bars"><div class="bar"><b style="height:36%"><i>257만원</i></b><span>1차년도</span></div><div class="rise"><svg viewBox="0 0 100 60" aria-hidden="true"><path d="M10 52 L86 11" fill="none" stroke="#FFD66B" stroke-width="6" stroke-linecap="round"/><path d="M68.1 7.7 L88 10 L79.0 27.9" fill="none" stroke="#FFD66B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>+47만원</strong><em>18% UP</em></div><div class="bar"><b class="up" style="height:74%"><i>304만원</i></b><span>2차년도</span></div></div></div></div>
-<div class="fee b"><div class="fee-l"><span class="fee-tag">환산 50만원 시</span><strong class="fee-avg"><em>₩</em>월평균 482<small>만원</small></strong>
-<div class="bars"><div class="bar"><b style="height:36%"><i>403만원</i></b><span>1차년도</span></div><div class="rise"><svg viewBox="0 0 100 60" aria-hidden="true"><path d="M10 52 L86 11" fill="none" stroke="#FFD66B" stroke-width="6" stroke-linecap="round"/><path d="M68.1 7.7 L88 10 L79.0 27.9" fill="none" stroke="#FFD66B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>+147만원</strong><em>36% UP</em></div><div class="bar"><b class="up" style="height:96%"><i>550만원</i></b><span>2차년도</span></div></div></div></div>
+<div class="fee a"><div class="fee-l"><span class="fee-tag">환산 30만원 시</span><strong class="fee-avg">월평균 282<small>만원</small></strong><div class="bst" style="--n1:6"><span class="bline"></span><div class="bcol"><b class="bamt">257만원</b><div class="bstack"><i class="bl"></i><i class="bl"></i><i class="bl"></i><i class="bl"></i><i class="bl"></i><i class="bl"></i></div></div><div class="bmid"><small>1차년도 대비</small><strong>+47만원</strong><em>▲ 18% UP</em></div><div class="bcol"><b class="bamt up">304만원</b><div class="bstack"><div class="bx"><i class="bl x"></i><i class="bl x"></i><i class="bl x"></i><i class="bl x"></i><i class="bl x"></i><i class="bl x"></i><i class="bl x"></i></div><i class="bl"></i><i class="bl"></i><i class="bl"></i><i class="bl"></i><i class="bl"></i><i class="bl"></i></div></div></div><div class="byr"><span>1차년도</span><span></span><span>2차년도</span></div></div></div>
+<div class="fee b"><div class="fee-l"><span class="fee-tag">환산 50만원 시</span><strong class="fee-avg">월평균 482<small>만원</small></strong><div class="bst" style="--n1:6"><span class="bline"></span><div class="bcol"><b class="bamt">403만원</b><div class="bstack"><i class="bl"></i><i class="bl"></i><i class="bl"></i><i class="bl"></i><i class="bl"></i><i class="bl"></i></div></div><div class="bmid"><small>1차년도 대비</small><strong>+147만원</strong><em>▲ 36% UP</em></div><div class="bcol"><b class="bamt up">550만원</b><div class="bstack"><div class="bx"><i class="bl x"></i><i class="bl x"></i><i class="bl x"></i><i class="bl x"></i><i class="bl x"></i><i class="bl x"></i><i class="bl x"></i><i class="bl x"></i><i class="bl x"></i><i class="bl x"></i><i class="bl x"></i><i class="bl x"></i></div><i class="bl"></i><i class="bl"></i><i class="bl"></i><i class="bl"></i><i class="bl"></i><i class="bl"></i></div></div></div><div class="byr"><span>1차년도</span><span></span><span>2차년도</span></div></div></div>
 </div><p class="note">※ 단순 참고 목적 예시로, 실제 소득과 상이할 수 있습니다. 수수료는 회사 사정에 따라 변경될 수 있습니다.</p></div></section>
 
 <section class="sec"><div class="wrap"><div class="sec-head"><h2>다양한 <span class="c-blue">활동지원제도</span></h2></div>
