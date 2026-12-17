@@ -59,8 +59,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=93">
-<script src="assets/js/config.js?v=93"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=94">
+<script src="assets/js/config.js?v=94"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -69,7 +69,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=93"></script>
+<script src="assets/js/layout.js?v=94"></script>
 </body>
 </html>
 '''
@@ -145,13 +145,13 @@ page('about.html',f'GFC 소개 | {T}','CEO와 기업을 이해하는 금융 컨�
 
 <section class="sec"><div class="wrap"><div class="sec-head"><h2>GFC <span class="c-blue">한눈에</span></h2><p>삼성생명 GFC(Group Financial Consultant)는 기업과 CEO의 보장·퇴직연금·CEO 플랜·개인보장 등<br class="pc"> 재무적 과제를 함께 검토하는 기업재무컨설턴트입니다.</p></div>
 <table class="tbl glance">
-<tr><th>하는 일</th><td>기업보장·퇴직연금·CEO 플랜·개인보장 검토, 임직원 단체보험, 기업 승계 관련 검토</td></tr>
-<tr><th>고객</th><td>5인 이상 국내 기업 81.9만 개(2024 전국사업체조사, 통계청) 규모의 기업보험 시장</td></tr>
-<tr><th>활동 연령</th><td>주 활동 연령 40~60대, 최고 연령 78세·최고 근속 43년(2026년 2월 말 위촉 컨설턴트 기준)</td></tr>
-<tr><th>교육</th><td>GTC I~IV 단계별 교육, 삼성생명 교육·영업지원 시스템</td></tr>
-<tr><th>신분</th><td>임직원 채용이 아닌 위촉 컨설턴트(개인사업자)</td></tr>
-<tr><th>보상</th><td>고정급 없이 성과에 따른 수수료. 전체 월평균 과세표준 508만원, 1년 이상 활동 716만원, 1년 이상 활동 상위 30% 1,565만원(2025년 기준)</td></tr>
-<tr><th>모집 절차</th><td>직무설명 → 면접(지역단장) → 등록교육 → 최종합격 · 코드 부여</td></tr>
+<tr><th data-en="ROLE"><span>하는 일</span></th><td>기업보장·퇴직연금·CEO 플랜·개인보장 검토, 임직원 단체보험, 기업 승계 관련 검토</td></tr>
+<tr><th data-en="CLIENT"><span>고객</span></th><td>5인 이상 국내 기업 81.9만 개(2024 전국사업체조사, 통계청) 규모의 기업보험 시장</td></tr>
+<tr><th data-en="CAREER"><span>활동 연령</span></th><td>주 활동 연령 40~60대, 최고 연령 78세·최고 근속 43년(2026년 2월 말 위촉 컨설턴트 기준)</td></tr>
+<tr><th data-en="TRAINING"><span>교육</span></th><td>GTC I~IV 단계별 교육, 삼성생명 교육·영업지원 시스템</td></tr>
+<tr><th data-en="STATUS"><span>신분</span></th><td>임직원 채용이 아닌 위촉 컨설턴트(개인사업자)</td></tr>
+<tr><th data-en="REWARD"><span>보상</span></th><td>고정급 없이 성과에 따른 수수료. 전체 월평균 과세표준 508만원, 1년 이상 활동 716만원, 1년 이상 활동 상위 30% 1,565만원(2025년 기준)</td></tr>
+<tr><th data-en="PROCESS"><span>모집 절차</span></th><td>직무설명 → 면접(지역단장) → 등록교육 → 최종합격 · 코드 부여</td></tr>
 </table></div></section>
 
 <section class="sec sec-tint"><div class="wrap"><div class="grid grid-2">
