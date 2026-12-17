@@ -17,6 +17,16 @@ EDU={
           '<b>경력증명서</b>: 국민연금 가입내역서, 고용보험 내역서, 폐업신고서 등 사업장 및 경력 기간이 확인되는 서류',
           '<b>생/손보 유경력자 추가서류</b>: 금융사고 이력이 기재된 보험회사 경력증명서 (직전 2년 한정 / 은행, 증권사 출신 제외)'],
 }
+EDU2={
+ 'month':'1월','title':"'27.01월 GFC 입문과정 교육일정",'updated':"'26. 12. 17(목) 기준",
+ 'period':'채용기간 12.21 ~ 12.31 (2027.01.04 입문교육 시작)',
+ 'rows':[
+  ('TS 및 서류마감','면접','~1/4(월)','',['제출 서류: 동의서, 초본, 통장사본, 경력증명서(3년 이상)','복장: 정장']),
+  ('등록 시험 (G0)','','1/5(화) ~ 1/13(수)','총 7일 · 등록시험 1/13(수) 예정(변동 가능) · 10:00~17:00 (종료시간 인별 변동 가능)',['장소: 17층 교육장 (대전 둔산동 삼성생명빌딩)','대전권은 대중교통 이용, 타지역 교육생은 주차 가능','등록시험 시간은 미확정이며 교육 중 세부일정 공지']),
+  ('GTC 입문과정','출/퇴근 대면교육','1/14(목) ~ 1/29(금)','총 12일 · 09:30~17:00',['장소: 17층 교육장','대전권은 대중교통 이용, 타지역 교육생은 주차 가능']),
+  ('유경력 입문교육','','1월 7일, 21일','',['장소: 23층 세미나실 (대전 둔산동 삼성생명빌딩)','유경력 후보자만 입과 가능']),
+ ],
+}
 # ---------------- 검색 등록 (네이버 서치어드바이저 소유확인 코드는 아래 한 줄만 바꾸면 됩니다)
 NAVER_VERIFY='e28ef7a52e686c2d1448716b8a53f980edcac6e1'
 GOOGLE_VERIFY=''
@@ -49,8 +59,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=90">
-<script src="assets/js/config.js?v=90"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=91">
+<script src="assets/js/config.js?v=91"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -59,7 +69,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=90"></script>
+<script src="assets/js/layout.js?v=91"></script>
 </body>
 </html>
 '''
@@ -321,15 +331,20 @@ page('success.html',f'성공스토리 | {T}','다양한 경력에서 출발한 �
 '''+CTA)
 
 def edu_html():
-    r=''
-    for i,(a,a2,d,d2,items) in enumerate(EDU['rows'],1):
-        r+=f'<div class="edu-row"><div class="edu-no">{i:02d}</div><div class="edu-what"><h3>{a}</h3>'+(f'<span class="edu-sub">{a2}</span>' if a2 else '')+f'</div><div class="edu-when"><strong>{d}</strong>'+(f'<span>{d2}</span>' if d2 else '')+'</div><ul class="edu-items">'+''.join(f'<li>{x}</li>' for x in items)+'</ul></div>'
+    def rows(E):
+        r=''
+        for i,(a,a2,d,d2,items) in enumerate(E['rows'],1):
+            r+=f'<div class="edu-row"><div class="edu-no">{i:02d}</div><div class="edu-what"><h3>{a}</h3>'+(f'<span class="edu-sub">{a2}</span>' if a2 else '')+f'</div><div class="edu-when"><strong>{d}</strong>'+(f'<span>{d2}</span>' if d2 else '')+'</div><ul class="edu-items">'+''.join(f'<li>{x}</li>' for x in items)+'</ul></div>'
+        return r
+    r=rows(EDU)
+    r2=f'<h2 class="edu-mh">{EDU2["title"]}</h2><div class="edu-top"><span class="edu-period">{EDU2["period"]}</span><span class="edu-pnote">※ 해당 월에 따라 시기가 조율될 수 있습니다.</span></div><div class="edu-list">{rows(EDU2)}</div>' if EDU2 else ''
     etc=''.join(f'<div class="edu-etc"><b>{k}</b><p>{v}</p></div>' for k,v in EDU['etc'])
     notes=''.join(f'<li>{x}</li>' for x in EDU['notes'])
     return f'''<section class="phero has-img" style="background-image:url(assets/img/eduh.jpg)"><div class="wrap"><span class="eyebrow">교육일정</span><h1>{EDU['title'].replace("GFC","<br>GFC",1)}</h1>
 <p>{EDU['org']}</p></div></section>
 <section class="sec"><div class="wrap">
-<div class="edu-top"><span class="edu-period">{EDU['period']}</span><span class="edu-pnote">※ 해당 월에 따라 시기가 조율될 수 있습니다.</span></div><div class="edu-list">{r}</div>
+<h2 class="edu-mh">{EDU['title']}</h2><div class="edu-top"><span class="edu-period">{EDU['period']}</span><span class="edu-pnote">※ 해당 월에 따라 시기가 조율될 수 있습니다.</span></div><div class="edu-list">{r}</div>
+{r2}
 <h3 class="edu-h">기타 과정</h3><div class="edu-etcs">{etc}</div>
 <ul class="edu-notes">{notes}</ul>
 <div class="btns" style="justify-content:center;margin-top:28px"><a class="btn btn-primary" href="apply.html?type=consult">교육 입과 상담 신청</a><a class="btn btn-line" href="briefing.html">직무설명회 보기</a></div>
