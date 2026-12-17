@@ -27,6 +27,7 @@ EDU2={
   ('유경력 입문교육','','1월 7일, 21일','',['장소: 23층 세미나실 (대전 둔산동 삼성생명빌딩)','유경력 후보자만 입과 가능']),
  ],
 }
+EDU.update(EDU2); EDU2=None  # 12월 삭제(12/17): 1월만 표시. 다음 달엔 EDU 블록을 새 달로 교체
 # ---------------- 검색 등록 (네이버 서치어드바이저 소유확인 코드는 아래 한 줄만 바꾸면 됩니다)
 NAVER_VERIFY='e28ef7a52e686c2d1448716b8a53f980edcac6e1'
 GOOGLE_VERIFY=''
@@ -59,8 +60,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=95">
-<script src="assets/js/config.js?v=95"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=97">
+<script src="assets/js/config.js?v=97"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -69,7 +70,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=95"></script>
+<script src="assets/js/layout.js?v=97"></script>
 </body>
 </html>
 '''
@@ -278,11 +279,11 @@ page('compensation.html',f'보상 &amp; 비전 | {T}','삼성생명 GFC의 소�
 <p>본인의 의지와 노력 여하에 따라 상한선 없는 수수료를 받게 됩니다. 단, 위촉초기에는 활동비를 지급해서 활동에 집중할 수 있는 시간을 확보해 줍니다.</p></div></section>
 
 <section class="sec"><div class="wrap"><div class="steps comp">
-<div class="step" data-en="EARLY STAGE"><span class="snum">STEP 1</span><h3>활동 초기</h3><p>위촉초기 활동비 지급</p></div>
+<div class="step cimg" data-en="EARLY STAGE" style="--cimg:url(../img/cmp1.jpg)"><span class="snum">STEP 1</span><h3>활동 초기</h3><p>위촉초기 활동비 지급</p></div>
 <div class="sarrow" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M6 20 H30 M20 9 L32 20 L20 31" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-<div class="step" data-en="FOCUS"><span class="snum">STEP 2</span><h3>활동 과정</h3><p>활동에 집중할 수 있는 시간 확보</p></div>
+<div class="step cimg" data-en="FOCUS" style="--cimg:url(../img/cmp2.jpg)"><span class="snum">STEP 2</span><h3>활동 과정</h3><p>활동에 집중할 수 있는 시간 확보</p></div>
 <div class="sarrow" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M6 20 H30 M20 9 L32 20 L20 31" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-<div class="step" data-en="GROWTH &amp; REWARD"><span class="snum">STEP 3</span><h3>성장과 보상</h3><p>본인의 의지와 노력 여하에 따라 상한선 없는 수수료</p></div>
+<div class="step cimg" data-en="GROWTH &amp; REWARD" style="--cimg:url(../img/cmp3.jpg)"><span class="snum">STEP 3</span><h3>성장과 보상</h3><p>본인의 의지와 노력 여하에 따라 상한선 없는 수수료</p></div>
 </div></div></section>
 
 <section class="sec" style="padding-top:0"><div class="wrap"><div class="sec-head"><h2>GFC <span class="c-blue">소득체계</span></h2></div>
@@ -343,7 +344,7 @@ def edu_html():
     return f'''<section class="phero has-img" style="background-image:url(assets/img/eduh.jpg)"><div class="wrap"><span class="eyebrow">교육일정</span><h1>GFC 입문과정<br>교육일정</h1>
 <p>{EDU['org']}</p></div></section>
 <section class="sec"><div class="wrap">
-<div class="edu-head"><span class="edu-eb">THIS MONTH</span><h2 class="edu-mh">{EDU["title"].replace("GFC","<span class=\"c-blue\">GFC</span>",1)}</h2><p class="edu-org">{EDU["org"]} · {EDU["updated"]}</p></div><div class="edu-top"><span class="edu-period">{EDU['period']}</span><span class="edu-pnote">※ 해당 월에 따라 시기가 조율될 수 있습니다.</span></div><div class="edu-list">{r}</div>
+<div class="edu-head"><span class="edu-eb">SCHEDULE</span><h2 class="edu-mh">{EDU["title"].replace("GFC","<span class=\"c-blue\">GFC</span>",1)}</h2><p class="edu-org">{EDU["org"]} · {EDU["updated"]}</p></div><div class="edu-top"><span class="edu-period">{EDU['period']}</span><span class="edu-pnote">※ 해당 월에 따라 시기가 조율될 수 있습니다.</span></div><div class="edu-list">{r}</div>
 {r2}
 <h3 class="edu-h">기타 과정</h3><div class="edu-etcs">{etc}</div>
 <ul class="edu-notes">{notes}</ul>
