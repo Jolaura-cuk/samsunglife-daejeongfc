@@ -29,7 +29,7 @@
       '<div><img class="ft-logo" src="assets/img/logo-sfn-blue.png" alt="Samsung Financial Networks"><strong>' + S.branch + ' · ' + S.manager + ' ' + S.managerTitle + '</strong>' +
       '<p class="ft-addr">' + S.zip + ' ' + S.address + '</p>' +
       '<p class="ft-tel">Tel <a href="tel:' + S.phone + '">' + S.phone + '</a> · E-mail <a href="mailto:' + S.email + '">' + S.email + '</a></p>' +
-      '<p class="ft-notice">삼성생명 GFC(기업재무컨설턴트) 모집을 위한 웹사이트이며, 삼성생명 임직원 채용과는 무관합니다.</p><p class="ft-copy">© 2026 삼성생명 GFC. All rights reserved.</p><p class="ft-credit">Designed by BLANC &amp; COLETE</p></div>' +
+      '<p class="ft-notice">삼성생명 GFC(기업재무컨설턴트) 모집을 위한 웹사이트이며, 삼성생명 임직원 채용과는 무관합니다.</p><p class="ft-copy">© 2026 삼성생명 GFC. All rights reserved.</p></div>' +
       '<div class="ft-links"><a href="privacy.html">개인정보 처리방침</a><a href="faq.html">FAQ</a></div>' +
       '</div>';
   }
