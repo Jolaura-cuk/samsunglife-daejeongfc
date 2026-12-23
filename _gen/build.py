@@ -62,8 +62,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=100">
-<script src="assets/js/config.js?v=100"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=101">
+<script src="assets/js/config.js?v=101"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -72,7 +72,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=100"></script>
+<script src="assets/js/layout.js?v=101"></script>
 </body>
 </html>
 '''
@@ -387,11 +387,11 @@ page('apply.html',f'지원하기 | {T}','삼성생명 GFC 위촉 컨설턴트 �
 <label class="agree"><input type="checkbox" required> <span>개인정보 수집·이용에 동의합니다. (이름, 연락처, 연령대, 문의내용 / 모집 상담 목적 / 상담 완료 후 1년 보관) <a href="privacy.html" target="_blank">자세히</a></span></label>
 <button class="btn btn-primary" type="submit">신청하기</button><div class="form-msg"></div>
 </form>
-<div class="bizcard"><span class="bc-tag">모집 담당자</span>
+<div class="mgr-col"><div class="bizcard"><span class="bc-tag">모집 담당자</span>
 <div class="bc-left"><img class="bc-logo" src="assets/img/logo-sfn.png" alt="Samsung Financial Networks"><img class="bc-mdrt" src="assets/img/mdrt.png" alt="MDRT Member" data-mdrt></div>
 <div class="bc-right"><div class="bc-nm"><strong class="bc-name"><span data-s="manager"></span></strong><span class="bc-title" data-s="managerTitle"></span></div><span class="bc-org" data-s="orgUnit"></span>
 <b class="bc-co">삼성생명</b><span class="bc-addr"><span data-s="zip"></span> <span data-s="address"></span></span>
-<span class="bc-tel" data-office>T <span data-s="officeTel"></span></span><span class="bc-mobrow"><em>Mobile</em> <a class="bc-mobile" data-s="phone-link"></a></span><span class="bc-mailrow"><em>E-mail</em> <a class="bc-mail" data-s="email-link"></a></span></div></div>
+<span class="bc-tel" data-office>T <span data-s="officeTel"></span></span><span class="bc-mobrow"><em>Mobile</em> <a class="bc-mobile" data-s="phone-link"></a></span><span class="bc-mailrow"><em>E-mail</em> <a class="bc-mail" data-s="email-link"></a></span></div></div><figure class="mgr-ph"><img src="assets/img/mgr.jpg" alt="모집 담당자 사진"><figcaption><em>RECRUITING MANAGER</em><b><span data-s="manager"></span> <small data-s="managerTitle"></small></b></figcaption></figure></div>
 </div></div></section>
 <script>(function(){var t=new URLSearchParams(location.search).get('type');var s=document.getElementById('apply-type');if(t==='consult')s.value='상담';if(t==='briefing')s.value='설명회';var r=new URLSearchParams(location.search).get('region');if(r){document.getElementById('apply-region').value=r+' 지역단';}})();</script>
 ''')

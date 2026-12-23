@@ -212,8 +212,8 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 .bizcard{box-sizing:border-box;max-width:100%;min-width:0}.grid>*{min-width:0}
 /* STEP 카드 배경 이미지 */
 .steps .step{min-height:340px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;color:#fff;border:0;background:#1A4E9A center 15%/cover no-repeat;box-shadow:0 10px 26px rgba(27,28,42,.10)}
-.steps .step:nth-child(1){background-image:url(../img/s1.jpg?v=1798066325)}.steps .step:nth-child(2){background-image:url(../img/s2.jpg?v=1798066325)}
-.steps .step:nth-child(3){background-image:url(../img/s3.jpg?v=1798066325)}.steps .step:nth-child(4){background-image:url(../img/s4.jpg?v=1798066325)}
+.steps .step:nth-child(1){background-image:url(../img/s1.jpg?v=1798066665)}.steps .step:nth-child(2){background-image:url(../img/s2.jpg?v=1798066665)}
+.steps .step:nth-child(3){background-image:url(../img/s3.jpg?v=1798066665)}.steps .step:nth-child(4){background-image:url(../img/s4.jpg?v=1798066665)}
 .steps .step:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,60,130,0) 20%,rgba(20,60,130,.6) 50%,rgba(14,42,98,.94) 100%);z-index:0}
 .steps .step>*,.steps .step:before{position:relative;z-index:1}
 .steps .step:before{align-self:flex-start;background:#fff;color:var(--blue);padding:4px 10px;border-radius:8px}
@@ -284,8 +284,8 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 @media(min-width:901px){.grid.grid-2:has(>.form.paper){align-items:stretch!important}.form.paper{display:flex;flex-direction:column;gap:20px}.form.paper .paper-foot{margin-top:auto}}
 .edu-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-bottom:22px}.edu-top .edu-period{margin:0}.edu-pnote{font-size:13.5px;color:var(--muted)}
 @media(min-width:1024px){.hero-bg .hero-txt{max-width:720px}.hero-bg .btns{flex-wrap:nowrap;gap:10px}.hero-bg .btns .btn{padding:0 20px;font-size:15.5px;white-space:nowrap}}
-.steps.biz .step:nth-child(1){background-image:url(../img/t1.jpg?v=1798066325)}.steps.biz .step:nth-child(2){background-image:url(../img/t2.jpg?v=1798066325)}
-.steps.biz .step:nth-child(3){background-image:url(../img/t3.jpg?v=1798066325)}.steps.biz .step:nth-child(4){background-image:url(../img/t4.jpg?v=1798066325)}
+.steps.biz .step:nth-child(1){background-image:url(../img/t1.jpg?v=1798066665)}.steps.biz .step:nth-child(2){background-image:url(../img/t2.jpg?v=1798066665)}
+.steps.biz .step:nth-child(3){background-image:url(../img/t3.jpg?v=1798066665)}.steps.biz .step:nth-child(4){background-image:url(../img/t4.jpg?v=1798066665)}
 .steps .step h3{min-height:2.6em;display:flex;align-items:flex-end}.steps .step p{min-height:4.8em}
 .edu-top{flex-direction:column;align-items:flex-start;gap:8px}.edu-pnote{padding-left:6px}
 
@@ -722,8 +722,17 @@ a.pcard:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(27,28,42,.1
 .nc-card{background:linear-gradient(135deg,#F6FAFF 0%,#E7F2FF 100%)!important}
 .nc-card:before{content:"";position:absolute;width:520px;height:520px;right:-180px;top:-200px;border-radius:50%;background:radial-gradient(circle,rgba(156,99,255,.18),rgba(156,99,255,0) 65%);pointer-events:none}
 .nc-card:after{content:"";position:absolute;width:460px;height:460px;left:-160px;bottom:-200px;border-radius:50%;background:radial-gradient(circle,rgba(35,136,255,.20),rgba(35,136,255,0) 65%);pointer-events:none}
-.nc-card .ec-back{width:250px!important;aspect-ratio:1/1.58!important;transform:translate(-120px,-10px)!important;background:linear-gradient(170deg,rgba(20,90,220,.45) 0%,rgba(60,90,240,.35) 45%,rgba(120,80,230,.85) 100%),url(../img/rech.jpg?v=1798066325) 70% center/cover!important;box-shadow:0 30px 60px -20px rgba(60,80,220,.45)!important;display:flex;flex-direction:column;justify-content:flex-start;gap:18px;padding:26px 30px;box-sizing:border-box;overflow:hidden}
-.nc-card .ec-back:before{content:"";position:relative;z-index:1;width:120px;height:36px;background:url(../img/logo-sfn.png?v=1798066325) left center/contain no-repeat;filter:brightness(0) invert(1)}
+.nc-card .ec-back{width:250px!important;aspect-ratio:1/1.58!important;transform:translate(-120px,-10px)!important;background:linear-gradient(170deg,rgba(20,90,220,.45) 0%,rgba(60,90,240,.35) 45%,rgba(120,80,230,.85) 100%),url(../img/rech.jpg?v=1798066665) 70% center/cover!important;box-shadow:0 30px 60px -20px rgba(60,80,220,.45)!important;display:flex;flex-direction:column;justify-content:flex-start;gap:18px;padding:26px 30px;box-sizing:border-box;overflow:hidden}
+.nc-card .ec-back:before{content:"";position:relative;z-index:1;width:120px;height:36px;background:url(../img/logo-sfn.png?v=1798066665) left center/contain no-repeat;filter:brightness(0) invert(1)}
 .nc-card .ec-back:after{content:"GROUP FINANCIAL\A CONSULTANT";white-space:pre;position:relative;z-index:1;color:rgba(255,255,255,.85);font-size:9px;letter-spacing:.32em;line-height:1.8;font-weight:600}
 .nc-card .ec{z-index:2;transform:translate(60px,40px) scale(.92)!important}
 @media (max-width:640px){.nc-card .ec-back{width:170px!important;transform:translate(-80px,-40px)!important;padding:16px 18px;gap:8px}.nc-card .ec-back:before{width:90px;height:26px}.nc-card .ec-back:after{font-size:7px}.nc-card .ec{transform:translate(30px,40px) scale(.92)!important}}
+/* v101 지원하기: 명함 아래 담당자 사진 */
+.mgr-col{display:flex;flex-direction:column;gap:28px;min-width:0}
+.mgr-ph{position:relative;margin:0;border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(27,28,42,.12)}
+.mgr-ph img{display:block;width:100%;aspect-ratio:863/700;object-fit:cover}
+.mgr-ph:after{content:"";position:absolute;left:0;right:0;bottom:0;height:45%;background:linear-gradient(180deg,rgba(15,30,70,0),rgba(15,30,70,.65))}
+.mgr-ph figcaption{position:absolute;left:28px;bottom:22px;z-index:1;color:#fff}
+.mgr-ph em{display:block;font-style:normal;font-size:11px;letter-spacing:.3em;font-weight:700;color:#A9CBFF;margin-bottom:4px}
+.mgr-ph b{font-size:22px;font-weight:700;letter-spacing:.08em}.mgr-ph small{font-size:14px;font-weight:600;letter-spacing:0;margin-left:6px;opacity:.9}
+@media (max-width:640px){.mgr-ph figcaption{left:18px;bottom:14px}.mgr-ph b{font-size:18px}}
