@@ -62,8 +62,8 @@ def page(fn,title,desc,body):
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="assets/css/style.css?v=98">
-<script src="assets/js/config.js?v=98"></script>
+<link rel="stylesheet" href="assets/css/style.css?v=99">
+<script src="assets/js/config.js?v=99"></script>
 </head>
 <body>
 <header id="site-header"></header>
@@ -72,7 +72,7 @@ def page(fn,title,desc,body):
 </main>
 <footer id="site-footer"></footer>
 <div id="quick-call"></div>
-<script src="assets/js/layout.js?v=98"></script>
+<script src="assets/js/layout.js?v=99"></script>
 </body>
 </html>
 '''
@@ -102,7 +102,7 @@ page('index.html','삼성생명 대전GFC | 안중찬 수석팀장','기업재�
 </div><p class="note">월 과세표준 기준 삼성생명 GFC사업부 2025년 평균, 근속은 2026년 2월 말 기준. 개인별 활동 결과에 따라 달라질 수 있습니다.</p></div>
 
 <section class="sec"><div class="wrap">
-<div class="split"><div class="simg" style="background-image:url(assets/img/mainab.jpg)" role="img" aria-label="기업 재무 상담 테이블"></div>
+<div class="split"><div class="nc-card"><div class="ec-back"></div><div class="ec"><div class="ec-bar"></div><div class="ec-top"><img class="ec-logo" src="assets/img/logo-sfn.png" alt="Samsung Financial Networks"><img class="ec-mdrt" src="assets/img/mdrt.png" alt="MDRT Member" data-mdrt></div><div class="ec-mid"><span class="ec-org" data-s="orgUnit"></span><div class="ec-nm"><strong data-s="manager"></strong><span data-s="managerTitle"></span></div><span class="ec-en">GROUP FINANCIAL CONSULTANT</span></div><div class="ec-bot"><div><em>MOBILE</em><a data-s="phone-link"></a></div><div><em>E-MAIL</em><a data-s="email-link"></a></div><div class="ec-ad"><em>OFFICE</em><span><span data-s="zip"></span> <span data-s="address"></span></span></div></div></div></div>
 <div class="sec-head" style="margin:0"><span class="eyebrow">NEW CAREER</span><h2>경험을 전문성으로 이어가는 <span class="c-blue">새로운 커리어</span></h2>
 <p>삼성생명 GFC(Group Financial Consultant)는 기업의 보장과 재무 위험을 함께 살피는 법인컨설팅 전문가입니다. 체계적인 양성 프로그램과 지원 시스템을 바탕으로 금융전문가로 성장할 수 있습니다.</p>
 <div class="btns"><a class="btn btn-line" href="about.html">GFC 소개 보기</a></div></div></div>
